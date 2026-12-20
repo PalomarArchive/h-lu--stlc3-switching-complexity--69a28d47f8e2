@@ -1,0 +1,58 @@
+name: Lean CI
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        shell: bash
+        working-directory: formal
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Check proof sources for placeholders and axiom declarations
+        run: |
+          if grep -nwE 'sorry|admit|sorryAx|axiom|native_decide' -- *.lean; then
+            echo "::error::Found a forbidden token in a proof module"
+            exit 1
+          fi
+
+      - name: Install elan
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh |
+            sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Install the pinned Lean toolchain and fetch Mathlib
+        run: |
+          elan toolchain install "$(cat lean-toolchain)"
+          lean --version
+          if [[ ! -f lake-manifest.json ]]; then
+            lake update
+          fi
+          git diff --exit-code -- lean-toolchain lakefile.toml
+          lake exe cache get
+
+      - name: Build the full development
+        run: lake build Full
+
+      - name: Check definitions and theorem statements
+        run: lake env lean -DwarningAsError=true audit/Statements.lean
+
+      - name: Audit transitive axioms and proof dependencies
+        run: |
+          # Inspect reads its inputs and writes its reports one level above formal/.
+          printf '%s\n' *.lean | sed 's/\.lean$//' > ../modules
+          awk '$1 == "#print" && $2 == "axioms" {print $3}' Full.lean > ../roots
+          test -s ../roots
+          test "$(sort -u ../roots | wc -l)" -eq "$(wc -l < ../roots)"
+          lake env lean -DwarningAsError=true audit/Inspect.lean
+          test -s ../declarations.tsv
+          test -s ../export

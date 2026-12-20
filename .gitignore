@@ -1,0 +1,18 @@
+# Private staging notes
+/REFERENCE.local
+
+# Lean and Lake build products
+.lake/
+/formal/.build/
+/formal/lake-manifest.json
+*.olean
+*.olean.*
+*.ilean
+*.ir
+*.trace
+
+# Inputs and reports for formal/audit/Inspect.lean
+/modules
+/roots
+/declarations.tsv
+/export
