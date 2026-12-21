@@ -44,7 +44,6 @@ replayed 65,687 declarations in both Lean and Nanoda.
 - [Read the paper-to-Lean map](formal/mcss19/audit/PAPER.md)
 - [See the verification report and reproduction commands](formal/mcss19/audit/VERIFY.md)
 - [See the GitHub CI runs](https://github.com/h-lu/stlc3-switching-complexity/actions/workflows/lean.yml)
-- [See which example calculations have formal certificates and which are numerical](formal/mcss19/audit/SAMPLES.md)
 
 The files in [paper/](paper/) use the final title. The audit preserves the
 [same manuscript under its earlier title and the reproduction supplement](input-mcss-19p/);
