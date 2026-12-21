@@ -1,0 +1,35 @@
+d3dbf24f6d96ca87ce9305092e3c4dcaf6409950a34be19625a6a5a25b360dbe manuscript.pdf
+d9e039c9e0ec37c9435706e87dc14d415cd7e940316fefd541bec509b0b7f844 manuscript-source.zip
+82adc08aed96c762656e28a02a9e8aa7550ab01e6271e9fc89719cff1aa16ccc ESM_1.zip
+ESM_1.zip: verified 38 payloads, including both scripts and six witnesses.
+main.tex           167 -> 297 lines,  97 identical, 22 changed blocks
+coordinates.tex    263 -> 273 lines, 237 identical, 14 changed blocks
+sharp.tex          296 -> 308 lines, 251 identical, 27 changed blocks
+family.tex          57 ->  57 lines,  53 identical,  1 changed blocks
+four.tex           146 -> 146 lines, 140 identical,  4 changed blocks
+affine.tex         104 -> 105 lines, 101 identical,  2 changed blocks
+low.tex              0 -> 146 lines,   0 identical,  1 changed blocks
+reproduction.tex    41 ->  51 lines,   8 identical,  6 changed blocks
+declarations.tex     0 ->  21 lines,   0 identical,  1 changed blocks
+references.tex      55 ->  52 lines,  18 identical,  8 changed blocks
+Total 1129 -> 1456 lines, 905 equal lines, 86 changed blocks. All changes have passage references.
+All 32 environments compared. 23 unchanged, four L to L_0, two theorem edits, one reformatted parameter list, one relocated table, one new proposition.
+All 13 macros, both rows of Table 1 and ten normal parameters agree.
+simulate.py: leg_nodes matches after renaming eps and alpha. Smoothing stays at 0.0005.
+simulation.txt: b, depth and 1-b**(1-j) agree. All 14 rows agree cell by cell.
+simulate_affine.py: search matches after renaming eps and alpha. Smoothing stays at 0.0005.
+affine-samples.txt: b, depth and 1-b**(1-j) agree. All 12 rows agree cell by cell.
+Both revised reports explicitly exclude an inference about critical interiority.
+32 numbered entries, 217 links including all 76 baseline links.
+10 files, 1456 source lines, 175 disjoint passages, 659 different located Lean declarations.
+Passage categories {'text': 6, 'lean': 154, 'literature': 8, 'conditional': 1, 'resource': 4, 'numeric': 1, 'mixed': 1}
+24 pinned direct library links with local source lines.
+1777 principal roots in all indices, 113 dependency cases.
+README.md: 38 verified relative links including 0 checked declaration locations and 0 statement checks.
+PAPER.md: 625 verified relative links including 578 checked declaration locations and 17 statement checks.
+INDEX.md: 797 verified relative links including 761 checked declaration locations and 0 statement checks.
+SAMPLES.md: 111 verified relative links including 95 checked declaration locations and 2 statement checks.
+VERIFY.md: 125 verified relative links including 2 checked declaration locations and 3 statement checks.
+Matched all 12 prefix rows, 6 closing rows and 6 physical ball bounds.
+Both archived resource logs and all 26 signed-column rows checked.
+Index matches passages.tsv, labels.tsv and declarations.tsv.

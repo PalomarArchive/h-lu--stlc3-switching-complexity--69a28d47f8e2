@@ -1,0 +1,4 @@
+612 source digests and module replays, 13306 local names, 9398 theorem declarations, 55 compiler-only helpers and 113 dependency tests matched.
+Both statement files, 24 formula perturbations and 24 Mathlib locations matched.
+All 1777 Nanoda headers and exactly the three permitted axioms matched.
+Clean build, independent replay and isolated replay match. Identical Nanoda output.

@@ -1,0 +1,7 @@
+659 declarations in passages, 217 label links.
+Export SHA-256 d7ca141197a5ea36296503e56b7e44e2fbbf7682592f9a18c8bed22b231fd016
+12190101 consecutive expression IDs. All mapped types and bodies point backwards.
+Located 562 theorem proofs, 78 definitions and 19 inductive types.
+535 mapped statements have both a roots.tsv record and a printed Nanoda header.
+The rebuilt table matches terms.tsv byte for byte.
+31 direct theorem links point to the matching Nanoda headers.

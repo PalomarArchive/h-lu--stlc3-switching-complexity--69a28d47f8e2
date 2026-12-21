@@ -1,0 +1,105 @@
+\section{The affine pair by matrix multiplication}\label{sec:affine}
+Here we verify \eqref{eq:w}--\eqref{eq:data} for \eqref{eq:aff}.
+Use column vectors with leading coordinate $1$. Let $M_\pm$ be the
+constant matrices for which
+\[
+ M_\pm(1,x,y,z)^{\mathsf T}=(0,F_\pm(x,y,z))^{\mathsf T}.
+\]
+Put
+\[
+ f(\eta)=-\tfrac14\eta^2-\tfrac98\eta^3+\tfrac{474617}{2016}\eta^4,
+ \qquad Q=(1,0,\eta,w+f(\eta))^{\mathsf T},\qquad
+ (1,x,y,z)^{\mathsf T}=\exp(-rM_-)\,Q .
+\]
+This chart has identity derivative at zero. The signed flow here only
+defines coordinates. Use $(x,\eta,w)$ in place of $(r,\eta,w)$ by
+implicit inversion of the first spatial component. This change also has
+identity derivative and fixes the vertical axis. The field $F_-$ keeps
+$\eta,w$ constant. With $\dd\hat t=(1-87z)\dd t$ the $x$ components
+become exactly $-1,1$ in the two modes.
+
+It remains to compute the other two components of $F_+$ at $w=0$.
+In this appendix write $Q_0=Q|_{w=0}$ and
+\[
+ (0,U,V,W)^{\mathsf T}=\exp(rM_-)\,M_+\,\exp(-rM_-)\,Q_0 .
+\]
+In physical time the components in $(r,\eta,w)$ on this surface are
+\begin{align*}
+ D&=U/(1-87f),\\
+ G&=V+(13\eta+97f)D/2,\\
+ H_0&=W+(-\eta+53f)D/2-f'G .
+\end{align*}
+Indeed, differentiating the chart and multiplying by $\exp(rM_-)$
+gives the three columns $-M_- Q_0,\partial_\eta Q,\partial_w Q$.
+After substituting $r=r(x,\eta,0)$ and dividing $G,H_0$ by $1-87z$ we
+obtain $g,H$ in \eqref{eq:w}. Off the surface the remaining analytic
+terms are divisible by $w$.
+
+\paragraph{Finite calculation.}
+Give $r,\eta$ weights $1,2$. Write $O_{\rm wt}(k)$ for a series whose
+monomials have weight at least $k$. For $w=0$ one obtains
+\begin{align*}
+ x&=r+O_{\rm wt}(3),\qquad z=O_{\rm wt}(2),\\
+ G&=2r+15r^2+4\eta+O_{\rm wt}(3),\\
+ H_0&=\tfrac32(\eta-\tfrac32r^2)^2+O_{\rm wt}(5).
+\end{align*}
+For a scalar $l$ set $\theta_l(r)=\tfrac32r^2+19r^3+l r^4$. The
+higher order calculation needed here is just
+\begin{equation}\label{eq:affjet}
+ H_0(r,\theta_l(r))=
+ \left[\tfrac32\left(l+\tfrac{2549}{16}\right)^2
+              -\tfrac{369589791}{1120}\right]r^8+O(r^9).
+\end{equation}
+For reproducibility, start with $B_0=M_+$ and use
+\[
+ B_{i+1}=\frac{M_-B_i-B_iM_-}{i+1},\qquad
+ (0,U,V,W)^{\mathsf T}=\sum_{i=0}^8 r^i B_i Q_0+O(r^9).
+\]
+In $D$ multiply $U$ by $1+87f+87^2 f^2$ through weight eight.
+For the substitution $\eta=\tfrac32r^2+h r^3+l r^4$, the coefficients
+of $H_0$ through order five vanish. Those of orders six and seven are
+\[
+ \tfrac32(h-19)^2,\qquad
+ \tfrac3{16}(h-19)(52h+16l+1561).
+\]
+At $h=19$ the eighth coefficient is
+$3(8960l^2+2854880l-1743736517)/17920$, as in \eqref{eq:affjet}.
+The script \texttt{verify\_affine.py} in Online Resource~1 checks
+both this chart and the independent graph calculation below.
+
+Take $\theta=\theta_{-2549/16}$. Differentiating \eqref{eq:affjet}
+in $l$ and dividing by $r^4$ gives
+$(H_0)_\eta(r,\theta(r))=O(r^5)$. This differentiation is valid
+coefficientwise because the series is analytic in both arguments.
+The chain rule then gives $(H_0)_r(r,\theta(r))=O(r^6)$.
+The curve $(r,\theta(r),0)$ is described in the new coordinates by
+$\eta=\psi(x)$, $w=0$, with
+\[
+ \psi(x)=\tfrac32x^2+19x^3+O(x^4),\qquad
+ g(x,\psi(x))=2x+21x^2+O(x^3).
+\]
+In particular $v=2/3-17x/3+O(x^2)$. At fixed $x$, the derivative
+$H_\eta$ on the curve is still $O(x^5)$ by the two partial derivative
+bounds and the analytic clock factor. Since $x=r+O(r^3)$ there, the
+eighth coefficient is unchanged. Finally $H_{\eta\eta}(0,0)=3$ by the
+leading term of $H_0$ at $x=r=0$. These are exactly the affine data
+in \eqref{eq:data}.
+
+\paragraph{Independent graph check.}
+An alternative finite calculation avoids exponentiating either matrix.
+Put $Y=y+x^2/2$ in the original coordinates and write $G_\pm,Z_\pm$
+for the derivatives of $Y,z$ under the original fields. Solve for the
+minus-invariant graph $z=P(x,Y)$ through $P(0,Y)=f(Y)$. Its equation is
+\[
+ P_x=P_Y G_-(x,Y,P)-Z_-(x,Y,P)+87P P_x .
+\]
+The right side at weight $j$ uses only $P$ through weight $j$, since
+$G_-$ starts in weight two and $P$ starts with $x^2/2$. Integration
+in $x$ therefore determines each successive part. Compute $P$ through
+weight nine, since $P_x$ lowers weight by one. At
+$Y=3x^2/2+9x^3/4-683x^4/4$ this gives
+\[
+ Z_+-(1-87P)P_x-P_YG_+=-\tfrac{369589791}{1120}x^8+O(x^9)
+\]
+on the graph. The graph agrees through weight eight with the image of
+$w=0$ under the chart above. This check is optional for the proof.

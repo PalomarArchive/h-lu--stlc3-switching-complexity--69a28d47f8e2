@@ -16,3 +16,7 @@
 /roots
 /declarations.tsv
 /export
+
+# Local formalization builds
+formal/.lake/
+formal/.build/

@@ -1,0 +1,30 @@
+Verified ESM_1.zip 82adc08aed96c762656e28a02a9e8aa7550ab01e6271e9fc89719cff1aa16ccc
+Before closing. Fixed smoothing 1/2000. Delta uses printed values.
+aff end N=372 b=0.835736 depth=-0.446535 optimal_ref=-0.431732 delta=-0.014803
+aff end N=580 b=1.303030 depth=0.427576 optimal_ref=0.411033 delta=+0.016543
+aff end N=1484 b=0.817294 depth=-0.502237 optimal_ref=-0.497073 delta=-0.005164
+aff end N=2316 b=1.275508 depth=0.390280 optimal_ref=0.385342 delta=+0.004938
+aff end N=5932 b=0.808472 depth=-0.531771 optimal_ref=-0.529926 delta=-0.001845
+aff end N=9268 b=1.263135 depth=0.374967 optimal_ref=0.373241 delta=+0.001726
+aff pc N=20 b=0.797466 depth=-2.101779 optimal_ref=-1.472580 delta=-0.629199
+aff pc N=32 b=1.275946 depth=0.562831 optimal_ref=0.622714 delta=-0.059883
+aff pc N=200 b=0.797425 depth=-1.534704 optimal_ref=-1.473097 delta=-0.061607
+aff pc N=314 b=1.251957 depth=0.586560 optimal_ref=0.592955 delta=-0.006395
+aff pc N=2006 b=0.799817 depth=-1.449288 optimal_ref=-1.443646 delta=-0.005642
+aff pc N=3136 b=1.250361 depth=0.590277 optimal_ref=0.590873 delta=-0.000596
+quad end N=1556 b=0.798791 depth=-0.577201 optimal_ref=-0.567235 delta=-0.009966
+quad end N=2436 b=1.250549 depth=0.358200 optimal_ref=0.360562 delta=-0.002362
+quad end N=6232 b=0.800036 depth=-0.564564 optimal_ref=-0.562360 delta=-0.002204
+quad end N=9736 b=1.249863 depth=0.359357 optimal_ref=0.359860 delta=-0.000503
+quad end N=24924 b=0.799962 depth=-0.563089 optimal_ref=-0.562648 delta=-0.000441
+quad end N=38944 b=1.249949 depth=0.359853 optimal_ref=0.359948 delta=-0.000095
+quad pc N=20 b=0.828251 depth=-1.665646 optimal_ref=-1.124965 delta=-0.540681
+quad pc N=30 b=1.242377 depth=0.509125 optimal_ref=0.580254 delta=-0.071129
+quad pc N=194 b=0.803404 depth=-1.461974 optimal_ref=-1.400296 delta=-0.061678
+quad pc N=302 b=1.250659 depth=0.584580 optimal_ref=0.591263 delta=-0.006683
+quad pc N=1932 b=0.800091 depth=-1.446159 optimal_ref=-1.440300 delta=-0.005859
+quad pc N=3018 b=1.249831 depth=0.589557 optimal_ref=0.590178 delta=-0.000621
+quad pc N=6108 b=0.799892 depth=-1.444566 optimal_ref=-1.442731 delta=-0.001835
+quad pc N=9546 b=1.250125 depth=0.590360 optimal_ref=0.590564 delta=-0.000204
+12 affine and 14 quadratic prefixes. All b and signed optimal_ref columns agree.
+The 14 quadratic depths are numerical. No limit is inferred from finite samples.

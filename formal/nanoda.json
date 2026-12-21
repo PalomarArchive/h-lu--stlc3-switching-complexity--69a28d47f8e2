@@ -1,0 +1,29 @@
+{
+  "use_stdin": true,
+  "num_threads": 2,
+  "pp_to_stdout": true,
+  "pp_declars": [
+    "Switching.State",
+    "Switching.Mode",
+    "Switching.field",
+    "Switching.Arc",
+    "Switching.Positive",
+    "Switching.reach",
+    "Switching.STLC",
+    "Switching.UniformBound",
+    "Switching.arc_iff",
+    "Switching.negative_requires_many",
+    "Switching.counterexample",
+    "Switching.matching",
+    "Switching.odd_exact"
+  ],
+  "nat_extension": true,
+  "string_extension": true,
+  "print_success_message": true,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "unpermitted_axiom_hard_error": true
+}

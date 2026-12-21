@@ -1,0 +1,273 @@
+\section{A curve that controls the sign of the height}\label{sec:coordinates}
+
+Use analytic coordinates $(x,\eta,w)$ tangent to the identity, fixing
+the $z$-axis pointwise, and a common change of clock
+$\dd\hat t=\omega(x,\eta,w)\dd t$, where $\omega$ is analytic, positive
+near zero and $\omega(0)=1$. The equations in $\hat t$ will be
+\begin{equation}\label{eq:w}
+ \dot x=2p-1,\qquad
+ \dot\eta=p\bigl(g(x,\eta)+a(x,\eta,w)w\bigr),\qquad
+ \dot w=p\bigl(H(x,\eta)+b_0(x,\eta,w)w\bigr).
+\end{equation}
+All functions are analytic. Such a change of clock preserves the
+alphabet and the number of pieces. In either direction each constant
+piece has a positive duration obtained by integration along the same
+arc. On a small word from zero the two total durations are in ratio
+$1+O(\hat\tau)$, where $\hat\tau$ is its duration in $\hat t$.
+This follows uniformly from boundedness of the fields on a fixed ball
+and the resulting $O(\hat\tau)$ displacement.
+
+We require an analytic curve $\eta=\psi(x)$ and constants
+$c,\beta,d>0$, $0<\nu<1$, $\nu_1\ne0$ such that
+\begin{equation}\label{eq:speed}
+\begin{aligned}
+ \psi(x)&=cx^2+O(x^3),\qquad
+ v(x)=g(x,\psi(x))/\psi'(x)=\nu+\nu_1 x+O(x^2),\\
+ H(x,\psi(x))&=-d x^8+O(x^9),\qquad
+ H_\eta(x,\psi(x))=O(x^5),\qquad H_{\eta\eta}(0,0)=2\beta .
+\end{aligned}
+\end{equation}
+Here $v$ has a removable singularity at zero.
+In particular $g(0,0)=0$ and $\kappa=g_x(0,0)=2c\nu>0$.
+Work where $v$ stays strictly between $\nu/2$ and $1$, $|v'|$
+is bounded away from zero, $g_x>0$ and $|\psi'(x)|\asymp|x|$.
+For the two systems these coefficients are
+\begin{equation}\label{eq:data}
+ (c,\nu,\nu_1,\beta,d)=
+ \begin{cases}
+ (3/2,\,2/3,\,-17/3,\,3/2,\,369589791/1120)&\text{for \eqref{eq:aff}},\\
+ (1,\,1/2,\,1/8,\,1,\,7/16)&\text{for \eqref{eq:pair}}.
+ \end{cases}
+\end{equation}
+
+For \eqref{eq:pair} take $\eta=y$, $P=x^3+y^2$, $w=z-P$,
+$\omega=1$, $g=x+(x+y/2)^2$. Direct differentiation gives
+\[
+ H=(y-x^2)^2-xy^2+x^3y+\tfrac12 y^3-\tfrac14 P^2,\qquad
+ a=0,\quad b_0=x+y-P/2-w/4.
+\]
+Indeed $H(x,x^2+x^3/2+b x^4)=(b^2+b/2-3/8)x^8+O(x^9)$.
+Substituting $\psi=x^2+x^3/2-x^4/4$ verifies \eqref{eq:speed}.
+The affine calculation uses only finite matrix products and is given
+in Appendix~\ref{sec:affine}.
+
+\paragraph{Measuring time.}
+Consider a word of duration $\hat\tau$ in the new clock with final
+$x=0$. Set
+\[
+ s(\hat t)=\int_0^{\hat t} p\,d\hat t,\qquad
+ L=s(\hat\tau)=\hat\tau/2,\qquad r=\max |x|\le L.
+\]
+View a piece with $p>0$ in the variable $s$. Such a piece will be called
+active. It has constant slope $b=dx/ds=2-1/p\le1$. A piece with $p=0$
+is a downward jump of $x$ in this description. In the clock $\hat t$ the
+jump takes exactly its length and uses $F_-$, with $\eta,w$ unchanged.
+Conversely, a segment of length $h>0$ in $s$ with constant slope
+$b\le1$ uses $p=1/(2-b)$ for duration $(2-b)h$ in $\hat t$. The endpoint
+class allows only $b=1$ on active pieces. With $N$ switches and $q$
+active pieces, merging equal neighbors gives
+\begin{equation}\label{eq:q}
+ q\le N/m+1,\qquad m=2\ \text{or}\ 1
+\end{equation}
+for $\bang$ and $\pc$, respectively. Integrals in $s$ ignore jump instants.
+We keep both one-sided values of $x$ when discussing its range.
+
+\paragraph{A scalar comparison on the same word.}
+In the rest of the proof let $y$ denote the auxiliary solution
+$y'=g(x,y)$, $y(0)=0$, continuous at the jumps, where prime on a
+trajectory means differentiation in $s$. Set
+\[
+ e=y-\psi(x),\qquad E=\beta\int_0^L e^2\dd s,\qquad
+ J=\int_0^L x^8\dd s,\qquad U=\sup_{[0,L]}|w|.
+\]
+With constants independent of the number of pieces we have
+\begin{equation}\label{eq:key}
+ U\le C(E+J),\qquad
+ \|\eta-y\|_\infty\le CL U,\qquad
+ |w(L)-E+dJ|\le CL(E+J).
+\end{equation}
+Indeed $|y|\le CLr$ by Gronwall, and the difference equation for
+$\eta-y$ gives the middle bound. Taylor's formula, \eqref{eq:speed}
+and $|x|^5|u|\le |x|(u^2+x^8)/2$ give
+\[
+ |H(x,\eta)-\beta(\eta-\psi)^2+d x^8|
+ \le CL\bigl((\eta-\psi)^2+x^8\bigr).
+\]
+With $\widetilde E=\beta\int(\eta-\psi)^2\dd s$, variation of constants
+in \eqref{eq:w} along the actual solution has weight
+$\exp(\int_s^L b_0\dd s')=1+O(L)$. Thus $U\le C(\widetilde E+J)$
+and $|w(L)-\widetilde E+dJ|\le CL(\widetilde E+J)$. Cauchy--Schwarz
+gives
+\[
+ |\widetilde E-E|\le C(L^{3/2}U\sqrt E+L^3 U^2)\le CL(E+U)
+\]
+since $U$ is bounded. Absorbing the $CLU$ term proves \eqref{eq:key}.
+In particular a negative-axis endpoint requires $E\le CJ\le CL r^8$,
+has depth at most $CL^9$ and satisfies $|y(L)|\le CL^{10}$.
+
+\subsection{The cost on every word}\label{sec:roughlower}
+On any active piece set
+\[
+ c_g(x,y)=\int_0^1 g_y(x,\psi(x)+t e)\dd t,\qquad
+ M(s)=\exp\left(-\int_{\text{start}}^s c_g(x,y)\dd s'\right).
+\]
+Since $g(x,y)-g(x,\psi)=c_g e$, one has
+\begin{equation}\label{eq:e}
+ (Me)'=M\psi'(x)(v(x)-b),\qquad M=1+O(L).
+\end{equation}
+We will use the elementary estimate
+\begin{equation}\label{eq:lin}
+ \int_I f^2\ge u^2 h^3/12
+ \quad\text{if } |I|=h,\quad |f'|\ge u
+ \ \text{with fixed sign}.
+\end{equation}
+It follows by integrating $(f(t)-f(s))^2\ge u^2(t-s)^2$ on $I^2$ and
+dropping the squared mean.
+
+\begin{lemma}\label{lem:coarse}
+For every return to $x=0$ with $r>0$ one has
+\[
+ E\ge c_0\, r^{j+2}/q^{j-1}
+\]
+with $j=3$ for endpoint controls and $j=5$ for arbitrary piecewise
+constant amplitudes.
+\end{lemma}
+\begin{proof}
+If $x$ attains $r$, the portions with positive slope cover the band
+$[r/2,r]$ on the way out. If it attains $-r$, use $[-r,-r/2]$ on the
+way back. Downward jumps cannot replace these increasing crossings.
+The positive lengths in $x$ of the clipped segments thus sum to at least
+$r/2$, with at most $q$ terms.
+
+On a clipped segment of $x$-length $\ell$, the length in $s$ is at
+least $\ell$. If $b=1$, the right side of \eqref{eq:e} has fixed
+sign and modulus at least $c_1 r$. This costs at least
+$c_2 r^2\ell^3$ by \eqref{eq:lin}. For $0<b\le1$, on the first or
+the last quarter in $x$ we have $|v-b|\ge c_3\ell$ with constant sign,
+by strict monotonicity, the lower bound on $|v'|$ and comparison
+with the midpoint value. The cost there
+is at least $c_4 r^2\ell^5$. Summing and using convexity proves the claim.
+\end{proof}
+
+For a negative-axis endpoint $r>0$, since $r=0$ forces $y=\eta=w=0$.
+Combining the lemma with \eqref{eq:key} gives
+\begin{equation}\label{eq:scale}
+ q^{j-1}L r^{6-j}\ge c_5,\qquad
+ q\ge c_6 L^{-\gamma},\qquad \gamma=(7-j)/(j-1).
+\end{equation}
+This excludes \emph{every} fixed switch budget for all sufficiently
+small times. If $N T^\gamma$ stays bounded on a sequence of words
+ending on the negative axis in time less than $T$, then
+$r\asymp L\asymp T$ and $q\asymp L^{-\gamma}$.
+
+\subsection{Converting a negative endpoint into a ball}\label{sec:close}
+\begin{lemma}\label{lem:close}
+Given any $0<\eps<1$, three more endpoint pieces from $(0,\eta_0,-B)$
+in the new coordinates cover the original ball $B(0,(1-\eps)B)$ in
+time at most $C_\eps B^{1/5}$ as $B\downarrow0$ and
+$\eta_0=o(B^{2/5})$.
+\end{lemma}
+\begin{proof}
+Put $\sigma=B^{1/5}$ and scale $(x,\eta,w,\hat t)$ by
+$(\sigma,\sigma^2,\sigma^5,\sigma)$, respectively. By
+\eqref{eq:speed} and Taylor expansion in $\eta-\psi$, the scaled fields
+extend smoothly through $\sigma=0$, where in coordinates $(X,Y,W)$
+they become
+\[
+   (-1,0,0),\qquad (1,\kappa X,\beta(Y-cX^2)^2).
+\]
+Start at $(0,0,-1)$ and use $+,-,+$ for scaled durations
+$A,D,C$. Then $X=A-D+C$ and
+$Y=\kappa(A^2+X^2-(A-D)^2)/2$. Along the family
+$(A,D,C)=(a,2a,a)$ the terminal horizontal point is zero, and
+$Y=\kappa X^2/2$ on the two positive pieces. Thus
+\[
+ W_{\rm end}=-1+\tfrac25\beta(c-\kappa/2)^2 a^5 .
+\]
+The horizontal determinant in $(D,C)$ is $\kappa a$ and the vertical
+derivative along this family is positive for $a>0$, since
+$\kappa/2=c\nu<c$. The endpoint map is regular. The inverse function
+theorem with parameters $\sigma,\eta_0/\sigma^2$ and compactness give
+a uniform open tube around the scaled segment $X=Y=0$,
+$-1+\eps/2\le W\le 1$, with bounded positive durations for small
+parameters. In the specified original ball $X,Y=o(1)$ and
+$W=z/B+O(B)$ uniformly, since the change of coordinates is tangent to
+the identity. The clock factor stays bounded away from zero. This proves
+the assertion.
+\end{proof}
+
+The fixed center matters. Starting instead at zero, the same scaled
+map is regular at $(a,2a,a)$ for fixed $a>0$, now at positive height.
+Its image contains a fixed open ball in scaled coordinates for small
+$\sigma$. Taking $\sigma$ to be a sufficiently small multiple of $T$
+keeps the total time below $T$. The inverse scaling and the locally
+bi-Lipschitz chart give an off-center ball of radius $c_1T^5$ with
+only two switches.
+
+\section{Finite words that attain the two orders}\label{sec:construction}
+We construct endpoints with $x=0$ and $w<0$. In this section and
+Section~\ref{sec:optimal}, $L_0$ denotes the prescribed duration of
+the reference arcs in active time. The actual active duration is
+$L=\hat\tau/2$ as before. Only the nodes come from the reference
+arcs. We join them by finite words, first matching $x$ and the auxiliary
+$y$ and then using \eqref{eq:key} to control the true $\eta$.
+
+\paragraph{The two arcs.}
+Solve $x_*'=v(x_*)$ forward from $x_*(0)=0$ and backward from
+$x_*(L_0)=0$. At a unique intermediate time $s_0$ the two values have
+equal $\psi$, by strict increase of $\psi$ on the forward arc and
+strict decrease along the backward solution read in increasing time.
+Use the first solution up to $s_0$ and the second thereafter, with one
+downward jump between them. Set $y_*=\psi(x_*)$. Then $y_*'=g(x_*,y_*)$
+on the arcs. From \eqref{eq:speed},
+\begin{equation}\label{eq:tent}
+ s_0/L_0\to 1/2,\qquad |x_*(L_0t)|/L_0\longrightarrow
+ Q_\tri(t)=\nu\min(t,1-t)
+\end{equation}
+uniformly on $[0,1]$ for the second limit, including both jump values.
+In fact the two solutions are $\nu s+O(L_0^2)$ and $\nu(s-L_0)+O(L_0^2)$,
+and matching their heights gives $s_0=L_0/2+O(L_0^2)$.
+
+Divide each arc into intervals of length $h$ comparable to $L_0/q$,
+with $q$ intervals in all. Write $x_i,x_{i+1}$ for the endpoints
+on one interval and $y_i=\psi(x_i)$. We give two constructions.
+
+\paragraph{Endpoint pieces.}
+Starting at $x_i$, move left using $F_-$ to some
+$\xi\in[x_{i+1}-h,x_i]$, use $F_+$ for duration $h$ in $\hat t$, then move left to
+$x_{i+1}$. Choose $\xi$ so that the final $y$ is $y_{i+1}$. At the
+lower choice the line $\xi+u$ lies below $x_*(s_i+u)$ except at the
+right endpoint. At the upper choice it lies above except at the left
+endpoint, since $v<1$. The scalar equation for $y$ and $g_x>0$ give
+strict bracketing, hence an interior choice. During the active piece
+$x-x_*=O(h)$, $y-y_*=O(h^2)$ and $e=O(L_0h)$. These estimates follow
+from the slope bound and the scalar difference equation. Merge adjacent
+negative pieces, including the middle jump. There are at most $2q+1$
+pieces, and $E\le C L_0^5/q^2$.
+
+\paragraph{Constant amplitudes in the interval.}
+Join $x_i$ to $x_{i+1}$ by one constant slope $b$ in active time.
+Take $b$ between the minimum and maximum of $v$ on the interval in
+$x$. For the extreme choices, \eqref{eq:e} gives opposite signs of
+the final $e$, since $\psi'$ has one sign on each arc. By continuity
+one choice gives $e=0$ at the end. Then
+$|v-b|\le Ch$, the actual active duration is
+$\ell=h(1+O(h))$, and $|e|\le CL_0h^2$ by \eqref{eq:e}. There are
+$q+1$ pieces including the jump and $E\le C L_0^7/q^4$.
+Thus $L=L_0(1+o(1))$ in this construction and $L=L_0$ in the endpoint
+construction. In both cases $E,J$ are integrated over the actual word.
+
+\paragraph{Conclusion of Theorem~\ref{thm:orders}.}
+In both constructions $x$ and the auxiliary $y$ return to zero.
+The duration in $\hat t$ is twice the actual active time. Also
+$J/L_0^9\to\int_0^1 Q_\tri^8\dd t>0$ as $L_0\to0$ and $q\to\infty$,
+by \eqref{eq:tent} and the $O(h)$ displacement on each interval,
+whose relative length change tends to zero.
+Take $q=\lceil M_0 L_0^{-\gamma}\rceil$ with $M_0$ large and fixed.
+Then \eqref{eq:key} gives $w=-B$ with $B\asymp L_0^9$ and
+$|\eta|\le CL_0^{10}=o(B^{2/5})$ at the end. For $L_0=T/4$,
+Lemma~\ref{lem:close} with $\eps=1/2$ fits in the remaining time, since
+$B^{1/5}=o(T)$. It gives a ball by actual positive-time words.
+The lower bounds follow from \eqref{eq:scale}, and
+\eqref{eq:key} bounds the inradius above. This completes the proof.
+\hfill$\square$

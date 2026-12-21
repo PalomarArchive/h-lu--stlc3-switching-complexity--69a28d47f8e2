@@ -1,0 +1,297 @@
+\documentclass[11pt,a4paper]{article}
+% Keep pdfTeX's trailer independent of the build directory.
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\usepackage[a4paper,left=27mm,right=27mm,top=25mm,bottom=26mm,headheight=14pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,microtype,xcolor,fancyhdr}
+\usepackage{hyperref}
+\urlstyle{same}
+\definecolor{navy}{HTML}{194D61}
+\hypersetup{colorlinks=true,linkcolor=navy,citecolor=navy,urlcolor=navy,
+pdftitle={Sharp Switching Counts for Small-Time Local Controllability in Dimension Three},pdfauthor={Haibo Lu}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\itshape Sharp switching counts in dimension three}
+\fancyhead[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0.25pt}
+\setlength{\parindent}{1.15em}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{1.6em}
+\raggedbottom
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{prop}[theorem]{Proposition}
+\newtheorem{cor}[theorem]{Corollary}
+\numberwithin{equation}{section}
+\newcommand{\R}{\mathbb R}
+\newcommand{\dd}{\,d}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\intt}{\operatorname{int}}
+\newcommand{\bang}{\mathrm{end}}
+\newcommand{\pc}{\mathrm{pc}}
+\newcommand{\tri}{\triangle}
+\newcommand{\astar}{A_{\tri}}
+\newcommand{\bstar}{B_{\tri}}
+\newcommand{\rstar}{R_*}
+\newcommand{\Cstar}{C_*}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\e}{\mathrm e}
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\LARGE\bfseries Sharp Switching counts for small-time local\\[3pt]
+controllability in dimension three\par}
+\smallskip
+{\small Haibo Lu \quad$\cdot$\quad Shanghai Institute of Technology, Shanghai, China\par}
+{\small Corresponding author: \href{mailto:luhaibo1985@gmail.com}{luhaibo1985@gmail.com}\par}
+{\small 21 December 2026}
+\end{center}
+\begin{abstract}
+Suppose that a finite family of real analytic vector fields is small-time
+locally controllable at the origin. Agrachev asked whether a single
+switch bound for that family suffices to reach a neighborhood of the
+origin for every positive time budget. We give a counterexample with
+two fixed affine fields in three dimensions and a direct proof of the
+positive result in dimensions one and two. Thus three is the least
+dimension in which the bound can fail. Both the affine pair and a
+second, quadratic pair are small-time locally controllable by finite
+concatenations of positive-time flows. For each pair we determine the
+minimum number of switches needed to cover some neighborhood of the
+origin in total time strictly less than $T$. As $T$ tends to zero,
+this minimum is asymptotic to a positive constant times $T^{-2}$ for
+switching between the given fields and to a positive constant times
+$T^{-1/2}$ if each piece may use any constant convex combination.
+We compute all four constants and determine how the scaled switch
+budget governs the radius of the largest reachable ball centered at zero.
+\end{abstract}
+\noindent\textbf{Keywords}\quad Small-time local controllability, switched systems,
+geometric control, reachable sets, switching complexity.
+
+\section{The question and the dimension threshold}\label{sec:question}
+Fix a finite family $\mathcal F$ of real analytic vector fields near
+$0\in\R^n$. Let $\cA_T^{\bang}(N)$ consist of endpoints from zero of
+nonempty concatenations of flows of fields in $\mathcal F$, with positive
+durations of sum $\tau<T$ and at most $N$ changes of field. This means
+at most $N+1$ pieces after merging equal neighbors, or exactly $N+1$
+by subdivision. Write $\cA_T^{\bang}(\infty)$ for the union over finite $N$.
+Small-time local controllability (STLC) means
+$0\in\intt\cA_T^{\bang}(\infty)$ for every $T>0$.
+For each such $T$ a finite bound $N_T$ then suffices
+\cite[Sections 1.1--1.2]{Agr}. Agrachev's question (c) asks whether
+one may take a single $N=N(\mathcal F)$ for all $T>0$. The neighborhood
+may shrink with $T$ and the word may depend on the target.
+
+Agrachev records a positive answer for $n\le2$, citing Petrov (1976)
+\cite{Pet76} for the plane, and a four-dimensional counterexample
+due to Kawski \cite{Kaw}. We prove that \emph{three is the least
+dimension in which (c) fails}. Two fixed affine fields already suffice.
+Appendix~\ref{sec:low} proves the low-dimensional bound directly.
+Appendix~\ref{sec:four} gives a short independent three-dimensional
+example with four fields.
+
+Our \emph{affine pair} on $\R^3$ is
+\begin{equation}\label{eq:aff}
+\begin{aligned}
+ F_-&=\left(-1+87z,\ x+(13y+97z)/2,\ -x-y/2+53z/2\right),\\
+ F_+&=\left(1-87z,\ x-(5y+81z)/2,\ x+y/2-49z/2\right).
+\end{aligned}
+\end{equation}
+The \emph{quadratic pair} is
+\begin{equation}\label{eq:pair}
+\begin{aligned}
+ F_-&=(-1,0,-3x^2),\\
+ F_+&=\left(1,\ x+(x+y/2)^2,\
+        3x^2+2xy+y^2+(x+y)z-z^2/4\right).
+\end{aligned}
+\end{equation}
+For each pair write $\dot q=(1-p)F_-+pF_+$. The original problem
+($\bang$) allows only $p\in\{0,1\}$. In the extended problem ($\pc$)
+each piece may use any constant $p\in[0,1]$.
+
+For $\cA_T^{\pc}(N)$ we count each change of $p$ as one switch
+and again require positive durations with sum strictly less than $T$.
+Both classes use only finite words, even for $N=\infty$.
+For $*\in\{\bang,\pc\}$ let
+\[
+ \begin{aligned}
+ N_*(T)&=\min\{N\in\mathbb N_0:0\in\intt\cA_T^*(N)\},\\
+ R_N^*(T)&=\sup\bigl(\{0\}\cup\{r>0:B(0,r)\subset\cA_T^*(N)\}\bigr).
+ \end{aligned}
+\]
+Here $\mathbb N_0=\{0,1,\ldots\}$ and $\min\varnothing=\infty$. The ball is open, Euclidean
+and centered at zero in the original coordinates. We call $R_N^*$ the
+\emph{centered inradius} and suppress the superscript when the class is
+fixed. No radius is prescribed in defining $N_*$. In particular
+$N_{\pc}\le N_{\bang}$ and $R_N^{\pc}\ge R_N^{\bang}$.
+
+\begin{theorem}\label{thm:orders}
+Each pair is STLC using just its two fields. For small $T$,
+\[
+ N_{\bang}(T)\asymp T^{-2},\qquad N_{\pc}(T)\asymp T^{-1/2},
+ \qquad R_\infty(T)\asymp T^9
+\]
+where the last estimate holds for both classes. In each class the indicated
+order of switches suffices to cover $B(0,c_0T^9)$ for some $c_0>0$.
+\end{theorem}
+
+Thus in the original finite-family problem each pair satisfies
+Agrachev's (b) and fails (c). Indeed $c_0 T^9\ge T^{10}$ for all
+sufficiently small $T$. The affine example uses the least possible
+polynomial degree and number of fields. Constant fields commute, so
+one can group all durations by field. A single field gives at most a curve.
+
+In Table~\ref{tab:constants}, $m$ relates active pieces to switches
+by \eqref{eq:q} and $j$ is the power of the piece length in the local
+squared error. We write $[u]_+=\max\{u,0\}$.
+\begin{table}[!htb]
+\centering
+\caption{Switch exponents and leading constants for the two pairs.}\label{tab:constants}
+\smallskip
+\begin{tabular}{@{}lcccccc@{}}
+\hline
+Class & Values of $p$ & $m$ & $j$ & $\gamma$ &
+$\Cstar$ for \eqref{eq:aff} & $\Cstar$ for \eqref{eq:pair}\\ \hline
+$\bang$ & $\{0,1\}$ & 2 & 3 & 2 &
+$(105815808/3079914925)^{1/2}$ & $9216\sqrt{35}/175$\\
+$\pc$ & $[0,1]$ & 1 & 5 & $1/2$ &
+$(1170450000/295795029397)^{1/4}$ & $20\sqrt7/49$\\ \hline
+\end{tabular}
+\end{table}
+
+\begin{theorem}\label{thm:sharp}
+For each pair and each class, $N_*(T)\sim\Cstar T^{-\gamma}$ as
+$T\downarrow0$, with the parameters of Table~\ref{tab:constants}.
+If $N=N(T)$ and $NT^\gamma\to\lambda\in[0,\infty]$, then
+\begin{equation}\label{eq:law}
+ \frac{R_N(T)}{T^9}\longrightarrow
+ \rstar\left[1-\left(\frac{\Cstar}{\lambda}\right)^{j-1}\right]_+,\qquad
+ \rstar=\begin{cases}
+ 123196597/11287019520&\text{for \eqref{eq:aff}},\\
+ 7/(9\cdot 2^{29})&\text{for \eqref{eq:pair}}.
+ \end{cases}
+\end{equation}
+The right side is zero at $\lambda=0$ and $\rstar$ at $\lambda=\infty$.
+The latter limit includes $R_\infty$. If $\lambda<\Cstar$, the open
+negative $z$-axis is missed altogether for small $T$.
+\end{theorem}
+
+In particular, at $\lambda=\Cstar$ the conclusion is $R_N(T)=o(T^9)$.
+Indeed $N_*(T)$ and $N_*(T)-1$ have the same scaled limit
+$\Cstar$, but only the first puts zero in the interior.
+As $T\downarrow0$, halving the time budget multiplies the minimum
+switch count by a factor approaching $4$ for the two fields alone
+and $\sqrt2$ for piecewise constant convex combinations.
+
+Sections~\ref{sec:coordinates}--\ref{sec:construction} prove
+Theorem~\ref{thm:orders}. Sections~\ref{sec:limits}--\ref{sec:optimal}
+give the sharp bounds by controlling the cost on every word, then
+matching that cost with actual pieces. Section~\ref{sec:family} gives
+unbounded growth exponents as the polynomial degree varies.
+Appendix~\ref{sec:affine} verifies the affine coefficients.
+
+\paragraph{The planar criterion.}
+For finitely many analytic fields and piecewise constant controls,
+Petrov's normal local controllability requires that for each $T>0$
+all points in some neighborhood can be steered \emph{to} zero in time
+less than $T$. In the plane this holds if and only if the initial velocities
+positively span the plane or one of eight types of control combinations
+occurs \cite[Definition 2 and p.~963]{Pet69}. Petrov \cite[pp.~2214--2216]{Pet76}
+allows self-reachability by convention and refers back to this criterion.
+See \cite[p.~743]{Pet79} for proof references. Reversing paths for
+$-\mathcal F$ preserves time and switch counts. The definition itself
+gives no uniform count. Proposition~\ref{prop:plane} supplies it,
+including a positive-time return to zero, independently of the classification.
+
+\paragraph{Four dimensions and convexification.}
+Kawski \cite[Claims 1--2]{Kaw} considers
+\[
+ \dot x_1=u,\qquad \dot x_2=x_1,\qquad \dot x_3=x_1^3,\qquad
+ \dot x_4=x_3^2-x_2^7.
+\]
+For every prescribed final time and every positive amplitude bound,
+Kawski obtains a neighborhood of zero using bounded measurable inputs.
+For each fixed bound on the number of sign changes of the primitive
+$x_1$, all sufficiently short returns to $x_1=0$ have $x_4\ge0$.
+For piecewise constant inputs $x_1$ is piecewise linear, so the
+piece count bounds the sign changes without equaling them in general.
+See \cite[p.~7, example (5), and Section 5]{AG} for the fixed-piece
+obstruction and fast-switching variations.
+
+Write the system as $f+ug$, $|u|\le1$. The fields $f\pm g$ have full
+Lie rank near zero, by $g,[g,f],h=\operatorname{ad}_g^3 f$ and
+$[h,[h,f]]$ at zero. To pass to these fields, use the convexification
+argument of Agrachev and Gamkrelidze \cite[pp.~2--5]{AG}.
+For small $0<S<T$, let $D_S$ consist of endpoints from zero at time
+$S$ with measurable inputs in $[-1,1]$. Two-field words of duration
+$S$ approximate every point of $D_S$. On each cell use the fields
+in proportions giving the mean control, omitting zero lengths. Freezing
+the state costs $O(\delta^2)$ on a cell of length $\delta$, so Gronwall
+gives convergence as the mesh tends to zero. At any $q\in\intt D_S$
+the reversed fields also have full rank. By local accessibility their
+positive-time words from $q$ of duration less than $T-S$ reach an open
+patch in $D_S$. An approximating word from zero hits the patch.
+Reversing the last leg reaches $q$ exactly. This proves two-field STLC
+without controlling the piece count.
+
+Our pairs have full Lie rank near zero by STLC and the analytic
+orbit theorem \cite[Theorem 1]{AG}. The same argument with
+$\cA_S^{\pc}(\infty)$ in place of $D_S$ gives
+$R_\infty^{\pc}(S)\le R_\infty^{\bang}(T)\le R_\infty^{\pc}(T)$.
+Taking $S=(1-\eps)T$ and then $\eps\downarrow0$ transfers the
+unrestricted power law with its leading constant. The finite-budget
+profile \eqref{eq:law} requires separate estimates.
+
+\paragraph{Related manuscripts and the present estimates.}
+The author's four-dimensional preprint
+\href{https://hexagonmath.org/2612.04359v1}{Hexagon 2612.04359v1}
+(2026) also addresses (c). For the four vertex fields in its (1.8),
+Corollary~1.3 states STLC, failure of a uniform bound and the limit
+$T^2\log R_\infty(T)\to-1120/9$. Proposition~5.1 there uses moment
+matching on a grid to pass from two measurable inputs to vertex
+fields with time to spare. The proof on p.~11 uses the orthogonality
+of $s^2-s+1/6$ to $1,s$ on $[0,1]$, the same quadratic projection as
+in \eqref{eq:quad} below. For $K_0$ pieces of total time $\tau$, its
+cost on one long piece and its bound on the total gain require
+$\tfrac5{144}(\tau/(2K_0))^5<\tau^7/28$ to reach the negative vertical
+half-axis. This already implies $K_0\gtrsim\tau^{-2/5}$.
+
+Here we work in dimension three with just two fields.
+Lemma~\ref{lem:local} sums the weighted costs over the effective pieces.
+Lemma~\ref{lem:mom} bounds the gain relative to this cost for all
+limiting paths. Section~\ref{sec:optimal} realizes compatible offsets
+at the shared nodes and recovers centered balls for each scaled budget.
+
+For both our pairs, setting $p=(1+u)/2$ gives a drift vanishing at zero.
+Theorem~1.2 of the author's manuscript
+\emph{Reachable balls and finite jets for small-time local controllability
+in dimension three}
+(\href{https://github.com/h-lu/three-dimensional-stlc-finite-jets/blob/c4b6923bade233b60f78725af376ffcdf3c8f3fb/intro.tex#L16-L73}{commit \texttt{c4b6923}})
+treats power-law balls and
+finite Taylor jets with measurable cube-valued inputs and $0\le\tau\le T$.
+Its order parameter measures Taylor degree. See also Jafarpour
+\cite{Jaf} on perturbations. A power-law ball estimate alone gives
+neither a uniform switch bound nor our optimal asymptotics.
+Our proofs are independent of both manuscripts.
+
+Beauchard and Marbach \cite[Appendix A.1]{BM} compare different control
+bounds in polynomial examples. Z.~Sun's preprint
+\href{https://hexagonmath.org/2612.02017v1}{Hexagon 2612.02017v1}
+(2026) studies orders of endpoint variations for polynomial integrators
+and constraints on smooth finite words. Our target is a whole
+neighborhood at each time budget, with no smooth dependence of the
+word on the target or on $T$ required.
+
+\clearpage
+\input{coordinates}
+\input{sharp}
+\input{family}
+\appendix
+\input{four}
+\input{affine}
+\clearpage
+\input{low}
+\clearpage
+\input{reproduction}
+\input{declarations}
+\clearpage
+\input{references}
+\end{document}

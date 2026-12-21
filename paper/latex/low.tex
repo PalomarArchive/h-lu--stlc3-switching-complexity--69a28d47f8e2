@@ -1,0 +1,146 @@
+\section{A uniform bound in dimensions one and two}\label{sec:low}
+
+We prove the implication needed for the dimension threshold directly.
+A moving comparison graph, suggested during pre-submission review,
+handles fields that vanish at the origin.
+
+\begin{prop}\label{prop:plane}
+Let $\mathcal F$ be a finite family of real analytic fields near zero
+in $\R^n$, $n=1$ or $2$. If $\mathcal F$ is STLC, then for every $T>0$
+a neighborhood of zero is reachable in time strictly less than $T$
+by nonempty words of at most $\max\{5,|\mathcal F|\}$ positive-time
+pieces.
+\end{prop}
+
+\begin{proof}
+Write $\Phi_F^t$ for the local flow of $F$. It suffices to treat small
+$T$, so all the trajectories under consideration stay in one fixed
+coordinate neighborhood. We first record how to dispense with an empty
+word. Suppose a neighborhood $U$ is covered in time less than $T/2$
+using at most $k$ pieces, temporarily allowing the empty word for zero.
+Fix a field $F$ nonzero at zero and take $0<s<T/2$ so small that
+$\Phi_F^{-s}(0)\in U$. Appending $\Phi_F^s$ covers the neighborhood
+$\Phi_F^s(U)$ of zero with at most $k+1$ pieces, all of positive
+duration. In particular the return to zero is genuine. Only the choice
+of a target in $U$ uses the inverse flow. Such an $F$ exists by
+uniqueness and STLC.
+
+In one dimension there must be velocities of both signs at zero.
+Otherwise a closed half-line is forward invariant by scalar comparison.
+One piece covers each punctured side and the preceding argument applies.
+
+\paragraph{The velocity cone in the plane.}
+Let $V$ be the positive hull of the $F(0)$. If $V=\R^2$, there are
+$a_F>0$ with $\sum_F a_F F(0)=0$. Indeed express each $-F(0)$ in $V$
+and add the relations. In a fixed order use every field once for time
+$r a_F$. The endpoint divided by $r$ extends analytically to $r=0$
+with value $\sum_F a_F F(0)$. Two columns of its derivative in the
+coefficients are independent there. Varying those two coefficients,
+the implicit function theorem gives a regular return with positive
+coefficients for each sufficiently small $r>0$. Choose $r$ with time
+to spare. Nearby coefficients cover a neighborhood and still give
+total time below $T$.
+
+If $V$ contains no line, a linear form is strictly positive on the
+nonzero generators, by strict separation of their convex hull from zero.
+Let $s$ be the total duration on fields nonzero at zero. Gronwall's
+inequality bounds the displacement throughout by $Cs$, since the other
+fields vanish at zero. The linear form at the endpoint is therefore at
+least $cs-CTs\ge0$ for small $T$, contradicting STLC.
+
+It remains that $V$ is a line or a closed half-plane. Take the line
+$V\cap(-V)$ as horizontal. Some initial velocities on it point in each
+direction, since only generators on this line can contribute to a sum
+on the line. Call fields with such nonzero velocities horizontal.
+We shall produce points on the negative vertical half-axis by at most
+three pieces, continuously in a parameter $r>0$ tending to zero, with
+total duration tending to zero. Reflecting the vertical coordinate
+then gives the other half-axis.
+
+\paragraph{Short excursions.}
+If some initial velocity has negative vertical component, follow its
+field for time $r$, then correct the horizontal coordinate by a horizontal
+field pointing towards the vertical axis. This takes $O(r)$ time and
+changes the height by $O(r^2)$. The first horizontal displacement
+has a fixed sign for small $r$ by analyticity, or vanishes identically,
+in which case omit the correction. Transversality makes the hitting
+time continuous.
+
+Suppose now all initial vertical velocities are nonnegative.
+On each side of the vertical axis take $u=x$ or $u=-x$ so that $u\ge0$,
+and write $v$ for height. For a horizontal field $F=(P,Q)$ its orbit
+through zero is an analytic graph $f$ satisfying $f'=Q(u,f)/P(u,f)$.
+Take the lowest graph $a$ among the outgoing fields $P(0)>0$, and the
+highest graph $d$ among the incoming fields $P(0)<0$. On a sufficiently
+short interval $u>0$ each is realized by a single fixed field, by
+finiteness and analyticity. The incoming graph is extended backwards
+only to define it. Starting below $d$ near zero and using its field
+for positive time reaches the axis strictly below zero, by uniqueness
+for the scalar graph equation. The time is $O(u)$ since $P$ is
+bounded away from zero.
+
+Thus if $a(r)<d(r)$ on either side, go out to $(r,a(r))$ and return
+by the incoming field. Otherwise $\Delta=a-d\ge0$ on both sides.
+For any field $F=(P,Q)$ put
+\[
+ S_F(g)(u)=Q(u,g(u))-P(u,g(u))g'(u).
+\]
+For a field $Z$ vanishing at zero suppose
+$S_Z(a)(u)\sim-bu^k$ with $b>0$. If $\Delta(u)\sim A u^n$ with
+$A>0$ and $k<n$, insert a $Z$-piece at $(r,a(r))$ of duration
+$\sigma=C r^{n-k}$ with $Cb>A$. If $\Delta\equiv0$, take $\sigma=r$.
+During this piece $u=r(1+O(\sigma))$ by Gronwall and $Z(0)=0$.
+The relative height $h=v-a(u)$ starts at zero and satisfies
+$\dot h=S_Z(a)(u)+O(|h|)$. Hence
+$h(\sigma)=-b\sigma r^k(1+o(1))$ by variation of constants.
+The new point lies strictly below $d$ at its own horizontal coordinate,
+so the incoming field finishes the excursion. All pieces here have
+positive duration and the final hitting time varies continuously with $r$.
+
+\paragraph{Why an excursion must exist.}
+If all these tests fail on both sides, analyticity gives
+$S_Z(a)\ge-C\Delta$ for every $Z$ vanishing at zero. Indeed a negative
+leading term must have order at least that of $\Delta$, and when
+$\Delta\equiv0$ no negative term can lead. We claim that, uniformly
+for $0\le\theta\le1$, the graph $g_\theta=a-\theta\Delta$ satisfies
+\[
+ S_F(g_\theta)\ge-C_1\Delta\qquad(F\in\mathcal F)
+\]
+on both sides. For a horizontal field with orbit $f$ and $b_0=a,d$,
+\[
+ S_F(b_0)=P(u,b_0)\bigl((f-b_0)'+O(|f-b_0|)\bigr).
+\]
+For outgoing fields $f\ge b_0$ and for incoming fields $f\le b_0$.
+The derivative of a nonzero analytic difference vanishing at zero has
+the sign of its leading term on $u>0$ and dominates the error. Thus
+$S_F(a),S_F(d)\ge0$, including coincident graphs. Interpolating their
+slopes gives
+$S_F(g_\theta)=(1-\theta)S_F(a)+\theta S_F(d)+O(\Delta)$
+by bounded slopes and local Lipschitz continuity in height. For
+$Z(0)=0$, the difference from $S_Z(a)$ is
+$O(\Delta+u|\Delta'|)=O(\Delta)$, since $P_Z(u,g_\theta)=O(u)$
+and $\Delta$ is analytic. Fields with positive initial vertical
+component have $S_F(g_\theta)>0$ near zero. This proves the claim.
+
+Choose $H>C_1$ and use $g_{Ht}$ on each side for $0\le Ht\le1$.
+These graphs join to a $C^1$ function $G(t,x)$ across $x=0$ because
+their values and slopes there vanish. On the graph the time derivative
+of $v-G(t,x)$ along any field is $S_F(g_{Ht})+H\Delta\ge0$.
+Off the graph it is at least $-C|v-G(t,x)|$ by local Lipschitz
+continuity. Gronwall applied to the negative part gives $v\ge G(t,x)$
+along every sufficiently short word from zero. This excludes negative
+vertical endpoints since $G(t,0)=0$, contradicting STLC.
+
+\paragraph{Filling a neighborhood.}
+In each vertical direction the continuous family just obtained extends
+to height zero at $r=0$. The intermediate value theorem supplies a
+vertical interval about zero in time less than $T/4$, allowing the
+empty word only at its center. For each of two oppositely directed
+horizontal fields the map $(v,t)\mapsto\Phi_F^t(0,v)$ is a local
+diffeomorphism at $(0,0)$. In a smaller neighborhood the sign of the
+horizontal displacement agrees with that of $tP(0)$ in the original
+horizontal coordinate. Thus the two maps with $0\le t<T/4$ cover a
+neighborhood, omitting the last piece when $t=0$. We used at most
+four pieces before the final positive-time flow at the start of this
+proof. This proves the stated bound.
+\end{proof}

@@ -1,0 +1,174 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Paper.affine_law.left.system.ball : ∀ (T : ℝ), 0 < T → ∃ N r, 0 < r ∧ euclidean r ⊆ segments Affine.fields T N
+Paper.affine_law.left.system.missed : ∀ (N : ℕ),
+  ∃ δ, 0 < δ ∧ ∀ (T : ℝ), 0 < T → T ≤ δ → ∀ z < 0, (0, 0, z) ∉ Physical.reach Affine.fields T N
+Paper.affine_law.left.system.count : ∀ (T : ℝ) (N : ℕ), Physical.reach Affine.fields T N = segments Affine.fields T N
+Paper.affine_law.right.system.ball : ∀ (T : ℝ), 0 < T → ∃ N r, 0 < r ∧ euclidean r ⊆ segments (blend Affine.fields) T N
+Paper.affine_law.right.system.missed : ∀ (N : ℕ),
+  ∃ δ, 0 < δ ∧ ∀ (T : ℝ), 0 < T → T ≤ δ → ∀ z < 0, (0, 0, z) ∉ Physical.reach (blend Affine.fields) T N
+Paper.affine_law.right.system.count : ∀ (T : ℝ) (N : ℕ),
+  Physical.reach (blend Affine.fields) T N = segments (blend Affine.fields) T N
+Paper.simple_theorem11 : Theorem11 Affine.fields ∧ Theorem11 Quadratic.fields
+Paper.affine_law : Law Affine.fields 2 9 2 (123196597 / 11287019520) ((105815808 / 3079914925) ^ (1 / 2)) ∧
+  Law (blend Affine.fields) (1 / 2) 9 4 (123196597 / 11287019520) ((1170450000 / 295795029397) ^ (1 / 4))
+Paper.quadratic_law : Law Quadratic.fields 2 9 2 (7 / (9 * 2 ^ 29)) (9216 * √35 / 175) ∧
+  Law (blend Quadratic.fields) (1 / 2) 9 4 (7 / (9 * 2 ^ 29)) (20 * √7 / 49)
+Paper.family_law : ∀ (k : ℕ),
+  4 ≤ k →
+    Law (Family.fields k) (↑k - 2) (2 * k + 1) 2 (Family.radiusConstant k)
+        (Family.switchConstant k Kind.ends (1 / 12)) ∧
+      Law (blend (Family.fields k)) ((↑k - 3) / 2) (2 * k + 1) 4 (Family.radiusConstant k)
+        (Family.switchConstant k Kind.interval (1 / 2880))
+fun {k} => gamma_ends : ∀ {k : ℕ}, 4 ≤ k → gamma k Kind.ends = ↑k - 2
+fun {k} => gamma_pc : ∀ {k : ℕ}, 4 ≤ k → gamma k Kind.interval = (↑k - 3) / 2
+h.system.analytic : ∀ (j : ι) (a : State), AnalyticAt ℝ (V j) a
+fun {w} {a b c} =>
+  h.system.unique : ∀ {w : List (ι × ℝ)} {a b c : State}, Physical.Path V w a b → Physical.Path V w a c → b = c
+h.system.ball : ∀ (T : ℝ), 0 < T → ∃ N r, 0 < r ∧ euclidean r ⊆ segments V T N
+h.system.missed : ∀ (N : ℕ), ∃ δ, 0 < δ ∧ ∀ (T : ℝ), 0 < T → T ≤ δ → ∀ z < 0, (0, 0, z) ∉ Physical.reach V T N
+h.system.stlc : controllable V
+h.system.negative : ¬uniform V
+h.constants : 0 < R ∧ 0 < C
+h.exact : ∀ (T : ℝ), 0 < T → ∀ (N : ℕ), 0 ∈ interior (Physical.reach V T N) ↔ Physical.minimum V T ≤ N
+h.switches : Tendsto (fun T => ↑(Physical.minimum V T) * T ^ γ) (𝓝[>] 0) (𝓝 C)
+h.ratio : Tendsto (fun T => ↑(Physical.minimum V T) / (C * T ^ (-γ))) (𝓝[>] 0) (𝓝 1)
+h.miss : ∀ x < C,
+  ∀ (n : ℝ → ℕ),
+    Tendsto (fun T => ↑(n T) * T ^ γ) (𝓝[>] 0) (𝓝 x) →
+      ∀ᶠ (T : ℝ) in 𝓝[>] 0, ∀ z < 0, (0, 0, z) ∉ Physical.reach V T (n T)
+h.balls : ∀ᶠ (T : ℝ) in 𝓝[>] 0,
+  euclidean (Physical.fullRadius V T) ⊆ all V T ∧
+    ∀ (N : ℕ),
+      euclidean (Physical.radius V T N) ⊆ segments V T N ∧ (0 < Physical.radius V T N ↔ Physical.minimum V T ≤ N)
+h.recovery : ∀ (x y r : ℝ),
+  C < x →
+    x < y →
+      0 < r →
+        r < radiusProfile R C p x →
+          ∀ᶠ (T : ℝ) in 𝓝[>] 0, ∀ (N : ℕ), y ≤ ↑N * T ^ γ → euclidean (r * T ^ P) ⊆ segments V T N
+h.finite : ∀ (x : ℝ) (n : ℝ → ℕ),
+  Tendsto (fun T => ↑(n T) * T ^ γ) (𝓝[>] 0) (𝓝 x) →
+    Tendsto (fun T => Physical.radius V T (n T) / T ^ P) (𝓝[>] 0) (𝓝 (radiusProfile R C p x))
+h.infinite : ∀ (n : ℝ → ℕ),
+  Tendsto (fun T => ↑(n T) * T ^ γ) (𝓝[>] 0) atTop → Tendsto (fun T => Physical.radius V T (n T) / T ^ P) (𝓝[>] 0) (𝓝 R)
+h.unrestricted : Tendsto (fun T => Physical.fullRadius V T / T ^ P) (𝓝[>] 0) (𝓝 R)
+h.uniform : ∀ (ε : ℝ),
+  0 < ε → ∀ᶠ (T : ℝ) in 𝓝[>] 0, ∀ (N : ℕ), |Physical.radius V T N / T ^ P - radiusProfile R C p (↑N * T ^ γ)| < ε
+Four.Groups.physical_iff : ∀ (N : ℕ) (T : ℝ), 0 ∈ interior (Physical.reach field T N) ↔ 2 ≤ N ∧ 1 / Four.D N < T
+fun {T} => four_least : ∀ {T : ℝ}, 0 < T → IsLeast {N | 2 ≤ N ∧ 1 / T < Four.D N} (Physical.minimum field T)
+fun {T} =>
+  Four.single : ∀ {T : ℝ},
+  0 < T → ((∃ z < 0, (0, 0, z) ∈ Physical.reach field T 1) ↔ 1 < T) ∧ 0 ∉ interior (Physical.reach field T 1)
+four_asymptotics : Tendsto (fun T => ↑(Physical.minimum field T) * T) (𝓝[>] 0) (𝓝 1) ∧
+  (∀ (n : ℝ → ℕ) (x : ℝ),
+      Tendsto (fun T => ↑(n T) * T) (𝓝[>] 0) (𝓝 x) →
+        Tendsto (fun T => Physical.radius field T (n T) / T ^ 5) (𝓝[>] 0) (𝓝 (Four.profile x))) ∧
+    (∀ (n : ℝ → ℕ),
+        Tendsto (fun T => ↑(n T) * T) (𝓝[>] 0) atTop →
+          Tendsto (fun T => Physical.radius field T (n T) / T ^ 5) (𝓝[>] 0) (𝓝 1)) ∧
+      Tendsto (fun T => Physical.fullRadius field T / T ^ 5) (𝓝[>] 0) (𝓝 1)
+fun {z T} {N} =>
+  Four.negative_iff : ∀ {z T : ℝ} {N : ℕ},
+  0 < T → z < 0 → ((0, 0, z) ∈ Physical.reach field T N ↔ 1 ≤ N ∧ -z < Four.depth N T)
+fun {T} =>
+  Four.effective_ball : ∀ {T : ℝ},
+  0 < T →
+    T ≤ 1 / 512 →
+      ∀ (N : ℕ), euclidean (max 0 (Four.profile (↑N * T) - 210 * T ^ (2 / 3) - 510 * T) * T ^ 5) ⊆ segments field T N
+fun {T} =>
+  Four.effective_radius : ∀ {T : ℝ},
+  0 < T →
+    T ≤ 1 / 512 →
+      ∀ (N : ℕ),
+        0 ≤ Four.profile (↑N * T) - Four.radius T N / T ^ 5 ∧
+          Four.profile (↑N * T) - Four.radius T N / T ^ 5 ≤ 210 * T ^ (2 / 3) + 510 * T ∧
+            210 * T ^ (2 / 3) + 510 * T ≤ 274 * T ^ (2 / 3)
+Sample.endpoints : ∀ (q : State) (T : ℝ) (N : ℕ),
+  q ∈ Physical.reach Affine.fields T N ↔
+    ∃ w,
+      w ≠ [] ∧
+        w.length ≤ N + 1 ∧
+          Sample.time w < T ∧
+            (∀ e ∈ w, 0 ≤ e.1 ∧ 0 ≤ e.2 ∧ 0 < e.1 + e.2 ∧ e.1 * e.2 = 0) ∧ Sample.state (Sample.start w) = q
+Sample.mixtures : ∀ (q : State) (T : ℝ) (N : ℕ),
+  q ∈ Physical.reach (blend Affine.fields) T N ↔
+    ∃ w,
+      w ≠ [] ∧
+        w.length ≤ N + 1 ∧
+          Sample.time w < T ∧ (∀ e ∈ w, 0 ≤ e.1 ∧ 0 ≤ e.2 ∧ 0 < e.1 + e.2) ∧ Sample.state (Sample.start w) = q
+Switching.Certificate.Check.criterion {p : State} {F : State → State} {r : ℝ} {M : Op} {U : Entries}
+  (h : Check F M p r U) : rowTest F M p r < 1
+Switching.Certificate.Check.regular {p x : State} {F : State → State} {r : ℝ} {M : Op} {U : Entries}
+  (h : Check F M p r U) (hx : x ∈ Metric.closedBall p r) :
+  Function.Bijective ⇑(M ∘SL fderiv ℝ F x) ∧ Function.Bijective ⇑M ∧ Function.Bijective ⇑(fderiv ℝ F x)
+Switching.Certificate.Check.solve {p q : State} {F : State → State} {r : ℝ} {M : Op} {U : Entries} (h : Check F M p r U)
+  (hq : ‖q‖ ≤ cover F M p r U) :
+  ∃ x ∈ Metric.ball p r, F x = q ∧ Function.Bijective ⇑(fderiv ℝ F x) ∧ ∀ y ∈ Metric.closedBall p r, F y = q → y = x
+Switching.Certificate.Dyadic.Word580.closing :
+  Dyadic.ClosingTable (Dyadic.decode Dyadic.Word580.word) Dyadic.Word580.witness Dyadic.Word580.result 222190 (10 ^ 7)
+    507 (10 ^ 8)
+Switching.Certificate.Dyadic.Word580.physical : Dyadic.Quantified Affine.fields (2222 / 10 ^ 5) 583 (1 / 10 ^ 35)
+Switching.Certificate.Dyadic.Word32.closing :
+  Dyadic.ClosingTable (Dyadic.decode Dyadic.Word32.word) Dyadic.Word32.witness Dyadic.Word32.result 100144 (10 ^ 9) 266
+    (10 ^ 16)
+Switching.Certificate.Dyadic.Word32.physical :
+  Dyadic.Quantified (blend Affine.fields) (100145 / 10 ^ 9) 35 (1 / 10 ^ 76)
+Checked 47 definitional comparisons and 45 statements.
+Located all numbered items in the 14-page main.pdf using pdftotext.
+Checked 30 labels (23 equations, 7 results) and 76 cross-references.
+PAPER.md has 333 verified Lean source links.
+SAMPLES.md has 77 verified Lean source links.
+Matched all 12 prefix rows, 6 closing rows and 6 physical ball bounds.
+FULL.md has 31 verified Lean source links.
+Matched 8 pinned Mathlib links and local source lines.
+All local links and declaration references match the frozen paper and source tree.
+Matched 46 frozen files, 4 replay inputs, 34 generated sources and 5 Python reports.
+Matched the 481 local module hashes, Lean inspection source and four tool digests.
+Matched 943 Nanoda theorem headers, the Lean root list and all three printed axioms.
+Matched module elaboration and replay lists, proof digests and checker summaries.
+.gitignore: OK
+README.md: OK
+affine.tex: OK
+answer.pdf: OK
+answer.tex: OK
+build.sh: OK
+candidate.md: OK
+check.sh: OK
+coordinates.tex: OK
+family.tex: OK
+formal/README.md: OK
+formal/SwitchFlows.lean: OK
+formal/SwitchLower.lean: OK
+formal/SwitchUpper.lean: OK
+formal/Switching.lean: OK
+formal/check.sh: OK
+formal/lakefile.toml: OK
+formal/lean-toolchain: OK
+formal/nanoda.json: OK
+formal/replay.sh: OK
+four.tex: OK
+literature.md: OK
+main.pdf: OK
+main.tex: OK
+references.tex: OK
+reproduction.tex: OK
+requirements.txt: OK
+sharp.tex: OK
+short.pdf: OK
+short.tex: OK
+simulate.py: OK
+simulate_affine.py: OK
+verification/README.md: OK
+verification/affine-samples.txt: OK
+verification/affine.txt: OK
+verification/exact.txt: OK
+verification/family.txt: OK
+verification/lean.txt: OK
+verification/proof.ndjson.zst: OK
+verification/replay.txt: OK
+verification/search.tsv: OK
+verification/simulation.txt: OK
+verification/tools.txt: OK
+verify.py: OK
+verify_affine.py: OK
+verify_family.py: OK

@@ -1,0 +1,7 @@
+Results directory supplement.i3zmttk0
+3644998137771c0beeaf37a1b0d174607d23af28fa50e606a6b412606f9651cf  exact.txt
+3c8a71310b9190cdaefa86873857c6d80242324b2e247490a6c62ad46cdfeda1  affine.txt
+6eba266ce088bdaefaf19e7f321704a97ddc7046c863314433c6aa0e14cbbd6b  family.txt
+d860e4ded1ac26e3c6c161480168e4d75782a6e7f38b31150cfa1396f2406bd2  simulation.txt
+c6806623a1187ce01a168f168912e3e82f88445dbc074aaf29b1d5dae6af26fe  affine-samples.txt
+All 5 supplementary reports agree byte for byte.

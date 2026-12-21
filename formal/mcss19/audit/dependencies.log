@@ -1,0 +1,14 @@
+Export SHA-256 d7ca141197a5ea36296503e56b7e44e2fbbf7682592f9a18c8bed22b231fd016
+Read 12190101 expression nodes for 65687 declarations.
+Verified 24 direct Mathlib references.
+Isolated 3484 local declarations in 57 affine certificate modules. Only the two ReferenceTable bridges enter them. No external use of the 2737 declarations in Numeric modules.
+No local theorem or definition cycles. 146 cyclic groups contain only inductive types, constructors or recursors.
+Checked 13251 safe local declarations and 1777 principal theorems.
+All 11705 baseline inventory rows and 943 baseline principal reports are unchanged.
+113 dependency tests passed, 984 required and 410 excluded dependencies.
+1764 principal proofs with transitive axioms Classical.choice,Quot.sound,propext
+1 principal proofs with transitive axioms Quot.sound,propext
+12 principal proofs with transitive axioms propext
+All 113 tested closure sizes match the Lean environment.
+All 1777 principal axiom sets match Lean's #print axioms.
+The rebuilt table matches roots.tsv byte for byte.

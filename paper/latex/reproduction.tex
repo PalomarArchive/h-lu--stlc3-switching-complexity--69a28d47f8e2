@@ -1,0 +1,51 @@
+\section*{Supplementary information}
+\noindent\textbf{Online Resource 1.} Code, exact inputs and verification
+records for the algebra, sample trajectories and four-field proof
+(\texttt{ESM\_1.zip}). The proofs in the paper are self-contained
+with respect to these checks.
+
+\paragraph{Scope of the formal proof.}
+The Lean~4 files in \texttt{formal/} and the proof export in
+\texttt{verification/} concern only the four fields of
+Appendix~\ref{sec:four}. They verify the equivalence between the
+differential equations and the explicit flows on each piece, including
+uniqueness. Reachability uses nonempty words with positive durations
+and total time strictly below $T$. The checked conclusions include
+STLC, failure of a uniform bound, $N_*(T)=1/T+O(1)$ and the exact
+criterion for odd $N\ge3$. For sufficiency the formal proof solves
+for the horizontal coordinates using the first two durations and
+applies the intermediate value theorem to the height. The export
+does not cover even thresholds, centered inradii, the planar argument
+or any two-field result.
+
+\paragraph{Algebra and finite samples.}
+The script \texttt{verify.py} checks the quadratic pair and the four modes,
+\texttt{verify\_affine.py} the affine jets and constants, and
+\texttt{verify\_family.py} the polynomial family.
+Using rational arithmetic, \texttt{check\_rationals.py} expands both matrix
+exponentials in Appendix~\ref{sec:affine} and checks the constants in
+Table~\ref{tab:constants} and \eqref{eq:law}.
+
+For \eqref{eq:pair}, \texttt{simulate.py} uses floating-point arithmetic.
+For \eqref{eq:aff}, \texttt{simulate\_affine.py} combines numerical search
+with interval verification in Arb. Both scripts keep the mesh smoothing
+parameter fixed at $0.0005$. The normalized depth before closing need
+not approach \texttt{optimal\_ref}, the signed reference value for the
+optimal density.
+
+The script \texttt{check\_cubes.py} verifies six affine returns without a search.
+The exact dyadic input for each includes the initial word, a cube
+$I$ of center $t_0$ and radius $r$ for three appended durations
+$(+,-,+)$, and a matrix $M$. For the endpoint map $F(t)$ after
+appending these pieces the test is
+\[
+ \max_i\left(
+ \frac{|(M F(t_0))_i|}{r}+
+ \sum_j\sup_{t\in I}|(\operatorname{Id}-M DF(t))_{ij}|
+ \right)<1 .
+\]
+It makes $t\mapsto t-MF(t)$ a contraction into the interior of $I$
+with $M DF(t)$ invertible. Its fixed point gives a regular return
+since $M$ is invertible. The script checks positivity and a strict
+time bound over the cube in the original clock. These examples give
+no estimates uniform over words or as $T\downarrow0$.

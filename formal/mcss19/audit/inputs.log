@@ -1,0 +1,7 @@
+d3dbf24f6d96ca87ce9305092e3c4dcaf6409950a34be19625a6a5a25b360dbe manuscript.pdf
+d9e039c9e0ec37c9435706e87dc14d415cd7e940316fefd541bec509b0b7f844 manuscript-source.zip
+82adc08aed96c762656e28a02a9e8aa7550ab01e6271e9fc89719cff1aa16ccc ESM_1.zip
+ESM_1.zip: verified 38 payloads, including both scripts and six witnesses.
+Three local pdfLaTeX passes reproduced the supplied 19-page PDF byte for byte.
+Page locations agree for 23 equations, Table 1 and all 8 numbered results.
+labels.tsv matches the source, auxiliary labels and PDF text.

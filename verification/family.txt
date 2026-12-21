@@ -1,0 +1,8 @@
+Python 3.14.4 SymPy 1.14.0 python-flint 0.9.0
+Exact cell increments, slopes, cost primitive and closing word passed.
+Corollary 6.1: local costs, exponents, moment slope and discarded-length power passed.
+d=4, end, A=1/16, n= 1024, duration=0.500652572, E/J=0.0642147765, depth/A^(2d+1)=0.4172418652
+d=4, pc , A=1/16, n=   16, duration=0.500653222, E/J=0.000393821781, depth/A^(2d+1)=0.4456855349
+d=5, end, A=1/16, n=16384, duration=0.500652572, E/J=0.0784767009, depth/A^(2d+1)=0.3362107619
+d=5, pc , A=1/16, n=   64, duration=0.500652612, E/J=0.000482508983, depth/A^(2d+1)=0.3646657775
+All sample interval inequalities passed at 256 bits. Display values are rounded.

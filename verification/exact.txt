@@ -1,0 +1,13 @@
+Python 3.14.4, SymPy 1.14.0
+Quadratic pair: H(x,psi) = -x**8*(x**8 - 8*x**7 + 8*x**6 + 64*x**5 - 72*x**4 - 272*x**3 + 768*x + 448)/1024
+Quadratic pair: H_y(x,psi) = x**5*(x**7 - 6*x**6 + 40*x**4 + 6*x**3 - 104*x**2 - 120*x + 64)/64
+v(0) = 1/2, v'(0) = 1/8, d = 7/16
+Closing word: determinant in (D,C) = A, vertical increment = A^5/10
+R_star = 7/4831838208
+j=3: K=1/12, gamma=2, C=9216*sqrt(35)/175 = 311.557664463
+j=5: K=1/46080, gamma=1/2, C=20*sqrt(7)/49 = 1.07989849431
+Square relaxation and the four-mode inradius closing word pass.
+Four-mode charts at budget two and extremizers at budgets 3 through 20 pass.
+Closed grid words tested: 68844
+Archived example: calibration, signed arc integrals, Jacobian and 5 node tests pass.
+All exact checks passed.

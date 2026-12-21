@@ -1,0 +1,14 @@
+Python 3.14.4, SymPy 1.14.0
+Minus-flow chart: leading H = 3*(3*x**2 - 2*y)**2/8
+At h=19, order 8 = 3*(8960*l**2 + 2854880*l - 1743736517)/17920
+Minimizing curve in (r,eta), written with x=r: -2549*x**4/16 + 19*x**3 + 3*x**2/2
+Along this curve H_0 = -369589791/1120 r^8 + O(r^9), H_0,eta = O(r^5).
+G = 2r+21r^2+O(r^3), v(0) = 2/3 and v'(0) = -17/3
+Invariant graph z=P(x,Y) verifies tangency through weight 8.
+Minus-flow chart lies on graph through weight 8.
+Y = -683*x**4/4 + 9*x**3/4 + 3*x**2/2 gives H_graph = -369589791/1120 x^8 + O(x^9).
+Closing word: determinant = 2*a lift = 3*a**5/20
+R_star = 123196597/11287019520
+j=3: K=1/8, gamma=2, C^2=105815808/3079914925, C=0.185355687292
+j=5: K=289/1080, gamma=1/2, C^4=1170450000/295795029397, C=0.250807488055
+All exact affine checks passed.

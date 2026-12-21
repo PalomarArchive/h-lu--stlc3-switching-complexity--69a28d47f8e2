@@ -1,0 +1,660 @@
+declaration	kind	export_line	type_id	type_line	value_id	value_line	roots_line	nanoda_line	lean	tex	labels
+Switching.Low.least_dimension	thm	11558772	11128708	11557891	11129562	11558771	820	16194	mcss19/LowThreshold.lean:126-134	main.tex:48-65 main.tex:82-89	prop:plane
+Switching.Physical.affine_complete	thm	12008165	11575122	12008135	11575151	12008164	965	16468	mcss19/MCSSLaws.lean:41-46	main.tex:48-65 main.tex:141-159 main.tex:160-162 main.tex:163-175 sharp.tex:302-308 reproduction.tex:20-28	eq:aff tab:constants thm:sharp
+Switching.Physical.quadratic_complete	thm	12075521	11641654	12075495	11641679	12075520	1025	16481	mcss19/MCSSLaws.lean:48-52	main.tex:48-65 main.tex:141-159 main.tex:160-162 main.tex:163-175 sharp.tex:302-308 reproduction.tex:20-28	eq:pair tab:constants thm:sharp
+Switching.Low.Regular	def	5603058	5272795	5603042	5272810	5603057	-	-	mcss19/LowWords.lean:29-29	main.tex:70-75	prop:plane
+Switching.Low.Arc	inductive	3722941	3483618	3722786	-	-	-	-	mcss19/LowWords.lean:31-37	main.tex:70-75	prop:plane
+Switching.Low.Segment	def	5839254	5500166	5839223	5500196	5839253	-	-	mcss19/LowLists.lean:15-17	main.tex:70-75	-
+Switching.Low.Path	def	5839376	5500284	5839354	5500305	5839375	-	-	mcss19/LowLists.lean:19-21	main.tex:70-75	-
+Switching.Low.Trip	inductive	3723112	3483773	3722952	-	-	-	-	mcss19/LowWords.lean:39-41	main.tex:70-75	prop:plane
+Switching.Low.reach	def	5839442	5500317	5839396	5500362	5839441	-	-	mcss19/LowCounts.lean:65-66	main.tex:70-75	-
+Switching.Low.compact_nonempty	thm	6048058	5697631	6045351	5700319	6048057	752	13667	mcss19/LowCounts.lean:68-86	main.tex:70-75	-
+Switching.Low.reach_eq	thm	6050268	5701343	6049117	5702466	6050267	879	13683	mcss19/LowCounts.lean:88-100	main.tex:70-75	-
+Switching.Low.exact_pieces	thm	9976919	9550153	9976530	9550526	9976918	773	13634	mcss19/LowCounts.lean:31-41	main.tex:70-75	-
+Switching.Low.all_reach	thm	9888595	9465353	9888531	9465416	9888594	729	13690	mcss19/LowCounts.lean:102-102	main.tex:70-75	-
+Switching.Low.physical_reach	thm	11561713	11132190	11561611	11132291	11561712	863	13697	mcss19/LowCounts.lean:104-105	main.tex:70-75	-
+Switching.Low.all	def	5838663	5499720	5838633	5499749	5838662	-	-	mcss19/LowWords.lean:58-59	main.tex:76-77	-
+Switching.Low.STLC	def	5838692	5272795	5603042	5499771	5838691	-	-	mcss19/LowWords.lean:61-61	main.tex:76-77	prop:plane
+Switching.Physical.controllable	def	6843289	6466099	6843280	6466107	6843288	-	-	PhysicalWords.lean:29-30	main.tex:76-77	-
+Switching.Low.physical_stlc	thm	11557727	11128482	11557655	11128553	11557726	864	13662	mcss19/LowCounts.lean:60-61	main.tex:76-77	-
+Switching.Access.immersions	thm	6126831	5773657	6123245	5777211	6126830	198	12615	mcss19/LocalCentered.lean:92-105	main.tex:78-81	-
+Switching.Access.select	thm	6255747	5895971	6251688	5900012	6255746	219	12834	mcss19/LocalPositive.lean:58-88	main.tex:78-81	-
+Switching.Access.fixed_time_bound	thm	6256627	5900030	6255773	5900864	6256626	196	12696	mcss19/LocalFinite.lean:62-67	main.tex:78-81	-
+Switching.Access.fixed_time_switches	thm	6256916	5900886	6256658	5901131	6256915	197	12706	mcss19/LocalFinite.lean:69-78	main.tex:78-81	-
+Switching.Low.Uniform	def	5839485	5500369	5839457	5500396	5839484	-	-	mcss19/LowThreshold.lean:36-37	main.tex:78-81 main.tex:274-281	-
+Switching.Low.physical_uniform	thm	11557884	11128578	11557759	11128702	11557883	865	16116	mcss19/LowThreshold.lean:44-46	main.tex:78-81	-
+Switching.Low.dimension_lower	thm	9976182	9549657	9976011	9549823	9976181	763	16175	mcss19/LowThreshold.lean:90-97	main.tex:82-89	-
+Switching.Physical.affine	thm	11557180	11128012	11557175	11128016	11557179	963	1190	PhysicalCounter.lean:78-83	main.tex:82-89 main.tex:125-134	eq:aff
+Switching.Physical.four	thm	12031011	11596994	12030504	11597480	12031010	993	1222	PhysicalFour.lean:64-81	main.tex:82-89 four.tex:32-39 reproduction.tex:7-19	-
+Switching.Two.Affine.fields	def	977972	892292	977857	892403	977971	-	-	TwoAffine.lean:16-18	main.tex:90-97	eq:aff
+Switching.Two.Affine.analytic	thm	2145177	1987690	2144667	1988184	2145176	-	-	TwoAffine.lean:20-31	main.tex:90-97	-
+Switching.Two.Quadratic.fields	def	6060273	892292	977857	5712127	6060272	-	-	TwoQuadratic.lean:16-18	main.tex:98-105	eq:pair
+Switching.Two.Quadratic.analytic	thm	6060507	5712133	6060280	5712348	6060506	-	-	TwoQuadratic.lean:20-29	main.tex:98-105	-
+Switching.Physical.Weight	def	5497882	570078	625966	4192751	4469291	-	-	PhysicalModes.lean:16-16	main.tex:106-112	-
+Switching.Physical.blend	def	6641574	6272212	6641563	6272222	6641573	-	-	PhysicalModes.lean:18-19	main.tex:106-112	-
+Switching.Physical.blend_injective	thm	6859008	6480674	6858498	6481183	6859007	980	1185	PhysicalModes.lean:25-39	main.tex:106-112	-
+Switching.Physical.changes	def	5838931	5499951	5838920	5499961	5838930	-	-	PhysicalWords.lean:74-77	main.tex:106-112	-
+Switching.Physical.reach	def	6446044	6082947	6446017	6082973	6446043	-	-	PhysicalWords.lean:79-80	main.tex:106-112	-
+Switching.Physical.Coding.reach_eq	thm	6853387	6475672	6853356	6475702	6853386	937	1177	PhysicalModes.lean:103-104	main.tex:106-112	-
+Switching.Physical.all_changes	thm	11620738	11189506	11620349	11189874	11620737	969	11419	mcss19/ExtendedBudget.lean:64-72	main.tex:106-112	-
+Switching.Physical.minBudget	def	11615840	11185180	11615815	11185204	11615839	-	-	mcss19/ExtendedBudget.lean:18-19	main.tex:113-124	-
+Switching.Physical.minBudget_top	thm	12072619	11638683	12072478	11638823	12072618	1018	11394	mcss19/ExtendedBudget.lean:30-37	main.tex:113-124	-
+Switching.Physical.minBudget_le	thm	12073046	11638834	12072635	11639226	12073045	1016	11401	mcss19/ExtendedBudget.lean:39-53	main.tex:113-124	-
+Switching.Physical.allowed	def	11615892	11185226	11615874	11185238	11615891	-	-	mcss19/ExtendedBudget.lean:74-75	main.tex:113-124	-
+Switching.euclidean	def	6446006	6082928	6445992	6082941	6446005	-	-	SwitchGeometry.lean:14-15	main.tex:113-124	-
+Switching.Physical.ballRadius	def	11615948	11185270	11615937	11185280	11615947	-	-	mcss19/ExtendedBudget.lean:96-97	main.tex:113-124	-
+Switching.Physical.ballRadius_real	thm	11621066	11189958	11620833	11190178	11621065	977	11451	mcss19/ExtendedBudget.lean:107-116	main.tex:113-124	eq:law
+Switching.Physical.minBudget_pc	thm	12073097	11639238	12073059	11639275	12073096	1017	11415	mcss19/ExtendedBudget.lean:59-62	main.tex:113-124	-
+Switching.Physical.ballRadius_pc	thm	12025680	11592180	12025578	11592273	12025679	976	11447	mcss19/ExtendedBudget.lean:99-105	main.tex:113-124	-
+Switching.Two.Theorem11	def	12281927	6472864	6850448	11844217	12281926	-	-	TwoMain.lean:55-56	main.tex:125-134	-
+Switching.Two.Paper.simple_theorem11	thm	12563605	12119114	12563587	12119131	12563604	1623	5664	PaperSimpleResults.lean:34-35	main.tex:125-134 coordinates.tex:266-273	thm:orders
+Switching.Two.Paper.theorem11	thm	12563683	12119114	12563587	12119187	12563682	1629	4909	PaperTheorems.lean:34-35	main.tex:125-134	thm:orders
+Switching.Physical.quadratic	thm	12075464	11641582	12075419	11641626	12075463	1023	1203	PhysicalCounter.lean:85-86	main.tex:125-134	eq:pair
+Switching.Physical.affine_law	thm	12008100	8708409	9121475	11575090	12008099	966	1802	PhysicalLaw.lean:63-68	main.tex:125-134	thm:orders
+Switching.Physical.quadratic_law	thm	12069529	11181598	11612057	11635774	12069528	1026	1815	PhysicalLaw.lean:70-73	main.tex:125-134	thm:orders
+Switching.Physical.half_pair	thm	12034166	11600436	12034029	11600572	12034165	1005	11326	mcss19/CriticalBudget.lean:79-84	main.tex:125-134	thm:orders
+Switching.Physical.Law.power_ball	thm	11623475	11192084	11623069	11192489	11623474	956	11315	mcss19/CriticalBudget.lean:63-72	main.tex:135-140 main.tex:264-273	thm:orders
+Switching.Physical.Genuine.negative	thm	11557741	11128560	11557735	11128565	11557740	-	-	PhysicalCounter.lean:25-25	main.tex:135-140 main.tex:264-273	-
+Switching.Physical.affine_minimal	thm	12015679	11582055	12015212	11582490	12015678	967	1252	PhysicalMinimum.lean:83-95	main.tex:135-140	-
+Switching.Physical.Translations.bounded	thm	11632715	11200832	11632063	11201465	11632714	961	1224	PhysicalTranslations.lean:89-99	main.tex:135-140	-
+Switching.Physical.one_mode	thm	12014792	11581227	12014310	11581671	12014791	1019	1239	PhysicalMinimum.lean:55-70	main.tex:135-140	-
+Switching.Low.at_least_two	thm	9972403	9545627	9971845	9546175	9972402	739	16185	mcss19/LowThreshold.lean:99-117	main.tex:135-140	-
+Switching.Low.minimal_failure	thm	11559676	11130181	11559492	11130364	11559675	830	14864	mcss19/LowMinimal.lean:81-93	main.tex:135-140	-
+Switching.Low.two_germs	thm	11559456	11130059	11559361	11130148	11559455	917	14854	mcss19/LowMinimal.lean:70-79	main.tex:135-140	-
+Switching.Low.constant_bound	thm	9974787	9548423	9974743	9548466	9974786	757	14844	mcss19/LowMinimal.lean:64-68	main.tex:135-140	-
+Switching.Low.constant_spans	thm	9974717	9547529	9973821	9548405	9974716	758	14835	mcss19/LowMinimal.lean:45-62	main.tex:135-140	-
+Switching.Low.one_curve	thm	11561567	11131241	11560627	11132157	11561566	853	14824	mcss19/LowMinimal.lean:27-43	main.tex:135-140	-
+Switching.Two.Kind.m	def	6862270	6484184	6862246	6484196	6862269	-	-	SharpJet.lean:19-21	main.tex:141-159	tab:constants
+Switching.Two.Kind.j	def	6862274	5941670	6299436	6484198	6862273	-	-	SharpJet.lean:18-18	main.tex:141-159	tab:constants
+Switching.Two.gamma	def	6862459	6484226	6862309	6484352	6862458	-	-	TwoOrders.lean:30-30	main.tex:141-159 family.tex:9-25	tab:constants
+Switching.Two.Paper.price	def	6862438	6484299	6862398	6484338	6862437	-	-	PaperLaw.lean:19-20	main.tex:141-159 sharp.tex:1-20	tab:constants eq:k
+Switching.Physical.Law	inductive	6849371	6471289	6848702	-	-	-	-	PhysicalLaw.lean:17-37	main.tex:160-162	eq:law
+Switching.Physical.Law.ratio	thm	11626817	11195764	11626806	11195774	11626816	-	-	PhysicalLaw.lean:23-23	main.tex:160-162 sharp.tex:302-308	-
+Switching.Physical.CompleteLaw	inductive	11616535	11185283	11615957	-	-	-	-	mcss19/MCSSLaws.lean:14-33	main.tex:160-162	thm:sharp
+Switching.Physical.scaledBudget	def	11615864	11185207	11615844	11185221	11615863	-	-	mcss19/MixedLimit.lean:15-16	main.tex:163-175	eq:law
+Switching.Physical.limitProfile	def	11615929	11185258	11615919	11185267	11615928	-	-	mcss19/MixedLimit.lean:22-23	main.tex:163-175	eq:law
+Switching.Physical.Law.mixed	thm	11619618	11187980	11618790	11188802	11619617	954	17040	mcss19/MixedLimit.lean:77-97	main.tex:163-175 sharp.tex:299-301	eq:law
+Switching.Physical.Law.mixed_miss	thm	11619998	11188814	11619635	11189172	11619997	955	17050	mcss19/MixedLimit.lean:99-109	main.tex:163-175	eq:law
+Switching.Physical.limitProfile_positive	thm	12070235	11636379	12070143	11636470	12070234	1011	17010	mcss19/MixedLimit.lean:31-33	main.tex:163-175	eq:law
+Switching.Physical.limitProfile_zero	thm	12070290	11636476	12070242	11636523	12070289	1013	17006	mcss19/MixedLimit.lean:28-29	main.tex:163-175	eq:law
+Switching.Physical.limitProfile_top	thm	11617545	11186771	11617521	11186794	11617544	1012	17002	mcss19/MixedLimit.lean:25-26	main.tex:163-175	eq:law
+Switching.Physical.Law.previous	thm	11621802	11190565	11621529	11190837	11621801	957	11260	mcss19/CriticalBudget.lean:20-26	main.tex:176-182	-
+Switching.Physical.Law.threshold	thm	11623040	11191211	11622190	11192060	11623039	958	11269	mcss19/CriticalBudget.lean:28-46	main.tex:176-182	thm:sharp
+Switching.Physical.half_affine	thm	12034176	11600573	12034168	11600580	12034175	1004	11334	mcss19/CriticalBudget.lean:86-86	main.tex:176-182	thm:sharp
+Switching.Physical.half_quadratic	thm	12069539	11635775	12069531	11635782	12069538	1006	11336	mcss19/CriticalBudget.lean:87-87	main.tex:176-182	thm:sharp
+Switching.Low.Towards	def	9968042	5272795	5603042	9542062	9968041	-	-	mcss19/LowConvention.lean:19-21	main.tex:191-199	-
+Switching.Low.Punctured	def	9882091	5272795	5603042	9459218	9882090	-	-	mcss19/LowConvention.lean:16-17	main.tex:191-199	-
+Switching.Low.Towards.punctured	thm	9968476	9542084	9968070	9542479	9968475	711	13578	mcss19/LowConvention.lean:23-30	main.tex:191-199	-
+Switching.Low.reverse_path	thm	11562478	11132944	11562395	11133026	11562477	885	15507	mcss19/LowReverse.lean:33-34	main.tex:200-203	-
+Switching.Low.reverse_duration	thm	5883656	5542946	5883532	5543069	5883655	884	15514	mcss19/LowReverse.lean:36-42	main.tex:200-203	-
+Switching.Low.reverse_changes	thm	11562373	11132482	11561917	11132928	11562372	883	15537	mcss19/LowReverse.lean:77-91	main.tex:200-203	-
+Switching.Low.Punctured.nonempty_words	thm	9886687	9461767	9884853	9463588	9886686	648	13591	mcss19/LowConvention.lean:42-67	main.tex:200-203 low.tex:19-26	prop:plane
+Switching.Low.towards_uniform	thm	11564099	11133665	11563157	11134589	11564098	910	13599	mcss19/LowConvention.lean:69-85	main.tex:200-203	prop:plane
+Switching.Access.Kawski.fields	def	5602708	4435928	4726844	5272492	5602707	-	-	mcss19/RankKawski.lean:18-18	main.tex:204-211	-
+Switching.Access.Kawski.rhs	def	4726535	4435632	4726510	4435656	4726534	-	-	mcss19/KawskiMove.lean:25-25	main.tex:204-211	-
+Switching.Access.Kawski.Input	inductive	4748366	4456384	4748244	-	-	-	-	mcss19/KawskiInput.lean:18-24	main.tex:204-211	-
+Switching.Access.Kawski.D	def	4726658	4435659	4726538	4435778	4726657	-	-	mcss19/KawskiControl.lean:16-21	main.tex:204-211	-
+Switching.Access.Kawski.at_time	thm	5824622	5484150	5822394	5486364	5824621	69	11903	mcss19/KawskiExact.lean:34-56	main.tex:204-211	-
+Switching.Access.Kawski.prescribed_time	thm	6036062	5688558	6036011	5688608	6036061	111	11807	mcss19/KawskiControl.lean:50-52	main.tex:204-211	-
+Switching.Access.Kawski.boundedEnds	def	5838077	4435659	4726538	5499206	5838076	-	-	mcss19/KawskiBounded.lean:13-17	main.tex:204-211	-
+Switching.Access.Kawski.Input.representative	thm	5095268	4784176	5094406	4785037	5095267	56	11694	mcss19/KawskiBounded.lean:19-38	main.tex:204-211	-
+Switching.Access.Kawski.Solves	def	5095518	4456383	4748243	4785266	5095517	-	-	mcss19/KawskiIntegral.lean:60-62	main.tex:204-211	-
+Switching.Access.Kawski.Input.solves	thm	5495923	5167958	5495195	5168680	5495922	57	12057	mcss19/KawskiIntegral.lean:64-78	main.tex:204-211	-
+Switching.Access.Kawski.Solves.input	thm	5574701	5244224	5573859	5245060	5574700	64	11866	mcss19/KawskiEquations.lean:12-37	main.tex:204-211	-
+Switching.Access.Kawski.odeEnds	def	6052364	4435659	4726538	5704443	6052363	-	-	mcss19/KawskiEquations.lean:39-41	main.tex:204-211	-
+Switching.Access.Kawski.ode_eq	thm	6053025	5704452	6052374	5705079	6053024	103	11876	mcss19/KawskiEquations.lean:43-52	main.tex:204-211	-
+Switching.Access.Kawski.prescribed_ode	thm	6053097	5705124	6053075	5705145	6053096	110	11882	mcss19/KawskiEquations.lean:54-56	main.tex:204-211	-
+Switching.Access.Kawski.Alternating	def	3725321	3485902	3725307	3485915	3725320	-	-	mcss19/KawskiSigns.lean:14-17	main.tex:212-215	-
+Switching.Access.Kawski.AtMost	def	3728629	3489041	3728614	3489055	3728628	-	-	mcss19/KawskiSigns.lean:19-20	main.tex:212-215	-
+Switching.Access.Kawski.sign_obstruction	thm	6036767	5688906	6036379	5689293	6036766	118	12016	mcss19/KawskiInput.lean:82-87	main.tex:212-215	-
+Switching.Access.Kawski.piece_bound	thm	6040853	5692921	6040454	5693308	6040852	108	12244	mcss19/KawskiPieces.lean:70-75	main.tex:212-215	-
+Switching.Access.Kawski.two_pieces	thm	6053613	5705362	6053351	5705623	6053612	125	11792	mcss19/KawskiComparison.lean:66-73	main.tex:212-215	-
+Switching.Access.Kawski.pc_obstruction	thm	6041633	5693616	6041210	5694025	6041632	107	11762	mcss19/KawskiComparison.lean:16-22	main.tex:212-215	-
+Switching.Access.Kawski.g_generated	thm	5830691	5492075	5830645	5492120	5830690	88	17522	mcss19/RankKawski.lean:38-39	main.tex:219-222	-
+Switching.Access.Kawski.first_eq	thm	5832879	5493445	5832128	5494195	5832878	85	17551	mcss19/RankKawski.lean:61-64	main.tex:219-222	-
+Switching.Access.Kawski.h_eq	thm	5835856	5496638	5835455	5497038	5835855	89	17569	mcss19/RankKawski.lean:78-81	main.tex:219-222	-
+Switching.Access.Kawski.vertical_eq	thm	5836811	5497074	5835907	5497977	5836810	128	17577	mcss19/RankKawski.lean:86-90	main.tex:219-222	-
+Switching.Access.Kawski.at_zero	thm	5838061	5498510	5837367	5499192	5838060	70	17595	mcss19/RankKawski.lean:104-108	main.tex:219-222	-
+Switching.Access.Kawski.near_zero	thm	5889662	5548797	5889637	5548821	5889661	101	17597	mcss19/RankKawski.lean:110-110	main.tex:219-222	-
+Switching.Access.FullRank.reversed	thm	3207376	2986815	3207295	2986890	3207375	13	10741	mcss19/AccessibleLie.lean:40-43	main.tex:219-222	-
+Switching.Relax.measurableEnds	def	4726826	4435843	4726748	4435920	4726825	-	-	mcss19/MeanControl.lean:21-26	main.tex:223-228	-
+Switching.Relax.measurable_cell	thm	5781801	5442704	5780490	5444008	5781800	1075	16629	mcss19/MeanControl.lean:41-71	main.tex:223-228	-
+Switching.Relax.Window.pulse	thm	5787315	5446707	5784604	5449411	5787314	1059	16761	mcss19/MeanPulse.lean:15-48	main.tex:223-228	-
+Switching.Relax.Window.pulses	thm	5792302	5449942	5787860	5454360	5792301	1060	16785	mcss19/MeanPulse.lean:56-82	main.tex:223-228	-
+Switching.Relax.Window.approx	thm	5799795	5459967	5797969	5461730	5799794	1052	16551	mcss19/MeanApproximation.lean:81-92	main.tex:223-228	-
+Switching.Relax.measurable_approx	thm	5800276	5461770	5799843	5462189	5800275	1074	16805	mcss19/MeanTransfer.lean:17-22	main.tex:223-228	-
+Switching.Access.Kawski.approximation	thm	5800415	5462205	5800293	5462326	5800414	68	11813	mcss19/KawskiControl.lean:54-58	main.tex:223-228	-
+Switching.Access.local_access	thm	5880166	5539082	5879533	5539697	5880165	207	10705	mcss19/Accessible.lean:49-59	main.tex:229-233	-
+Switching.Access.exact_near	thm	5886156	5545028	5885669	5545505	5886155	189	10643	mcss19/AccessExact.lean:27-36	main.tex:229-233	-
+Switching.Access.interior_transfer	thm	6257159	5901165	6256959	5901364	6257158	200	10658	mcss19/AccessExact.lean:38-44	main.tex:229-233	-
+Switching.Relax.measurable_interior	thm	5889632	5548482	5889316	5548793	5889631	1076	16872	mcss19/MeanTransfer.lean:68-74	main.tex:229-233	-
+Switching.Access.Kawski.interior_recovery	thm	5889830	5548836	5889678	5548987	5889829	94	11821	mcss19/KawskiControl.lean:60-64	main.tex:229-233	-
+Switching.Access.Kawski.two_field_stlc	thm	6036312	5688614	6036069	5688847	6036311	124	11829	mcss19/KawskiControl.lean:66-75	main.tex:229-233	-
+Switching.Access.Kawski.comparison	thm	6051985	5704113	6051978	5704119	6051984	75	11781	mcss19/KawskiComparison.lean:56-56	main.tex:229-233	-
+Switching.Access.AffineRank.near_zero	thm	3206570	2986107	3206515	2986161	3206569	11	17462	mcss19/RankAffine.lean:78-78	main.tex:234-241	eq:aff
+Switching.Access.QuadraticRank.near_zero	thm	6071067	5722756	6071058	5722764	6071066	155	17661	mcss19/RankQuadratic.lean:76-76	main.tex:234-241	eq:pair
+Switching.Relax.mix_approx	thm	11633358	11201579	11632848	11202072	11633357	1078	16814	mcss19/MeanTransfer.lean:24-31	main.tex:234-241	-
+Switching.Relax.mixed_interior	thm	11633904	11202377	11633682	11202598	11633903	1080	16859	mcss19/MeanTransfer.lean:62-66	main.tex:234-241	-
+Switching.Physical.affine_compare	thm	12008116	11575091	12008102	11575104	12008115	964	17404	mcss19/RadiusComparison.lean:72-73	main.tex:234-241	-
+Switching.Physical.quadratic_compare	thm	12075480	11641627	12075466	11641640	12075479	1024	17406	mcss19/RadiusComparison.lean:75-76	main.tex:234-241	-
+Switching.Physical.affine_transfer	thm	12015706	11582499	12015689	11582515	12015705	968	17408	mcss19/RadiusComparison.lean:78-80	main.tex:234-241	-
+Switching.Physical.quadratic_transfer	thm	12075546	11641688	12075531	11641702	12075545	1027	17416	mcss19/RadiusComparison.lean:82-84	main.tex:234-241	-
+Switching.Physical.projected_quadratic	thm	12075412	11640489	12074318	11641576	12075411	1021	11227	mcss19/ContextBounds.lean:28-47	main.tex:251-255	-
+Switching.Physical.long_piece	thm	12072266	11636606	12070376	11638495	12072265	1014	11241	mcss19/ContextBounds.lean:49-60	main.tex:251-255	-
+Switching.Two.Paper.Selection.from_low	thm	12495927	12051075	12493718	12053273	12495926	1507	17064	mcss19/MomentOnly.lean:21-46	main.tex:256-262 sharp.tex:87-92 sharp.tex:139-150	lem:local eq:local
+Switching.Two.Paper.Moments41	def	12408965	11968015	12408868	11968111	12408964	-	-	mcss19/MomentStatements.lean:21-30	main.tex:256-262 sharp.tex:21-36	lem:mom eq:mom
+Switching.Two.Paper.Regular.prescribed	thm	7763853	7364468	7762913	7365401	7763852	1456	3561	PaperPrescribed.lean:48-85	main.tex:256-262 sharp.tex:211-222	eq:node
+Switching.Two.Paper.SampleLaw.strict_recovery	thm	12534213	12086074	12529638	12090627	12534212	1467	18106	mcss19/StrictCharge.lean:65-98	main.tex:256-262 sharp.tex:294-298	eq:attain
+Switching.Physical.signed_pair	thm	12077420	11642381	12076253	11643547	12077419	1038	11202	mcss19/ContextBounds.lean:13-19	main.tex:263-263	-
+Switching.Physical.drift_zero	thm	12026609	11592708	12026150	11593166	12026608	985	11215	mcss19/ContextBounds.lean:21-26	main.tex:263-263	-
+Switching.Two.Paper.Prefix	def	6876094	6497118	6876013	6497198	6876093	-	-	PaperPrefix.lean:21-24	main.tex:274-281 sharp.tex:294-298	-
+Switching.Two.Paper.Normal	inductive	7160179	6772995	7159715	-	-	-	-	PaperCoordinates.lean:14-33	coordinates.tex:1-11	eq:w
+Switching.Two.Paper.affine_normal	thm	8556761	8147672	8556298	8148129	8556760	1547	2493	PaperCoordinates.lean:67-77	coordinates.tex:1-11 affine.tex:21-37	eq:w
+Switching.Two.Paper.quadratic_normal	thm	11589981	11159300	11589692	11159584	11589980	1602	2506	PaperQuadratic.lean:87-99	coordinates.tex:1-11 coordinates.tex:43-53	eq:w
+Switching.Two.Paper.vertical_division	thm	8556013	8146835	8555452	8147390	8556012	1633	2481	PaperCoordinates.lean:49-65	coordinates.tex:1-11 affine.tex:21-37	-
+Switching.Two.Transport.duration_trip	thm	7878057	7478077	7877429	7478683	7878056	1740	1597	ClockIntegral.lean:81-90	coordinates.tex:12-19	-
+Switching.Two.Transport.accurate	thm	7882181	7479988	7879409	7482697	7882180	1738	1609	ClockError.lean:41-77	coordinates.tex:12-19	-
+Switching.Two.Paper.Normal.center_clocks	thm	7884051	7483886	7883422	7484514	7884050	1386	2896	PaperReturn.lean:37-55	coordinates.tex:12-19	-
+Switching.Two.Paper.Normal.chart	thm	7243907	6855253	7243333	6855826	7243906	1388	2604	PaperCenter.lean:127-140	coordinates.tex:12-19	-
+Switching.Two.Reduction.change_clock	thm	12580721	12135715	12580675	12135760	12580720	1661	11177	mcss19/ClockLabels.lean:49-51	coordinates.tex:12-19	eq:q
+Switching.Two.Reduction.original_trip	thm	12584785	12135880	12580847	12139791	12584784	1675	17351	mcss19/OriginalTrip.lean:15-57	coordinates.tex:12-19	-
+Switching.Two.Reduction.read_tail	thm	12587274	12139823	12584822	12142262	12587273	1683	17339	mcss19/OriginalSequence.lean:27-54	coordinates.tex:12-19	lem:local
+Switching.Two.Paper.Data	inductive	6862240	6483921	6861971	-	-	-	-	PaperCoordinates.lean:35-45	coordinates.tex:20-33	eq:speed
+Switching.Two.Paper.Data.local_speeds	thm	7811920	7411871	7810553	7413235	7811919	1351	3423	PaperPatch.lean:40-64	coordinates.tex:20-33	-
+Switching.Two.Paper.affine_data	thm	9099818	8686460	9099311	8686966	9099817	1541	2499	PaperCoordinates.lean:79-87	coordinates.tex:20-33 coordinates.tex:34-42 affine.tex:75-86	eq:speed eq:data
+Switching.Two.Paper.quadratic_data	thm	11608642	11177749	11608200	11178190	11608641	1596	2530	PaperQuadData.lean:81-90	coordinates.tex:20-33 coordinates.tex:34-42 coordinates.tex:43-53 reproduction.tex:20-28	eq:speed eq:data
+Switching.Two.Paper.Quad.free_coefficient	thm	11602638	11162583	11593009	11172211	11602637	1436	2513	PaperQuadData.lean:19-24	coordinates.tex:43-53	-
+Switching.Two.Paper.Quad.minimum	thm	12519629	12075532	12518804	12076341	12519628	1437	2522	PaperQuadData.lean:26-29	coordinates.tex:43-53	-
+Switching.Two.Affine.Flow.affjet	thm	12078701	11644702	12078675	11644727	12078700	1095	2259	MatrixJet.lean:49-52	coordinates.tex:43-53 affine.tex:46-52 affine.tex:53-66 affine.tex:67-69 reproduction.tex:20-28	eq:affjet
+Switching.Two.Trip.half_clock	thm	7377825	6983279	7377025	6984078	7377824	1747	1433	ActiveClock.lean:107-117	coordinates.tex:54-60	eq:q
+Switching.Two.Trip.Peak	def	8061268	6483251	6861200	7658429	8061267	-	-	CoarsePeak.lean:23-24	coordinates.tex:54-60	-
+Switching.Two.Trip.hasPeak	thm	8064063	7660909	8063930	7661031	8064062	-	-	CoarsePeak.lean:26-29	coordinates.tex:54-60	-
+Switching.Two.Key.scale	thm	8156254	7750453	8154182	7752507	8156253	1222	1694	PeakScale.lean:94-107	coordinates.tex:54-60 coordinates.tex:152-162 family.tex:29-31	eq:scale
+Switching.Two.active_slope	thm	8411289	8004003	8410395	8004896	8411288	1763	1379	ActiveClock.lean:26-32	coordinates.tex:61-66	-
+Switching.Two.endpoint_slope	thm	8479182	8072012	8479045	8072143	8479181	1767	1386	ActiveClock.lean:34-35	coordinates.tex:61-66	-
+Switching.Two.slope_mode	thm	12636162	12188173	12634710	12189624	12636161	1769	1392	ActiveClock.lean:37-52	coordinates.tex:61-66	-
+Switching.Two.Paper.Normal.horizontal_legs	thm	7649427	7251432	7648814	7252044	7649426	1397	3376	PaperActive.lean:32-46	coordinates.tex:61-66	-
+Switching.Two.Paper.Normal.jump	thm	12490176	12045198	12487756	12047586	12490175	1402	3409	PaperActive.lean:98-120	coordinates.tex:61-66	-
+Switching.Two.Trip.compress	thm	8359689	7949367	8354996	7954027	8359688	1745	422	SharpCount.lean:43-69	coordinates.tex:67-74	eq:q
+Switching.Two.Trip.live_bound	thm	12631945	12185317	12631650	12185602	12631944	1748	885	LiveCount.lean:56-61	coordinates.tex:67-74	eq:q
+Switching.Two.Trip.double_moment	thm	7389800	6994657	7388694	6995759	7389799	1746	1443	ActiveClock.lean:119-144	coordinates.tex:67-74	-
+Switching.Two.Trip.read_ae	thm	12386886	11943115	12383764	11946219	12386885	1749	6664	TraceRead.lean:135-165	coordinates.tex:67-74 sharp.tex:37-51	-
+Switching.Two.Leg.integral_join	thm	12244608	11807043	12243589	11808056	12244607	1229	11653	mcss19/IntegralJoin.lean:14-86	coordinates.tex:67-74	-
+Switching.Two.Reduction.pack	def	12565963	12121257	12565893	12121309	12565962	-	-	mcss19/ReducedSchedule.lean:21-23	coordinates.tex:67-74	-
+Switching.Two.Reduction.q	def	12565970	12121251	12565886	12121314	12565969	-	-	mcss19/ReducedSchedule.lean:85-85	coordinates.tex:67-74	eq:q
+Switching.Two.Reduction.count	thm	12589935	12144309	12589453	12144786	12589934	1663	17751	mcss19/ReducedSchedule.lean:67-79	coordinates.tex:67-74	eq:q
+Switching.Two.Reduction.switches	thm	12593898	12148252	12593470	12148667	12593897	1686	17776	mcss19/ReducedSchedule.lean:126-150	coordinates.tex:67-74 coordinates.tex:152-162	eq:q eq:scale
+Switching.Two.Reduction.reduced	thm	12594851	12148749	12593981	12149601	12594850	1685	17867	mcss19/ReducedTrip.lean:48-61	coordinates.tex:67-74	eq:q
+Switching.Two.Key	def	6861633	6483500	6861515	6483617	6861632	-	-	RelativeKey.lean:26-33	coordinates.tex:75-88	eq:key
+Switching.Two.Relative.actual	thm	7412431	7014914	7409209	7018131	7412430	1687	1472	RelativeHeight.lean:91-109	coordinates.tex:75-88	-
+Switching.Two.Relative.key	thm	7448022	7046685	7441590	7053105	7448021	1688	1515	RelativeKey.lean:35-66	coordinates.tex:75-88 coordinates.tex:89-104	eq:key
+Switching.Two.Paper.affine_development	thm	9101729	8687446	9100324	8688850	9101728	1543	4887	PaperTheorems.lean:11-16	coordinates.tex:75-88 sharp.tex:1-20 sharp.tex:151-156	eq:key eq:k
+Switching.Two.Paper.quadratic_development	thm	11609424	11178333	11608788	11178968	11609423	1598	4895	PaperTheorems.lean:18-23	coordinates.tex:75-88 sharp.tex:1-20 sharp.tex:151-156	eq:key eq:k
+Switching.Two.Room.energy_replace	thm	7433224	7034754	7429622	7038340	7433223	1693	1496	RelativeCompare.lean:25-50	coordinates.tex:89-104	-
+Switching.Two.Key.negative	thm	8146016	7739889	8143533	7742359	8146015	1221	1676	PeakScale.lean:46-60	coordinates.tex:105-107	-
+Switching.Two.Paper.transverse_eq	thm	8380071	7973526	8379567	7974029	8380070	1631	3359	PaperCoefficient.lean:40-61	coordinates.tex:108-117	-
+Switching.Two.Paper.coefficient_analytic	thm	8382001	7974038	8380081	7975953	8382000	1559	3369	PaperCoefficient.lean:63-84	coordinates.tex:108-117	-
+Switching.Two.Paper.Active.integrating	thm	8429923	8022336	8428962	8023296	8429922	1271	3453	PaperIntegrating.lean:30-42	coordinates.tex:108-117	eq:e
+Switching.Two.Paper.Active.integrating_bound	thm	8391460	7985104	8391406	7985157	8391459	1272	3469	PaperIntegrating.lean:57-60	coordinates.tex:108-117	eq:e
+Switching.Two.Paper.Active.second	thm	8445402	8037249	8443911	8038739	8445401	1276	3461	PaperIntegrating.lean:44-54	coordinates.tex:108-117 sharp.tex:113-126	-
+Switching.Two.Paper.Normal.integration	thm	12475332	12032822	12475254	12032899	12475331	1398	3445	PaperIntegrating.lean:96-98	coordinates.tex:108-117	eq:e
+Switching.Two.Profile.linear_bound	thm	8428439	8021638	8428242	8021834	8428438	1634	3004	ProfileSigned.lean:55-63	coordinates.tex:118-126	eq:lin
+Switching.Two.Profile.linear_fit	thm	8426599	8015939	8422523	8020014	8426598	1635	2982	ProfileFit.lean:55-80	coordinates.tex:118-126 sharp.tex:279-284	-
+Switching.Two.Profile.SignedBelow	def	8419669	8013211	8419656	8013223	8419668	-	-	ProfileSigned.lean:14-15	coordinates.tex:118-126 sharp.tex:75-86	eq:lin eq:quad
+Switching.Two.Paper.CoarseCost	def	12363351	11923079	12363298	11923131	12363350	-	-	PaperLaw.lean:41-44	coordinates.tex:127-134	lem:coarse
+Switching.Two.Paper.affine	thm	12561368	12117215	12561348	12117234	12561367	1538	2837	PaperResults.lean:12-15	coordinates.tex:127-134	lem:coarse
+Switching.Two.Paper.quadratic	thm	12562853	12118467	12562834	12118485	12562852	1593	2845	PaperResults.lean:17-20	coordinates.tex:127-134	lem:coarse
+Switching.Two.Flat.coarse	thm	8143467	7737549	8141175	7739826	8143466	1198	896	CoarsePeak.lean:75-90	coordinates.tex:127-134 coordinates.tex:142-151	lem:coarse
+Switching.Two.Reduction.EffectiveCoarse	def	12566159	11923079	12363298	12121497	12566158	-	-	mcss19/ReducedCoarse.lean:15-19	coordinates.tex:127-134	lem:coarse
+Switching.Two.Reduction.effective_coarse	thm	12602598	12155912	12601226	12157263	12602597	1665	17666	mcss19/ReducedCoarse.lean:21-32	coordinates.tex:127-134	lem:coarse
+Switching.Two.Reduction.affine_coarse	thm	12602688	12157327	12602669	12157345	12602687	1657	17680	mcss19/ReducedCoarse.lean:39-42	coordinates.tex:127-134	lem:coarse
+Switching.Two.Reduction.quadratic_coarse	thm	12603190	12157790	12603172	12157807	12603189	1681	17687	mcss19/ReducedCoarse.lean:44-47	coordinates.tex:127-134	lem:coarse
+Switching.Two.Reduction.family_coarse	thm	12602936	12157560	12602916	12157579	12602935	1667	17693	mcss19/ReducedCoarse.lean:49-52	coordinates.tex:127-134	lem:coarse
+Switching.Two.Flat.support	thm	8130997	7722832	8126431	7727392	8130996	-	-	CoarseWord.lean:27-53	coordinates.tex:135-141	-
+Switching.Two.Flat.telescope	thm	8138817	7727488	8131094	7735205	8138816	-	-	CoarseWord.lean:55-80	coordinates.tex:135-141	-
+Switching.Two.Flat.rising	thm	8126378	7721829	8125416	7722780	8126377	-	-	CoarseLeg.lean:70-84	coordinates.tex:142-151	-
+Switching.Two.Flat.window	thm	8125366	7715091	8118659	7721780	8125365	-	-	CoarseLeg.lean:32-68	coordinates.tex:142-151	-
+Switching.Two.Flat.cost	thm	8141113	7735274	8138887	7737488	8141112	-	-	CoarsePeak.lean:52-73	coordinates.tex:142-151	-
+Switching.Two.Leg.soft_linear	thm	8113507	7701916	8105286	7710131	8113506	-	-	SharpFar.lean:18-54	coordinates.tex:142-151	-
+Switching.Two.ScaleLaw	def	8061334	6473023	6850624	7658494	8061333	-	-	PeakScale.lean:87-92	coordinates.tex:152-162	-
+Switching.Two.ScaleLaw.compare	thm	12608855	12161528	12607083	12163219	12608854	1698	1713	PeakCompare.lean:42-63	coordinates.tex:152-162 family.tex:29-31	eq:scale
+Switching.Two.Paper.FiniteScale	def	12382449	11941834	12382416	11941866	12382448	-	-	mcss19/MomentOnly.lean:48-52	coordinates.tex:152-162	eq:scale
+Switching.Two.Paper.FiniteScale.bounded	thm	12382563	11941881	12382465	11941968	12382562	1368	17081	mcss19/MomentOnly.lean:54-57	coordinates.tex:152-162	eq:scale
+Switching.Physical.Genuine.missed	thm	6847816	6470423	6847810	6470428	6847815	-	-	PhysicalCounter.lean:22-22	coordinates.tex:152-162	-
+Switching.Two.Shape.smooth_trip	thm	8347744	7942017	8347504	7942236	8347743	-	-	SharpJoin.lean:25-31	coordinates.tex:152-162	eq:scale
+Switching.Two.Reduction.realise	thm	12573998	12124303	12569013	12129250	12573997	1684	17856	mcss19/ReducedTrip.lean:15-46	coordinates.tex:152-162	eq:scale
+Switching.Two.Reduction.live_schedule	thm	12587750	12142555	12587603	12142666	12587749	1673	17757	mcss19/ReducedSchedule.lean:87-90	coordinates.tex:152-162	eq:scale
+Switching.Two.Paper.Lemma22	def	12361138	6772924	7159641	11920959	12361137	-	-	mcss19/ClosingStatement.lean:20-26	coordinates.tex:163-169	lem:close
+Switching.Two.Paper.ClosingLaw.depth	thm	12363295	11921003	12361192	11923077	12363294	1345	11184	mcss19/ClosingStatement.lean:28-55	coordinates.tex:163-169	lem:close
+Switching.Two.Paper.affine_close	thm	12561423	12117263	12561408	12117277	12561422	1540	11189	mcss19/ClosingStatement.lean:57-59	coordinates.tex:163-169	lem:close
+Switching.Two.Paper.quadratic_close	thm	12562905	12118513	12562892	12118525	12562904	1595	11193	mcss19/ClosingStatement.lean:61-63	coordinates.tex:163-169	lem:close
+Switching.Two.Paper.ClosingLaw	def	7448511	6772924	7159641	7053584	7448510	-	-	PaperClose.lean:17-21	coordinates.tex:163-169	lem:close
+Switching.Two.Paper.Blowup.affine	thm	12338877	11899063	12338748	11899174	12338876	1289	6198	PaperBlowup.lean:37-39	coordinates.tex:163-169	lem:close
+Switching.Two.Paper.Blowup.quadratic	thm	12358331	11918258	12358296	11918292	12358330	1318	6204	PaperBlowup.lean:41-43	coordinates.tex:163-169	lem:close
+Switching.Two.Paper.Blowup.scaled	thm	7899175	7497371	7897058	7499468	7899174	1323	5851	PaperVerticalScale.lean:85-104	coordinates.tex:170-178	-
+Switching.Two.Paper.Blowup.canonical	thm	7994049	7591095	7993114	7592024	7994048	1292	6078	PaperCanonicalScale.lean:38-55	coordinates.tex:170-178	-
+Switching.Two.Paper.Blowup.minus	def	12357134	11917107	12357102	11917137	12357133	-	-	PaperLimitFlow.lean:58-66	coordinates.tex:170-178	-
+Switching.Two.Paper.Blowup.plus	def	12358139	11918083	12358101	11918119	12358138	-	-	PaperLimitFlow.lean:68-76	coordinates.tex:170-178	-
+Switching.Two.Paper.Blowup.endpoint_xy	thm	7980999	7577096	7979053	7579041	7980998	1300	5885	PaperLimitReturn.lean:33-37	coordinates.tex:179-186	-
+Switching.Two.Paper.Blowup.endpoint_symmetric	thm	7985988	7580387	7982348	7584026	7985987	1299	5897	PaperLimitReturn.lean:44-46	coordinates.tex:179-186	-
+Switching.Two.Paper.Blowup.horizontal_det	thm	12338496	11898269	12337935	11898829	12338495	1304	5934	PaperLimitJacobian.lean:49-50	coordinates.tex:187-189	-
+Switching.Two.Paper.Blowup.vertical_pos	thm	7987492	7585454	7987419	7585526	7987491	1335	5949	PaperLimitJacobian.lean:67-71	coordinates.tex:187-189	-
+Switching.Two.Paper.Blowup.regular	thm	7988693	7585541	7987508	7586725	7988692	1320	5959	PaperLimitJacobian.lean:73-90	coordinates.tex:187-189	-
+Switching.Two.Paper.Blowup.local_tube	thm	7990304	7587515	7989501	7588307	7990303	1308	6052	PaperLimitOpen.lean:50-65	coordinates.tex:190-198	-
+Switching.Two.Paper.Blowup.tube	thm	7992948	7588871	7990873	7590934	7992947	1332	6070	PaperLimitTube.lean:40-82	coordinates.tex:190-198	-
+Switching.Two.Paper.Blowup.target_estimate	thm	8001078	7596227	7998361	7598932	8001077	1326	6139	PaperTargetScale.lean:43-68	coordinates.tex:190-198	-
+Switching.Two.Paper.Blowup.back_short	thm	7996546	7592242	7994276	7594484	7996545	1291	6171	PaperTubeClosing.lean:21-44	coordinates.tex:190-198	-
+Switching.Two.Paper.Blowup.close	thm	8014516	7608403	8010608	7612287	8014515	1293	6184	PaperTubeClosing.lean:46-71	coordinates.tex:190-198	lem:close
+Switching.Two.Paper.Blowup.origin_open	thm	12341720	11901579	12341320	11901968	12341719	1317	17212	mcss19/OriginOpen.lean:44-59	coordinates.tex:199-206	-
+Switching.Two.Paper.Blowup.offset_target	thm	12347831	11904010	12343800	11908025	12347830	1311	17253	mcss19/OriginTarget.lean:17-47	coordinates.tex:199-206	-
+Switching.Two.Paper.Blowup.OffCenter	def	12300633	6472864	6850448	11862487	12300632	-	-	mcss19/OffCenter.lean:36-41	coordinates.tex:199-206	-
+Switching.Two.Paper.Blowup.affine_off_center	thm	12356850	11916861	12356817	11916893	12356849	1290	17184	mcss19/OffCenter.lean:68-70	coordinates.tex:199-206	-
+Switching.Two.Paper.Blowup.quadratic_off_center	thm	12358367	11918293	12358333	11918326	12358366	1319	17188	mcss19/OffCenter.lean:72-74	coordinates.tex:199-206	-
+Switching.Two.Paper.Calibrated	inductive	12296070	11857913	12295960	-	-	-	-	mcss19/ReferenceClock.lean:20-22	coordinates.tex:207-214	-
+Switching.Two.Paper.Simple.calibrated	thm	12553597	12107673	12551609	12109626	12553596	1521	11033	mcss19/ActiveDuration.lean:47-59	coordinates.tex:207-214 coordinates.tex:257-259	-
+Switching.Two.Paper.Sampled.calibrated	thm	12539612	12091269	12534862	12095956	12539611	1468	11022	mcss19/ActiveDuration.lean:27-45	coordinates.tex:207-214 sharp.tex:186-193	eq:attain
+Switching.Two.Paper.Realization.active_time	thm	12521864	12076758	12520140	12078471	12521863	1438	11050	mcss19/ActiveDuration.lean:68-85	coordinates.tex:207-214 coordinates.tex:257-259 sharp.tex:186-193 sharp.tex:263-268	eq:attain
+Switching.Two.Paper.Data.reference	thm	7500946	7102597	7498343	7105168	7500945	1354	3044	PaperArc.lean:135-166	coordinates.tex:215-222	-
+Switching.Two.Paper.Reference.join	thm	7503037	7106077	7501903	7107195	7503036	1450	3051	PaperJoin.lean:47-77	coordinates.tex:215-222	-
+Switching.Two.Paper.Join.only	thm	12389770	11949045	12389763	11949051	12389769	-	-	PaperJoin.lean:20-20	coordinates.tex:215-222	-
+Switching.Two.Paper.Reference.midpoint	thm	7505394	7107343	7503200	7109536	7505393	1452	3057	PaperJoin.lean:81-101	coordinates.tex:215-222	eq:tent
+Switching.Two.Paper.Reference.uniform	thm	7510613	7111862	7507755	7114705	7510612	1453	3065	PaperTent.lean:40-59	coordinates.tex:223-230	eq:tent
+Switching.Two.Paper.Data.tent_limit	thm	7513097	7114772	7510681	7117176	7513096	1358	3076	PaperTent.lean:62-88	coordinates.tex:223-230	eq:tent
+Switching.Two.Paper.Data.turn_ratio	thm	12374741	11932353	12372756	11934318	12374740	1359	18234	mcss19/TurnRatio.lean:41-65	coordinates.tex:223-230	eq:tent
+Switching.Two.Paper.Grid.uniform	thm	12383705	11942881	12383514	11943071	12383704	1371	5537	PaperSimple.lean:28-30	coordinates.tex:231-234	-
+Switching.Two.Paper.Data.mesh	thm	7526906	7129331	7525393	7130821	7526905	1352	3157	PaperMesh.lean:80-94	coordinates.tex:231-234 sharp.tex:175-185	eq:mesh
+Switching.Two.Paper.Prepared.shoot	thm	7582716	7185696	7582554	7185857	7582715	1435	4097	PaperEndCell.lean:41-46	coordinates.tex:235-247	-
+Switching.Two.Paper.Prepared.end_cell	thm	7584694	7185951	7582813	7187806	7584693	1433	4113	PaperEndCell.lean:65-90	coordinates.tex:235-247	-
+Switching.Two.Paper.merge_falls	thm	7680232	7276081	7673906	7282363	7680231	1587	4256	PaperMerge.lean:27-65	coordinates.tex:235-247	-
+Switching.Two.Paper.Normal.endpoint_attainment	thm	7686436	7286472	7684436	7288445	7686435	1394	4287	PaperSampling.lean:34-48	coordinates.tex:235-247	-
+Switching.Two.Paper.EndArc.calibrated	thm	12375187	11934574	12375012	11934744	12375186	1362	17937	mcss19/ReferenceClock.lean:60-66	coordinates.tex:235-247	-
+Switching.Two.Paper.Active.rolle	thm	12283096	11844863	12282623	11845327	12283095	1274	5379	PaperRolle.lean:31-44	coordinates.tex:248-256	-
+Switching.Two.Paper.Normal.zero_speed	thm	12395169	11952039	12392822	11954364	12395168	1425	5390	PaperRolle.lean:63-99	coordinates.tex:248-256	-
+Switching.Two.Paper.Straight.pinned_active	thm	12559118	12114232	12558270	12115079	12559117	1530	5421	PaperPinned.lean:48-52	coordinates.tex:248-256	-
+Switching.Two.Paper.PinnedArc.calibrated	thm	12514386	12071114	12514181	12071303	12514385	1426	11014	mcss19/ActiveDuration.lean:21-25	coordinates.tex:248-256	-
+Switching.Two.Paper.Simple	def	12498664	12055822	12498592	12055875	12498663	-	-	PaperSimple.lean:40-43	coordinates.tex:248-256	-
+Switching.Two.Paper.paired_clock	thm	12520017	12076430	12519731	12076638	12520016	1588	11044	mcss19/ActiveDuration.lean:61-66	coordinates.tex:257-259	-
+Switching.Two.Paper.Normal.simple	thm	12502913	12056389	12499190	12060081	12502912	1418	5550	PaperSimple.lean:54-81	coordinates.tex:260-265	-
+Switching.Two.Paper.Data.simple_gain	thm	12367751	11926449	12366804	11927395	12367750	1356	5585	PaperSimpleBudget.lean:47-59	coordinates.tex:260-265	-
+Switching.Two.Key.lift_limits	thm	7863401	7457845	7856919	7464315	7863400	1220	4765	ScalarLimit.lean:24-75	coordinates.tex:260-265 sharp.tex:269-274	-
+Switching.Two.Paper.simpleCount_limit	thm	12509495	12065962	12508852	12066599	12509494	1622	5575	PaperSimpleBudget.lean:31-45	coordinates.tex:266-273	-
+Switching.Two.Paper.Normal.simple_law	thm	12506837	12060442	12503296	12063968	12506836	1419	5595	PaperSimpleLaw.lean:32-53	coordinates.tex:266-273	-
+Switching.Two.Paper.Normal.simple_orders	thm	12511775	12068249	12511182	12068836	12511774	1420	5625	PaperSimpleOrder.lean:54-75	coordinates.tex:266-273	-
+Switching.Two.Paper.affine_simple	thm	12561829	12117617	12561806	12117639	12561828	1553	5637	PaperSimpleResults.lean:11-16	coordinates.tex:266-273	-
+Switching.Two.Paper.quadratic_simple	thm	12563330	12118885	12563308	12118906	12563329	1608	5647	PaperSimpleResults.lean:18-23	coordinates.tex:266-273	-
+Switching.Two.Kind.tent_low	thm	7457520	7061759	7456954	7062319	7457519	1228	1310	DensityTent.lean:59-63	sharp.tex:1-20	-
+Switching.Two.Kind.tent_high	thm	7541184	7144179	7540554	7144804	7541183	1227	1317	DensityTent.lean:65-70	sharp.tex:1-20	-
+Switching.Two.Paper.TraceLaw.moments41	thm	12493647	12048666	12491273	12051005	12493646	1536	17094	mcss19/MomentStatements.lean:41-47	sharp.tex:21-36	lem:mom
+Switching.Two.Paper.affine_moments	thm	12561652	12117465	12561632	12117484	12561651	1546	17123	mcss19/MomentStatements.lean:68-71	sharp.tex:21-36	lem:mom lem:local
+Switching.Two.Paper.quadratic_moments	thm	12563139	12118719	12563120	12118737	12563138	1601	17134	mcss19/MomentStatements.lean:73-76	sharp.tex:21-36	lem:mom lem:local
+Switching.Two.Reduction.AnyCuts	def	12566117	11949748	12390480	12121457	12566116	-	-	mcss19/ReducedMoments.lean:17-31	sharp.tex:21-36	lem:mom lem:local
+Switching.Two.Reduction.affine	thm	12601215	12155882	12601194	12155902	12601214	1656	17319	mcss19/OriginalMoments.lean:31-34	sharp.tex:21-36	lem:mom
+Switching.Two.Reduction.quadratic	thm	12603167	12157767	12603147	12157786	12603166	1680	17326	mcss19/OriginalMoments.lean:36-38	sharp.tex:21-36	lem:mom
+Switching.Two.Reduction.family	thm	12602909	12157531	12602885	12157554	12602908	1666	17333	mcss19/OriginalMoments.lean:40-42	sharp.tex:21-36 family.tex:35-42	lem:mom
+Switching.Two.Paper.affine_trace	thm	12561620	12117436	12561601	12117454	12561619	1555	7057	PaperTraceResults.lean:53-56	sharp.tex:21-36	lem:mom
+Switching.Two.Paper.quadratic_trace	thm	12563108	12118691	12563090	12118708	12563107	1610	7064	PaperTraceResults.lean:58-60	sharp.tex:21-36	lem:mom
+Switching.Two.Paper.family_trace	thm	12562308	12118035	12562288	12118054	12562307	1583	7070	PaperTraceResults.lean:62-65	sharp.tex:21-36	lem:mom
+Switching.Two.Trip.unit_integral	thm	12250468	11813281	12250081	11813667	12250467	1753	6651	TraceRead.lean:123-133	sharp.tex:37-51	-
+Switching.Two.Paper.ScalarRead.derivative	thm	12450312	12006899	12448956	12008254	12450311	1472	6873	PaperTraceBound.lean:52-61	sharp.tex:37-51	-
+Switching.Two.Paper.ScalarRead.l2	thm	12455077	12012091	12454258	12012903	12455076	1474	6900	PaperTraceBound.lean:79-97	sharp.tex:37-51	-
+Switching.Two.Paper.Normal.comparison_limit	thm	12470661	12025109	12467414	12028331	12470660	1390	7004	PaperTraceJoint.lean:54-80	sharp.tex:37-51	-
+Switching.Two.Paper.TraceLimit	inductive	12390206	11949063	12389785	-	-	-	-	PaperTraceJoint.lean:82-96	sharp.tex:37-51	lem:mom
+Switching.Two.Paper.TraceLimit.occupied	thm	12491248	12048629	12491234	12048642	12491247	-	-	PaperTraceJoint.lean:93-93	sharp.tex:37-51	-
+Switching.Two.Reduction.Packed.moments	thm	12568959	12123289	12567988	12124254	12568958	1653	17830	mcss19/ReducedSequence.lean:57-65	sharp.tex:37-51	eq:mom
+Switching.Two.Reduction.BoundedChanges	def	12565816	11941834	12382416	12121214	12565815	-	-	mcss19/ReducedSequence.lean:16-18	sharp.tex:37-51	eq:mom
+Switching.Two.MomentTest.occupation	thm	8271232	7860183	8265158	7866235	8271231	-	-	SharpOccupation.lean:16-57	sharp.tex:52-58	eq:mom
+Switching.Two.Paper.Normal.trace_limit	thm	12475747	12032961	12475395	12033301	12475746	1423	7014	PaperTraceJoint.lean:98-108	sharp.tex:52-58 sharp.tex:59-74	eq:mom
+Switching.Two.NegativeWords.Converges.bounds	thm	8281754	7875636	8280735	7876654	8281753	-	-	MomentBounds.lean:46-63	sharp.tex:59-74	-
+Switching.Two.NegativeWords.moments	thm	8335725	7929850	8335107	7930456	8335724	1261	1055	MomentBounds.lean:74-85	sharp.tex:59-74 family.tex:35-42	eq:mom
+Switching.Two.Profile.quadratic_bound	thm	8443692	8034499	8441148	8037037	8443691	1636	3022	ProfileSigned.lean:65-79	sharp.tex:75-86	eq:quad
+Switching.Two.Profile.quadratic_fit	thm	8441086	8026371	8433017	8034438	8441085	1637	2992	ProfileQuad.lean:14-48	sharp.tex:75-86 sharp.tex:279-284	-
+Switching.Two.Paper.Local42	def	12390565	11949748	12390480	11949832	12390564	-	-	mcss19/MomentStatements.lean:32-39	sharp.tex:87-92	lem:local
+Switching.Two.Paper.Local42.of_budget	thm	12391011	11950153	12390898	11950265	12391010	1374	17100	mcss19/MomentStatements.lean:49-54	sharp.tex:87-92	lem:local
+Switching.Two.Paper.Selection.synchronized_bound	thm	8502252	8093547	8500774	8095020	8502251	1520	7897	PaperLocalBound.lean:96-109	sharp.tex:87-92	eq:local
+Switching.Two.Reduction.any_cuts	thm	12601027	12152482	12597763	12155722	12601026	1659	17699	mcss19/ReducedMoments.lean:33-45	sharp.tex:87-92	lem:local
+Switching.Two.Reduction.Packed.scalar	thm	12578667	12131164	12575985	12133811	12578666	1654	17842	mcss19/ReducedSequence.lean:67-83	sharp.tex:87-92	lem:local
+Switching.Two.Reduction.Packed.cost	thm	12567055	12122024	12566710	12122368	12567054	1648	17849	mcss19/ReducedSequence.lean:88-91	sharp.tex:87-92	eq:local
+Switching.Two.Reduction.effectiveCost	def	12565988	7612675	8014931	12121330	12565987	-	-	mcss19/ReducedSequence.lean:85-86	sharp.tex:87-92	eq:local
+Switching.Two.Paper.Selection.estimate	thm	8505234	8097841	8505092	8097982	8505233	1506	7938	PaperLocalBound.lean:143-149	sharp.tex:87-92	lem:local
+Switching.Two.Paper.Selection.Setup.fast	thm	8409548	7992983	8399340	8003182	8409547	1493	7264	PaperSelection.lean:85-118	sharp.tex:93-105 family.tex:43-48	-
+Switching.Two.Paper.Selection.Kept	def	8384372	7978168	8384332	7978207	8384371	-	-	PaperRetained.lean:84-86	sharp.tex:93-105	-
+Switching.Two.Paper.Selection.Setup.midpoint	thm	8416621	8006057	8412453	8010220	8416620	1498	7632	PaperRetained.lean:88-118	sharp.tex:106-112 sharp.tex:113-126	-
+Switching.Two.Paper.Selection.Setup.leg_cost	thm	8450712	8041072	8447753	8044026	8450711	1495	7704	PaperMiddlePrice.lean:74-100	sharp.tex:106-112 sharp.tex:113-126	-
+Switching.Two.Paper.Selection.ArcData.relative_cost	thm	8447667	8039292	8445971	8040987	8447666	1486	7676	PaperMiddlePrice.lean:36-53	sharp.tex:106-112 sharp.tex:113-126	-
+Switching.Two.Paper.Selection.ArcData.discarded	thm	8470889	8060442	8467351	8063966	8470888	1480	7348	PaperDiscardArc.lean:98-117	sharp.tex:127-138	-
+Switching.Two.Paper.Selection.Word.holder	thm	8458379	8049334	8456103	8051597	8458378	1502	7401	PaperSelectSum.lean:92-106	sharp.tex:127-138	-
+Switching.Two.Paper.Selection.Setup.discarded	thm	8472451	8065158	8472124	8065484	8472450	1492	7446	PaperDiscardWord.lean:55-62	sharp.tex:127-138	-
+Switching.Two.Paper.Selection.Setup.length_rate	thm	12551053	12105704	12549566	12107190	12551052	1496	7484	PaperDiscardWord.lean:79-100	sharp.tex:127-138 family.tex:43-48	-
+Switching.Two.Paper.Selection.Setup.negligible	thm	8476617	8067838	8474830	8069621	8476616	1499	7517	PaperDiscardWord.lean:102-117	sharp.tex:127-138 family.tex:43-48	-
+Switching.Two.Paper.Selection.ArcData.linear_abs	thm	8467278	8059942	8466840	8060372	8467277	1484	7302	PaperWindowCost.lean:81-107	sharp.tex:127-138	-
+Switching.Two.Paper.Selection.Setup.retained_mass	thm	8486518	8075811	8482900	8079415	8486517	1500	7804	PaperRetainedMass.lean:117-133	sharp.tex:139-150	-
+Switching.Two.Paper.Selection.Setup.shortfall	thm	8489543	8079541	8486659	8082412	8489542	1501	7831	PaperRetainedMass.lean:135-148	sharp.tex:139-150	-
+Switching.Two.Paper.Selection.Setup.aggregate	thm	8460676	8051688	8458485	8053863	8460675	1489	7725	PaperMiddlePrice.lean:107-142	sharp.tex:139-150	-
+Switching.Two.Paper.Selection.local_cost	thm	8505050	8095078	8502312	8097800	8505049	1510	7925	PaperLocalBound.lean:113-141	sharp.tex:139-150	lem:local eq:local
+Switching.Two.Jet.criticalRate_eq	thm	12235716	11799534	12235702	11799547	12235715	1203	5201	MomentNecessary.lean:26-28	sharp.tex:151-156	eq:constants
+Switching.Two.Cstar	def	6862359	6484229	6862312	6484273	6862358	-	-	SharpJet.lean:48-49	sharp.tex:151-156	-
+Switching.Two.Rstar	def	6862449	5245905	5575569	6484347	6862448	-	-	SharpJet.lean:45-45	sharp.tex:151-156	-
+Switching.Two.Paper.affine_axis	thm	12561401	12117242	12561381	12117261	12561400	1539	5350	PaperAxisResults.lean:51-55	sharp.tex:151-156	eq:constants
+Switching.Two.Paper.quadratic_axis	thm	12562885	12118493	12562866	12118511	12562884	1594	5358	PaperAxisResults.lean:57-60	sharp.tex:151-156	eq:constants
+Switching.Two.Paper.family_axis	thm	12562073	12117825	12562052	12117845	12562072	1568	5365	PaperAxisResults.lean:62-65	sharp.tex:151-156	eq:constants
+Switching.Two.Paper.Record	inductive	12287750	11849791	12287671	-	-	-	-	mcss19/AxisLimsup.lean:17-19	sharp.tex:157-161	-
+Switching.Two.Paper.AxisSequence.finite_record	thm	12293881	11855392	12293356	11855902	12293880	1281	11148	mcss19/AxisLimsup.lean:101-108	sharp.tex:157-161	-
+Switching.Two.Paper.AxisSequence.Selected.count_limit	thm	12285013	11846508	12284322	11847193	12285012	1278	5289	PaperAxisSequence.lean:90-98	sharp.tex:157-161	-
+Switching.Two.Paper.JointAxis	def	12390477	11949480	12390210	11949746	12390476	-	-	mcss19/JointAxis.lean:14-33	sharp.tex:157-161	eq:mom
+Switching.Two.NegativeWords.NecessaryLimit	inductive	8061249	7658051	8060878	-	-	-	-	MomentSubsequence.lean:18-31	sharp.tex:162-169	-
+Switching.Two.Jet.critical_necessary	thm	8340730	7935223	8340599	7935348	8340729	1204	5231	MomentNecessary.lean:60-65	sharp.tex:162-169	-
+Switching.Two.Paper.Normal.joint_axis	thm	12487721	12039489	12481993	12045164	12487720	1401	11667	mcss19/JointAxis.lean:35-76	sharp.tex:162-169 sharp.tex:170-174	-
+Switching.Two.Paper.affine_joint_axis	thm	12561587	12117408	12561567	12117427	12561586	1544	11675	mcss19/JointAxis.lean:80-84	sharp.tex:162-169	eq:constants
+Switching.Two.Paper.quadratic_joint_axis	thm	12563076	12118664	12563057	12118682	12563075	1599	11682	mcss19/JointAxis.lean:86-89	sharp.tex:162-169	eq:constants
+Switching.Two.Paper.physical_limsup	thm	12288626	11849922	12287809	11850731	12288625	1589	11094	mcss19/AxisLimsup.lean:25-43	sharp.tex:170-174	-
+Switching.Two.Paper.select_unrestricted	thm	12481928	12037858	12480335	12039427	12481927	1619	11125	mcss19/AxisLimsup.lean:64-90	sharp.tex:170-174	-
+Switching.Two.NegativeWords.unrestricted_depth	thm	8372491	7965641	8371551	7966558	8372490	1269	5131	MomentSubsequence.lean:94-101	sharp.tex:170-174	-
+Switching.Physical.Law.unrestricted	thm	11618232	11187428	11618221	11187438	11618231	-	-	PhysicalLaw.lean:35-35	sharp.tex:170-174	-
+Switching.Two.Density	inductive	6862614	3489056	3728631	-	-	-	-	DensityHolder.lean:25-28	sharp.tex:175-185	-
+Switching.Two.Paper.grid_exists	thm	7518381	7120266	7516248	7122389	7518380	1585	3108	PaperMass.lean:58-92	sharp.tex:175-185	-
+Switching.Two.Paper.Grid.regular	thm	7521438	7124436	7520446	7125423	7521437	1370	3115	PaperMassError.lean:78-96	sharp.tex:175-185	-
+Switching.Two.Paper.Mesh.riemann	thm	7539303	7141489	7537844	7142941	7539302	1381	3478	PaperRiemann.lean:24-47	sharp.tex:175-185	eq:mesh
+Switching.Two.Paper.Normal.sampling	thm	7846730	7444037	7842866	7447869	7846729	1414	4318	PaperSampling.lean:50-71	sharp.tex:186-193 sharp.tex:269-274	eq:attain
+Switching.Two.Paper.SamplingLaw	inductive	12528196	6497200	6876096	-	-	-	-	PaperSchedules.lean:84-88	sharp.tex:186-193	eq:attain
+Switching.Two.Paper.affine_samples	thm	12561788	12117571	12561754	12117604	12561787	1551	4395	PaperSampleResults.lean:12-17	sharp.tex:186-193	eq:attain
+Switching.Two.Paper.quadratic_samples	thm	12563290	12118840	12563257	12118872	12563289	1606	4403	PaperSampleResults.lean:19-24	sharp.tex:186-193	eq:attain
+Switching.Two.Paper.Response.mismatch	thm	7598602	7199340	7596404	7201527	7598601	-	-	PaperEndProfile.lean:47-67	sharp.tex:194-210	-
+Switching.Two.Paper.Response.offset_center	thm	7594928	7195370	7592424	7197873	7594927	-	-	PaperEndProfile.lean:38-43	sharp.tex:194-210	-
+Switching.Two.Paper.Response.profile	thm	7606631	7201614	7598690	7209554	7606630	1461	4062	PaperEndProfile.lean:69-89	sharp.tex:194-210	-
+Switching.Two.Paper.EndCell.FitsLine.cost	thm	7621312	7223152	7620325	7224138	7621311	1364	4149	PaperEndCost.lean:44-59	sharp.tex:194-210	-
+Switching.Two.Paper.Normal.endpoint_sampling	thm	7672467	7272326	7670084	7274691	7672466	1395	4211	PaperEndpoints.lean:57-72	sharp.tex:194-210	-
+Switching.Two.Paper.disp_interior	thm	7760190	7361643	7760080	7361752	7760189	1562	3574	PaperNodes.lean:27-31	sharp.tex:211-222	eq:node
+Switching.Two.Paper.Prescribed	inductive	7753916	7355303	7753714	-	-	-	-	PaperPrescribed.lean:42-46	sharp.tex:211-222	-
+Switching.Two.Paper.Mesh.sized	thm	7558437	7160407	7557011	7161827	7558436	1382	3581	PaperSpacing.lean:67-90	sharp.tex:223-239	-
+Switching.Two.Paper.straight_exists	thm	7753677	7353026	7751402	7355269	7753676	1625	3601	PaperStraight.lean:45-58	sharp.tex:223-239	-
+Switching.Two.Paper.Straight.speed	thm	6874080	6495278	6874067	6495290	6874079	-	-	PaperStraight.lean:38-38	sharp.tex:223-239	-
+Switching.Two.Paper.Straight.time	thm	7790061	7391390	7790048	7391402	7790060	-	-	PaperStraight.lean:40-40	sharp.tex:240-247	-
+Switching.Two.Paper.Straight.model_active	thm	12558218	12112386	12556420	12114183	12558217	1528	3648	PaperPCModel.lean:25-29	sharp.tex:240-247	-
+Switching.Two.Paper.Straight.tracks	thm	12525515	12080261	12523696	12082074	12525514	1533	11578	mcss19/FractionalTime.lean:50-69	sharp.tex:240-247 sharp.tex:263-268	-
+Switching.Two.Paper.Straight.interior_cost	thm	7826816	7427894	7826655	7428054	7826815	1527	3701	PaperPCCost.lean:106-113	sharp.tex:248-258	-
+Switching.Two.Paper.Straight.boundary_cost	thm	7829369	7430426	7829197	7430597	7829368	1524	3686	PaperPCCost.lean:77-82	sharp.tex:248-258	-
+Switching.Two.Paper.BlendArc.exists_arc	thm	7764548	7365517	7763974	7366090	7764547	1286	3751	PaperBlendArc.lean:35-43	sharp.tex:248-258	-
+Switching.Two.Paper.Mesh.blends	thm	7837686	7434773	7833555	7438893	7837685	1378	3825	PaperBlends.lean:30-59	sharp.tex:248-258	-
+Switching.Two.Paper.Normal.blend_attainment	thm	7842783	7439031	7837825	7443955	7842782	1384	3844	PaperBlends.lean:62-82	sharp.tex:259-262	eq:node
+Switching.Two.Paper.BlendArc.calibrated	thm	12297654	11859343	12297414	11859567	12297653	1285	17944	mcss19/ReferenceClock.lean:68-72	sharp.tex:259-262	-
+Switching.Two.Paper.Tracks	def	12380620	11940031	12380594	11940056	12380619	-	-	mcss19/FractionalTime.lean:20-22	sharp.tex:263-268	eq:mesh
+Switching.Two.Paper.Reference.fractions	thm	12527462	12082281	12525723	12084014	12527461	1449	11594	mcss19/FractionalTime.lean:71-85	sharp.tex:263-268	eq:mesh
+Switching.Two.Paper.EndCell.tracks	thm	12382283	11940204	12380771	11941710	12382282	1366	11566	mcss19/FractionalTime.lean:37-48	sharp.tex:263-268	-
+Switching.Two.Paper.Data.riemann	thm	7542823	7145009	7541392	7146413	7542822	1355	3490	PaperRiemann.lean:65-81	sharp.tex:269-274	-
+Switching.Two.Paper.Measured.realize	thm	7871435	7469466	7868714	7472166	7871434	1377	4344	PaperRealization.lean:40-57	sharp.tex:269-274	-
+Switching.Two.ReturnTransfer.transfer_limits	thm	7868135	7464859	7863958	7469018	7868134	1689	4805	ClockLimit.lean:42-83	sharp.tex:269-274	-
+Switching.Two.Density.lower	thm	7463480	7067225	7462500	7068204	7463479	1182	1324	DensityHolder.lean:49-65	sharp.tex:275-278	-
+Switching.Two.Kind.normalized_density	thm	7459122	7063751	7458995	7063877	7459121	1224	1359	DensityPositive.lean:56-63	sharp.tex:275-278	-
+Switching.Two.Kind.normalized_lip	thm	7467424	7071722	7467072	7072073	7467423	1226	1352	DensityPositive.lean:97-108	sharp.tex:275-278	-
+Switching.Two.Kind.normalized_limit	thm	7465058	7069555	7464836	7069770	7465057	1225	1365	DensityOptimal.lean:51-61	sharp.tex:275-278	-
+Switching.Two.Kind.density_inf	thm	12240366	11803673	12240101	11803911	12240365	1223	1373	DensityOptimal.lean:66-73	sharp.tex:275-278	-
+Switching.Two.Density.strict_cost	thm	12229777	11792443	12228363	11793845	12229776	1183	18167	mcss19/StrictDensity.lean:13-41	sharp.tex:275-278	-
+Switching.Two.Paper.block_limit	thm	7451219	7056009	7451085	7056136	7451218	1557	4533	PaperBudget.lean:30-36	sharp.tex:285-293	-
+Switching.Two.Paper.sample_tune	thm	7468886	7072158	7467510	7073521	7468885	1614	4500	PaperTune.lean:44-73	sharp.tex:285-293	-
+Switching.Two.Paper.SectionLaw.depth	thm	7471526	7074221	7469616	7076113	7471525	1478	4417	PaperSection.lean:21-51	sharp.tex:285-293	-
+Switching.Two.Paper.Realization.with_budget	thm	7481680	7085138	7480627	7086190	7481679	1441	4542	PaperBudget.lean:38-63	sharp.tex:285-293	-
+Switching.Two.Paper.charge	def	12522090	12078674	12522080	12078683	12522089	-	-	mcss19/StrictCharge.lean:22-25	sharp.tex:294-298	eq:q
+Switching.Two.Paper.strict_charge	thm	12522778	12078825	12522246	12079356	12522777	1627	18065	mcss19/StrictCharge.lean:31-44	sharp.tex:294-298	eq:q
+Switching.Two.Paper.Realization.strict_budget	thm	12523384	12079401	12522824	12079960	12523383	1440	18079	mcss19/StrictCharge.lean:46-63	sharp.tex:294-298	-
+Switching.Two.Paper.affine_physical	thm	12561711	12117525	12561696	12117539	12561710	1548	4743	PaperPhysicalRecovery.lean:59-63	sharp.tex:294-298	-
+Switching.Two.Paper.quadratic_physical	thm	12563215	12118778	12563183	12118809	12563214	1603	4751	PaperPhysicalRecovery.lean:65-69	sharp.tex:294-298	-
+Switching.Two.Paper.Normal.development	thm	8542856	8132870	8540963	8134700	8542855	1393	4871	PaperDevelopment.lean:32-59	sharp.tex:299-301	-
+Switching.Two.Paper.affine_law	thm	9121523	8708409	9121475	8708456	9121522	1545	4913	PaperTheorems.lean:38-44	sharp.tex:299-301	thm:sharp eq:law
+Switching.Two.Paper.quadratic_law	thm	11612102	11181598	11612057	11181642	11612101	1600	4926	PaperTheorems.lean:46-50	sharp.tex:299-301	thm:sharp eq:law
+Switching.Physical.Law.integer_tests	thm	11626750	11194589	11625622	11195711	11626749	952	11630	mcss19/IntegerBudget.lean:27-45	sharp.tex:302-308	thm:sharp
+Switching.Two.Family.fields	def	11564161	11134611	11564127	11134633	11564160	-	-	TwoFamily.lean:16-18	family.tex:1-8	eq:degrees
+Switching.Two.Family.unbounded	thm	12234883	11797901	12234024	11798759	12234882	1197	1739	PeakCompare.lean:65-74	family.tex:1-8	cor:degrees
+Switching.Physical.arbitrarily_high	thm	12025562	11591474	12024865	11592165	12025561	974	16504	mcss19/MCSSLaws.lean:63-72	family.tex:1-8	cor:degrees
+Switching.Physical.family	thm	12026698	11593198	12026650	11593245	12026697	988	1208	PhysicalCounter.lean:88-90	family.tex:1-8	eq:degrees
+Switching.Two.Family.radiusConstant	def	11573641	850729	932065	11143814	11573640	-	-	SharpResults.lean:80-80	family.tex:9-25	-
+Switching.Two.Family.switchConstant	def	11573670	6484354	6862461	11143841	11573669	-	-	SharpResults.lean:81-83	family.tex:9-25	-
+Switching.Two.Paper.family_law	thm	11581720	11151389	11581656	11151452	11581719	1574	4937	PaperTheorems.lean:52-59	family.tex:9-25 family.tex:55-57	cor:degrees
+Switching.Physical.family_complete	thm	12024828	11591300	12024689	11591438	12024827	990	16492	mcss19/MCSSLaws.lean:54-61	family.tex:9-25 family.tex:55-57	cor:degrees
+Switching.Two.Paper.Poly.formula	thm	12517954	12074165	12517291	12074822	12517953	1429	2536	PaperFamily.lean:41-48	family.tex:26-28	-
+Switching.Two.Paper.family_normal	thm	11574876	11144476	11574357	11144987	11574875	1576	2543	PaperFamily.lean:55-69	family.tex:26-28	eq:w
+Switching.Two.Paper.family_data	thm	11576785	11146116	11576172	11146728	11576784	1570	2549	PaperFamily.lean:71-79	family.tex:26-28 reproduction.tex:20-28	eq:speed
+Switching.Two.Family.physical_clock	thm	12029105	11593271	12026725	11595641	12029104	1191	3965	PhysicalPolynomial.lean:59-68	family.tex:26-28	-
+Switching.Two.Family.physical_height	thm	12029490	11595766	12029233	11596016	12029489	1192	3958	PhysicalPolynomial.lean:48-57	family.tex:26-28	-
+Switching.Physical.family_balance	thm	12030276	11596729	12030208	11596780	12030275	989	3950	PhysicalPolynomial.lean:103-107	family.tex:26-28	-
+Switching.Two.Paper.family	thm	12562037	12117791	12562012	12117815	12562036	1567	2853	PaperResults.lean:22-26	family.tex:29-31	lem:coarse
+Switching.Two.Family.scale	thm	12233106	11796971	12233063	11797009	12233105	1193	1709	PeakScale.lean:117-119	family.tex:29-31	-
+Switching.Two.Family.scaled_rate	thm	12233720	11797072	12233179	11797612	12233719	1194	3972	PhysicalPolynomial.lean:70-74	family.tex:32-34	-
+Switching.Two.Paper.Blowup.family	thm	12356980	11916959	12356939	11916999	12356979	1301	6209	PaperBlowup.lean:45-48	family.tex:32-34	lem:close
+Switching.Two.Paper.family_close	thm	12562099	12117849	12562082	12117865	12562098	1569	11198	mcss19/ClosingStatement.lean:65-67	family.tex:32-34 family.tex:49-54	lem:close cor:degrees
+Switching.Two.Paper.family_moments	thm	12562345	12118067	12562322	12118089	12562344	1575	17144	mcss19/MomentStatements.lean:78-81	family.tex:35-42 family.tex:43-48	lem:mom lem:local
+Switching.Two.Paper.family_joint_axis	thm	12562272	12118004	12562251	12118024	12562271	1573	11688	mcss19/JointAxis.lean:91-94	family.tex:35-42 family.tex:55-57	eq:constants cor:degrees
+Switching.Two.Reduction.family_cuts	thm	12602875	12157353	12602701	12157522	12602874	1668	17720	mcss19/ReducedMoments.lean:57-60	family.tex:43-48	-
+Switching.Two.Paper.family_samples	thm	12562512	12118206	12562477	12118240	12562511	1580	4410	PaperSampleResults.lean:26-32	family.tex:49-54	eq:attain
+Switching.Two.Paper.family_physical	thm	12562431	12118136	12562395	12118171	12562430	1577	4758	PaperPhysicalRecovery.lean:71-75	family.tex:49-54	-
+Switching.Two.Paper.family_development	thm	11578034	11146898	11576983	11147943	11578033	1572	4902	PaperTheorems.lean:25-32	family.tex:49-54	eq:k
+Switching.field	def	6281124	5924605	6281089	5924639	6281123	-	-	SwitchFlows.lean:31-32	four.tex:1-7	-
+Switching.analytic_field	thm	9508151	9091281	9508035	9091396	9508150	-	-	SwitchFlows.lean:40-46	four.tex:1-7	-
+Switching.arc_iff	thm	9172233	8753812	9167393	8758613	9172232	1772	33	SwitchFlows.lean:95-129	four.tex:1-7 reproduction.tex:7-19	-
+Switching.chain_iff	thm	9172422	8758624	9172247	8758798	9172421	-	-	SwitchFlows.lean:169-175	four.tex:1-7 reproduction.tex:7-19	-
+Switching.Physical.four_reach	thm	9523250	9106086	9523233	9106102	9523249	1003	1213	PhysicalFour.lean:57-58	four.tex:1-7	-
+Switching.Four.track_finish	thm	9707455	9288305	9707308	9288447	9707454	543	1900	FourTrace.lean:35-42	four.tex:8-12	-
+Switching.Four.track_continuous	thm	9509743	9092686	9509523	9092895	9509742	542	1894	FourTrace.lean:44-58	four.tex:8-12	-
+Switching.Four.cost_integral	thm	9511156	9094082	9510952	9094285	9511155	518	1906	FourIntegral.lean:40-47	four.tex:8-12	-
+Switching.Four.gain_integral	thm	9512059	9094976	9511863	9095171	9512058	529	1915	FourIntegral.lean:49-56	four.tex:8-12	-
+Switching.Four.integrals	thm	9706245	9286983	9705887	9287335	9706244	532	1936	FourInequality.lean:54-65	four.tex:8-12 four.tex:13-19	eq:four
+Switching.Four.length_lower	thm	9343588	8925755	9341196	8928119	9343587	-	-	FourInequality.lean:15-41	four.tex:13-19	-
+Switching.Four.change_lower	thm	9514463	9097209	9514161	9097490	9514462	-	-	FourInequality.lean:43-47	four.tex:13-19	-
+Switching.Four.negative_iff	thm	9669791	9250378	9668873	9251270	9669790	533	2019	FourDepth.lean:62-79	four.tex:13-19 four.tex:128-135	-
+Switching.Four.odd_balanced	thm	9485379	9065630	9482066	9068934	9485378	534	6214	FourRatioWitness.lean:46-70	four.tex:20-23	-
+Switching.Four.odd_perfect	thm	9507700	9090834	9507559	9090962	9507699	535	1977	FourRatioWitness.lean:72-75	four.tex:20-23 four.tex:136-138	-
+Switching.Four.Rank.dilation_speed	thm	9499232	9082603	9499142	9082688	9499231	490	6338	FourRankSaw.lean:92-95	four.tex:24-31	-
+Switching.Four.Rank.saw_return	thm	9500220	9082719	9499263	9083675	9500219	506	6346	FourRankSaw.lean:97-114	four.tex:24-31	-
+Switching.Four.Rank.saw_open	thm	9502562	9084560	9501144	9085966	9502561	505	6371	FourRankSaw.lean:117-145	four.tex:24-31 four.tex:119-127	-
+Switching.Physical.four_matching	thm	12032348	11598601	12032142	11598796	12032347	999	1846	PhysicalFourLaw.lean:21-28	four.tex:24-31 reproduction.tex:7-19	-
+Switching.Four.Square.comparison	thm	9660218	9241832	9660206	9241843	9660217	515	157	FourSquare.lean:143-145	four.tex:32-39	-
+Switching.Four.Rank.square_open	thm	9645893	9226600	9644864	9227622	9645892	512	6455	FourRankSquare.lean:54-73	four.tex:32-39	-
+Switching.Four.D	def	9175010	850729	932065	8761359	9175009	-	-	FourRates.lean:19-19	four.tex:40-53	-
+Switching.Four.Groups.physical_iff	thm	9523304	9106111	9523260	9106154	9523303	457	10080	FourGroupResult.lean:127-129	four.tex:40-53 four.tex:119-127	eq:four
+Switching.Four.Rank.exact_iff	thm	9600770	9086176	9502775	9182841	9600769	492	6420	FourRankSmall.lean:78-90	four.tex:40-53 reproduction.tex:7-19	eq:four
+Switching.Physical.four_least	thm	12032711	11599128	12032688	11599150	12032710	998	1838	PhysicalFourLaw.lean:16-19	four.tex:40-53	eq:four
+Switching.Physical.four_budgets	thm	12032799	11599177	12032739	11599236	12032798	995	11513	mcss19/FourMixed.lean:14-20	four.tex:40-53	eq:four
+Switching.Four.Groups.finite_fiber	thm	9287282	8870830	9286095	8871981	9287281	438	9907	FourSlices.lean:33-50	four.tex:54-56	-
+Switching.Four.Groups.empty_two	thm	9288547	8872016	9287330	8873217	9288546	431	9914	FourSlices.lean:52-66	four.tex:54-56	-
+Switching.Four.Groups.one_diagonal	thm	9520777	9102343	9519433	9103669	9520776	450	9937	FourTriangles.lean:30-57	four.tex:57-60	-
+Switching.Four.Groups.triangle_height	thm	9527234	9109372	9526576	9110017	9527233	476	9984	FourTriangles.lean:118-127	four.tex:57-60	-
+Switching.Four.Rank.signed_rank	thm	9432750	9015488	9431622	9016601	9432749	509	6397	FourRankSmall.lean:40-49	four.tex:61-68	-
+Switching.Four.Rank.signed_gap	thm	9433588	9016792	9432952	9017418	9433587	508	6386	FourRankSmall.lean:27-30	four.tex:61-68	-
+Switching.Four.Rank.two_open	thm	9436740	9019989	9436174	9020554	9436739	513	6415	FourRankSmall.lean:71-76	four.tex:61-68	-
+Switching.Four.Groups.maximum	thm	9516059	9097800	9514782	9099053	9516058	445	10044	FourGroupResult.lean:56-79	four.tex:69-77	-
+Switching.Four.Groups.ratio_changes	thm	9514154	9096849	9513778	9097203	9514153	460	10022	FourGroupResult.lean:36-41	four.tex:69-77	-
+Switching.Physical.p_derivative	thm	12074296	11639372	12073199	11640468	12074295	1020	11541	mcss19/FourMixed.lean:52-62	four.tex:69-77	eq:four
+Switching.Four.Groups.decreasing	thm	9189394	8774104	9188033	8775459	9189393	429	9315	FourDeficit.lean:35-46	four.tex:69-77	-
+Switching.Four.Groups.half	thm	9329088	8913300	9328693	8913694	9329087	442	9317	FourDeficit.lean:48-56	four.tex:69-77	-
+Switching.Four.Groups.strict_range	thm	9524614	9106988	9524172	9107429	9524613	470	9332	FourDeficit.lean:73-78	four.tex:69-77	-
+Switching.Four.Groups.failed_price	thm	9386022	8969367	9385134	8970254	9386021	436	9763	FourTurnFailure.lean:76-84	four.tex:78-83 four.tex:91-95	-
+Switching.Four.Groups.zero_cut	thm	9360838	8938748	9354386	8945172	9360837	480	9773	FourSame.lean:17-49	four.tex:84-90	-
+Switching.Four.Groups.fifths	thm	9368237	8945201	9360868	8952565	9368236	437	9789	FourSame.lean:51-65	four.tex:84-90	-
+Switching.Four.Groups.same	thm	9377353	8958124	9373841	8961624	9377352	464	9801	FourSame.lean:67-89	four.tex:84-90	-
+Switching.Four.Groups.tally_sums	thm	9241709	8823014	9237649	8827059	9241708	474	9486	FourGroups.lean:69-94	four.tex:96-104 four.tex:105-108	-
+Switching.Four.Groups.counts	thm	9233966	8817481	9232010	8819384	9233965	428	9474	FourGroups.lean:54-67	four.tex:105-108	-
+Switching.Four.Groups.groups	thm	9197678	8779341	9193338	8783670	9197677	441	9386	FourCapacity.lean:45-69	four.tex:105-108 four.tex:109-118	-
+Switching.Four.Groups.jensen	thm	9203928	8789146	9203196	8789877	9203927	443	9420	FourJensen.lean:51-62	four.tex:109-118	-
+Switching.Four.Groups.across	thm	9217516	8799209	9213287	8803437	9217515	420	9430	FourJensen.lean:64-74	four.tex:109-118	-
+Switching.Four.Groups.capacity_exact	thm	9260241	8844863	9259702	8845401	9260240	422	9354	FourDeficit.lean:109-114	four.tex:109-118	-
+Switching.Four.Groups.optimum	thm	9193197	8777071	9191050	8779217	9193196	453	9378	FourCapacity.lean:20-43	four.tex:109-118	-
+Switching.Four.even_balanced	thm	9479589	9060975	9477354	9063198	9479588	523	6228	FourRatioWitness.lean:77-101	four.tex:119-127	-
+Switching.Four.even_perfect	thm	9507513	9090666	9507373	9090792	9507512	525	1984	FourRatioWitness.lean:104-107	four.tex:119-127	-
+Switching.Four.Groups.Parts.template	def	9219196	8804996	9219147	8805044	9219195	-	-	FourGroupEquality.lean:19-24	four.tex:119-127	-
+Switching.Four.Groups.physical_maximizer	thm	9524060	9106451	9523615	9106889	9524059	458	10060	FourGroupResult.lean:110-125	four.tex:119-127	-
+Switching.Four.effective_radius	thm	9701513	9280196	9699040	9282668	9701512	521	6250	FourEffectiveBall.lean:27-46	four.tex:128-135	-
+Switching.Physical.four_inradius	thm	12032940	11599259	12032823	11599375	12032939	997	1854	PhysicalFourLaw.lean:30-40	four.tex:128-135	-
+Switching.Physical.four_asymptotics	thm	12032683	11598834	12032387	11599124	12032682	994	1870	PhysicalFourLaw.lean:42-59	four.tex:128-135	eq:four
+Switching.Physical.four_mixed	thm	12034004	11599617	12033192	11600412	12034003	1001	11531	mcss19/FourMixed.lean:28-50	four.tex:128-135 four.tex:139-146	eq:four
+Switching.Four.Rank.duration_formula	thm	9501134	9084165	9500748	9084550	9501133	-	-	FourRankSaw.lean:61-64	four.tex:136-138	-
+Switching.Four.duration_depth	thm	9668061	9247228	9665698	9249579	9668060	519	1999	FourDepth.lean:30-52	four.tex:136-138	-
+Switching.Four.Rank.block_value	thm	9531455	9112813	9530103	9114164	9531454	487	6488	FourRankCorrection.lean:52-54	four.tex:139-146	-
+Switching.Four.Rank.block_speed	thm	9531697	9114171	9531463	9114404	9531696	485	6495	FourRankCorrection.lean:56-61	four.tex:139-146	-
+Switching.Four.Rank.correct	thm	9538573	9118531	9535858	9121235	9538572	489	6528	FourRankTube.lean:98-128	four.tex:139-146	-
+Switching.Four.Rank.uniform	thm	9652682	9230681	9648968	9234394	9652681	514	6600	FourRankFill.lean:101-121	four.tex:139-146	-
+Switching.Four.effective_ball	thm	9702602	9282682	9701528	9283744	9702601	520	6269	FourEffectiveBall.lean:48-57	four.tex:139-146	-
+Switching.Two.Affine.Flow.matrices	thm	6392720	6027002	6387998	6031586	6392719	1121	2070	AffineMatrix.lean:26-31	affine.tex:1-13	-
+Switching.Two.Affine.Flow.cancel	thm	8550048	8141318	8549773	8141592	8550047	1101	2078	AffineMatrix.lean:40-45	affine.tex:1-13	-
+Switching.Two.Affine.Flow.chart_tangent	thm	6895185	6515025	6894446	6515763	6895184	1103	2290	MatrixMotion.lean:71-79	affine.tex:1-13	-
+Switching.Two.Affine.Flow.change_tangent	thm	6895390	6515764	6895187	6515966	6895389	1102	2292	MatrixMotion.lean:98-106	affine.tex:14-20	-
+Switching.Two.Affine.Flow.out_back	thm	8544210	8135922	8544132	8135999	8544209	1126	2326	MatrixCoordinates.lean:37-40	affine.tex:14-20	-
+Switching.Two.Affine.Flow.back_out	thm	8544058	8135767	8543973	8135851	8544057	1099	2332	MatrixCoordinates.lean:42-45	affine.tex:14-20	-
+Switching.Two.Affine.Flow.fixed_axis	thm	8544467	8136082	8544296	8136252	8544466	1107	2345	MatrixCoordinates.lean:53-57	affine.tex:14-20	-
+Switching.Two.Affine.Flow.clock_pos	thm	8544596	8136346	8544568	8136373	8544595	1104	2355	MatrixCoordinates.lean:62-63	affine.tex:14-20	-
+Switching.Two.Affine.Flow.matrix_clocks	thm	8555379	8146426	8555031	8146773	8555378	1122	2384	MatrixClock.lean:13-24	affine.tex:14-20	-
+Switching.Two.Affine.Flow.push	thm	8552024	8143177	8551708	8143477	8552023	1130	2296	MatrixPush.lean:53-59	affine.tex:21-37	-
+Switching.Two.Affine.Flow.forward_equation	thm	8553756	8144743	8553308	8145190	8553755	1110	2365	MatrixTransport.lean:33-49	affine.tex:21-37	-
+Switching.Two.Affine.Flow.reverse_equation	thm	8554121	8145206	8553773	8145553	8554120	1132	2374	MatrixTransport.lean:51-67	affine.tex:21-37	-
+Switching.Two.Affine.Flow.gradeX	thm	7157660	6770846	7157476	6771029	7157659	1115	2177	MatrixWeighted.lean:26-32	affine.tex:38-45	-
+Switching.Two.Affine.Flow.gradeZ	thm	8904614	8492317	8904454	8492476	8904613	1117	2199	MatrixWeighted.lean:64-70	affine.tex:38-45	-
+Switching.Two.Affine.Flow.gradeG	thm	8879978	8466950	8878840	8468087	8879977	1113	2210	MatrixWeighted.lean:113-123	affine.tex:38-45	-
+Switching.Two.Affine.Flow.gradeH	thm	12086072	11650728	12084972	11651827	12086071	1114	2223	MatrixWeighted.lean:125-135	affine.tex:38-45	-
+Switching.Two.Affine.Flow.pulled_deriv	thm	8570889	8161364	8570591	8161661	8570888	1128	2083	AffineMatrix.lean:49-55	affine.tex:53-66	-
+Switching.Two.Affine.Flow.pulled_expansion	thm	8777904	8365853	8777412	8366340	8777903	1129	2107	MatrixB.lean:112-129	affine.tex:53-66	-
+Switching.Two.Affine.Flow.inverse_expansion	thm	7119440	6732842	7118900	6733377	7119439	1120	2133	MatrixC.lean:112-129	affine.tex:53-66	-
+Switching.Two.Affine.Flow.varying	thm	9081264	8665660	9078374	8668549	9081263	1135	2237	MatrixJet.lean:15-39	affine.tex:53-66	-
+Switching.Two.Affine.Graph.graph_check	thm	12153475	11718654	12153468	11718660	12153474	1145	3349	GraphCheck.lean:58-60	affine.tex:67-69 affine.tex:100-105 reproduction.tex:20-28	eq:affjet
+Switching.Two.Affine.Flow.minimizing	thm	12107701	11672009	12106342	11673352	12107700	1123	2275	MatrixJet.lean:54-58	affine.tex:70-74	-
+Switching.Two.Affine.Flow.derivatives	thm	12081440	11647071	12081277	11647233	12081439	1106	2279	MatrixRadial.lean:70-83	affine.tex:70-74	-
+Switching.Two.Affine.Flow.fixed_eta	thm	9091586	8676240	9089052	8678766	9091585	1108	2454	MatrixFixed.lean:75-92	affine.tex:75-86	-
+Switching.Two.Affine.Flow.ψ_expansion	thm	8562139	8153039	8561921	8153256	8562138	1138	2410	MatrixChange.lean:47-55	affine.tex:75-86	-
+Switching.Two.Affine.Flow.g_expansion	thm	8906438	8493883	8906061	8494254	8906437	1111	2422	MatrixScale.lean:32-47	affine.tex:75-86	-
+Switching.Two.Affine.Flow.h_expansion	thm	9083391	8670404	9083144	8670646	9083390	1118	2428	MatrixScale.lean:49-62	affine.tex:75-86	-
+Switching.Two.Affine.Flow.speed_values	thm	8912977	8500579	8912799	8500756	8912976	1134	2449	MatrixSpeed.lean:81-82	affine.tex:75-86	-
+Switching.Two.Affine.Flow.curvature	thm	9099295	8685267	9098116	8686445	9099294	1105	2460	MatrixHessian.lean:61-67	affine.tex:75-86	-
+Switching.Two.Affine.Graph.initial	thm	12153702	11718666	12153482	11718885	12153701	1147	3218	GraphSolution.lean:39-45	affine.tex:87-95	-
+Switching.Two.Affine.Graph.equation	thm	12153450	11717518	12152328	11718639	12153449	1143	3225	GraphSolution.lean:77-83	affine.tex:87-95	-
+Switching.Two.Affine.Graph.poly_minus	thm	12154467	11718901	12153723	11719644	12154466	1152	3319	GraphPolynomial.lean:59-63	affine.tex:96-99	-
+Switching.Two.Affine.Graph.poly_plus	thm	12155418	11719648	12154472	11720588	12155417	1153	3326	GraphPolynomial.lean:65-72	affine.tex:96-99	-
+Switching.Two.Affine.Graph.agreement	thm	12132406	11695121	12129759	11697746	12132405	1141	3247	GraphCompare.lean:63-95	affine.tex:96-99 affine.tex:100-105	eq:affjet
+Switching.Two.Affine.Graph.node_partial	thm	12141874	11706309	12141051	11707127	12141873	1149	3290	GraphNode.lean:41-63	affine.tex:100-105	-
+Switching.Low.proposition_C1	thm	9881247	9458131	9880928	9458449	9881246	872	15237	mcss19/LowPlane.lean:101-114	low.tex:7-13 low.tex:144-146	prop:plane
+Switching.Low.C1_lists	thm	9889839	9465959	9889153	9466633	9889838	567	16122	mcss19/LowThreshold.lean:51-65	low.tex:7-13	prop:plane
+Switching.Low.C1_return	thm	9891125	9467446	9890698	9467861	9891124	569	16150	mcss19/LowThreshold.lean:67-75	low.tex:7-13	prop:plane
+Switching.Low.C1_distinct	thm	9882069	9458842	9881682	9459204	9882068	564	13318	mcss19/LowCardinality.lean:65-80	low.tex:7-13	prop:plane
+Switching.Low.C1_local	thm	9890655	9467357	9890600	9467411	9890654	568	13328	mcss19/LowCardinality.lean:82-87	low.tex:7-13	prop:plane
+Switching.Low.germs	def	9882119	9459229	9882108	9459239	9882118	-	-	mcss19/LowGermCount.lean:14-14	low.tex:7-13	prop:plane
+Switching.Low.C1_germs	thm	9883133	9459935	9882856	9460205	9883132	566	14201	mcss19/LowGermCount.lean:23-35	low.tex:7-13	prop:plane
+Switching.Low.C1_germ_lists	thm	9888167	9464279	9887404	9465028	9888166	565	14212	mcss19/LowGermCount.lean:37-50	low.tex:7-13	prop:plane
+Switching.Low.reachable	def	6036355	5688854	6036325	5688883	6036354	-	-	mcss19/LowWords.lean:55-56	low.tex:7-13	prop:plane
+Switching.Low.germ_representatives	thm	9882824	9459795	9882707	9459911	9882823	799	14192	mcss19/LowGermCount.lean:17-21	low.tex:7-13	prop:plane
+Switching.Low.Regular.locality	thm	5888295	5546954	5887697	5547541	5888294	676	15700	mcss19/LowShort.lean:113-125	low.tex:14-18	prop:plane
+Switching.Low.same_germs	thm	11562857	11133059	11562518	11133397	11562856	886	13291	mcss19/LowCardinality.lean:37-44	low.tex:14-18	prop:plane
+Switching.Low.Covers.localized	thm	9890521	9466676	9889894	9467291	9890520	571	16071	mcss19/LowThreshold.lean:16-24	low.tex:14-18	prop:plane
+Switching.Low.flow_analytic	thm	5840328	5501161	5840300	5501188	5840327	781	14015	mcss19/LowFlow.lean:25-27	low.tex:14-18	-
+Switching.Low.flow_deriv	thm	5769076	5431682	5769006	5431751	5769075	783	14045	mcss19/LowFlow.lean:39-42	low.tex:14-18	-
+Switching.Low.Short	def	9734574	9314811	9734563	9314821	9734573	-	-	mcss19/LowWords.lean:65-66	low.tex:19-26	-
+Switching.Low.flow_back	thm	6118762	5768274	6117741	5769286	6118761	782	14091	mcss19/LowFlow.lean:89-103	low.tex:19-26	-
+Switching.Low.positive_cover	thm	9736381	9315686	9735467	9316595	9736380	869	14102	mcss19/LowFlow.lean:105-120	low.tex:19-26 low.tex:144-146	prop:plane
+Switching.Low.STLC.not_pointed	thm	9734245	9310564	9730267	9314512	9734244	681	15337	mcss19/LowPointed.lean:91-124	low.tex:19-26 low.tex:43-49	-
+Switching.Low.line_signs	thm	9734551	9314538	9734277	9314805	9734550	823	14720	mcss19/LowLine.lean:51-60	low.tex:27-30	-
+Switching.Low.both_sides	thm	9736527	9316609	9736396	9316734	9736526	745	14713	mcss19/LowLine.lean:40-47	low.tex:27-30	-
+Switching.Low.one_piece	thm	9737454	9317182	9737004	9317631	9737453	854	14727	mcss19/LowLine.lean:62-69	low.tex:27-30	-
+Switching.Low.line	thm	9739568	9319130	9739081	9319602	9739567	822	14735	mcss19/LowLine.lean:71-89	low.tex:27-30	prop:plane
+Switching.Low.velocityCone	def	9712540	9293406	9712513	9293432	9712539	-	-	mcss19/LowHull.lean:13-14	low.tex:31-35	-
+Switching.Low.spans_iff	thm	9752801	9331130	9751470	9332451	9752800	905	14442	mcss19/LowHull.lean:37-64	low.tex:31-35	-
+Switching.Low.balance	thm	9751445	9328671	9748990	9331113	9751444	742	13190	mcss19/LowBalance.lean:32-65	low.tex:31-35	-
+Switching.Low.Spans.columns	thm	9770589	9343153	9763722	9350001	9770588	704	13513	mcss19/LowCone.lean:14-50	low.tex:31-35	-
+Switching.Low.endpoint_trip	thm	9966854	9539612	9965529	9540925	9966853	772	15831	mcss19/LowSpan.lean:58-75	low.tex:36-42	-
+Switching.Low.normalized_endpoint	thm	9773886	9351657	9772271	9353267	9773885	851	13543	mcss19/LowCone.lean:75-99	low.tex:36-42	-
+Switching.Low.solve_scaled	thm	9778109	9356687	9777362	9357416	9778108	904	13561	mcss19/LowCone.lean:101-114	low.tex:36-42	-
+Switching.Low.Spans.coefficients	thm	9780640	9357500	9778198	9359920	9780639	703	15423	mcss19/LowReturn.lean:36-59	low.tex:36-42	-
+Switching.Low.Spans.returns	thm	9787147	9361852	9782620	9366357	9787146	707	15453	mcss19/LowReturn.lean:69-115	low.tex:36-42	prop:plane
+Switching.Low.Spans.plane_cover	thm	9788591	9366462	9787262	9367756	9788590	706	15488	mcss19/LowReturn.lean:117-126	low.tex:36-42	-
+Switching.Low.Pointed.separate	thm	9954712	9527848	9953569	9528970	9954711	646	14458	mcss19/LowHull.lean:82-101	low.tex:43-49	-
+Switching.Low.Trip.weight	def	9724826	3484797	3724119	9305179	9724825	-	-	mcss19/LowPointed.lean:19-21	low.tex:43-49	-
+Switching.Low.Trip.deviation	thm	9730217	9305434	9725120	9310522	9730216	716	15267	mcss19/LowPointed.lean:28-53	low.tex:43-49	-
+Switching.Low.STLC.line_in_cone	thm	9960016	9533821	9959675	9534152	9960015	680	14470	mcss19/LowHull.lean:103-115	low.tex:43-49	-
+Switching.Low.Axis.cone	thm	9714898	9295172	9714400	9295659	9714897	560	14488	mcss19/LowHull.lean:131-153	low.tex:50-58	-
+Switching.Low.Axis.horizontal	thm	9714374	9294855	9714072	9295151	9714373	563	14481	mcss19/LowHull.lean:120-129	low.tex:50-58	-
+Switching.Low.STLC.plane_cases	thm	9759423	9338854	9759256	9339020	9759422	682	14497	mcss19/LowHull.lean:155-163	low.tex:50-58	prop:plane
+Switching.Low.both_horizontal	thm	9759219	9338635	9759031	9338822	9759218	744	13175	mcss19/LowAxis.lean:103-107	low.tex:50-58	-
+Switching.Low.Axis.flip_y	thm	9717951	9298430	9717763	9298609	9717950	562	13146	mcss19/LowAxis.lean:40-44	low.tex:50-58	-
+Switching.Low.both_excursions	thm	9972662	9546194	9972427	9546414	9972661	743	15157	mcss19/LowPlane.lean:30-35	low.tex:50-58 low.tex:133-138	-
+Switching.Low.rect_exists	thm	9827137	9404862	9826720	9405268	9827136	880	13402	mcss19/LowChart.lean:49-57	low.tex:59-67	-
+Switching.Low.Rect.sign	thm	9831678	9409241	9831228	9409690	9831677	668	13461	mcss19/LowChart.lean:95-101	low.tex:59-67 low.tex:139-143	-
+Switching.Low.Rect.correction	thm	9955368	9529137	9954886	9529613	9955367	652	13820	mcss19/LowEstimates.lean:54-68	low.tex:59-67	-
+Switching.Low.germ_sign	thm	9824916	9402808	9824572	9403142	9824915	800	14126	mcss19/LowGerm.lean:27-36	low.tex:59-67	-
+Switching.Low.dip_vertical	thm	9834349	9411813	9833844	9412296	9834348	767	16029	mcss19/LowTests.lean:21-37	low.tex:59-67	-
+Switching.Low.orbit_exists	thm	9844955	9422726	9844943	9422737	9844954	857	15131	mcss19/LowOrbit.lean:102-103	low.tex:68-76	-
+Switching.Low.Orbit.equation	thm	9837012	9414860	9837007	9414864	9837011	623	15074	mcss19/LowOrbit.lean:21-21	low.tex:68-76	-
+Switching.Low.germ_min	thm	9835263	9412970	9835058	9413161	9835262	798	14142	mcss19/LowGerm.lean:46-57	low.tex:68-76	-
+Switching.Low.germ_max	thm	9835385	9413181	9835291	9413274	9835384	797	14152	mcss19/LowGerm.lean:59-63	low.tex:68-76	-
+Switching.Low.select_side	thm	9845726	9422796	9845020	9423491	9845725	891	15995	mcss19/LowSupport.lean:83-116	low.tex:68-76	-
+Switching.Low.Rect.hit	thm	9832908	9410079	9832106	9410880	9832907	661	14372	mcss19/LowHitting.lean:33-43	low.tex:77-80	-
+Switching.Low.Rect.go	thm	9846671	9424042	9846303	9424409	9846670	655	14363	mcss19/LowHitting.lean:21-31	low.tex:77-80	-
+Switching.Low.Rect.time_bound	thm	9957074	9530237	9956038	9531272	9957073	670	13811	mcss19/LowEstimates.lean:44-52	low.tex:77-80	-
+Switching.Low.Parametric.to_axis	thm	9833830	9410911	9832940	9411800	9833829	637	14387	mcss19/LowHitting.lean:58-75	low.tex:77-80	-
+Switching.Low.Orbit.starting	thm	9847307	9424420	9846683	9425043	9847306	628	14381	mcss19/LowHitting.lean:45-56	low.tex:81-87	-
+Switching.Low.dip_direct	thm	9847385	9425066	9847331	9425119	9847384	765	16048	mcss19/LowTests.lean:50-55	low.tex:81-87	-
+Switching.Low.residual	def	9791731	9370791	9791718	9370803	9791730	-	-	mcss19/LowOrbit.lean:12-13	low.tex:81-87	-
+Switching.Low.negative_lead	thm	9824567	9402323	9824070	9402804	9824566	841	14111	mcss19/LowGerm.lean:12-25	low.tex:88-91	-
+Switching.Low.positive_lead	thm	9863891	9441197	9863642	9441434	9863890	871	14662	mcss19/LowLeading.lean:21-31	low.tex:88-91	-
+Switching.Low.compare_orders	thm	9865553	9441464	9863922	9443094	9865552	753	14675	mcss19/LowLeading.lean:33-48	low.tex:88-91	-
+Switching.Low.monomial_time	thm	9851910	9429451	9851775	9429580	9851909	834	13703	mcss19/LowCrossing.lean:14-21	low.tex:88-91	-
+Switching.Low.insert_below	thm	9863324	9440619	9863061	9440881	9863323	810	13728	mcss19/LowCrossing.lean:42-50	low.tex:88-91	prop:plane
+Switching.Low.insert_coincident	thm	9863627	9440900	9863343	9441183	9863626	811	13743	mcss19/LowCrossing.lean:52-61	low.tex:88-91	prop:plane
+Switching.Low.horizontal_rate	thm	9855461	9431355	9853723	9433086	9855460	807	13772	mcss19/LowDistance.lean:38-67	low.tex:92-96	-
+Switching.Low.relative_speed	thm	9853694	9430639	9852995	9431331	9853693	881	13761	mcss19/LowDistance.lean:21-36	low.tex:92-96	-
+Switching.Low.horizontal_ratio	thm	9855883	9433097	9855473	9433496	9855882	808	15558	mcss19/LowScaledRate.lean:29-39	low.tex:92-96	-
+Switching.Low.moved_power	thm	9856308	9433520	9855910	9433917	9856307	836	15574	mcss19/LowScaledRate.lean:48-57	low.tex:92-96	-
+Switching.Low.inserted_height	thm	9861330	9435968	9858384	9438891	9861329	817	13075	mcss19/LowAsymptotic.lean:14-56	low.tex:92-96	-
+Switching.Low.crossing_limit	thm	9863023	9438937	9861377	9440582	9863022	760	13713	mcss19/LowCrossing.lean:23-40	low.tex:92-96	-
+Switching.Low.dip_insert	thm	9851372	9428444	9850756	9429059	9851371	766	16056	mcss19/LowTests.lean:57-71	low.tex:97-99	prop:plane
+Switching.Low.Dip	def	9788699	9293388	9712486	9367858	9788698	-	-	mcss19/LowHitting.lean:77-79	low.tex:97-99	-
+Switching.Low.Parametric.positive	thm	9790362	9368485	9789341	9369493	9790361	635	13937	mcss19/LowFamilies.lean:36-49	low.tex:97-99	-
+Switching.Low.Parametric.length_bound	thm	9914270	9489732	9913338	9490648	9914269	631	13836	mcss19/LowEstimates.lean:70-80	low.tex:97-99	-
+Switching.Low.no_dip_gap	thm	9847524	9425141	9847408	9425250	9847523	844	13033	mcss19/LowAlternative.lean:16-21	low.tex:100-104	-
+Switching.Low.no_dip_stationary	thm	9866900	9443121	9865581	9444419	9866899	847	13041	mcss19/LowAlternative.lean:23-51	low.tex:100-104	-
+Switching.Low.no_dip_side	thm	9866999	9444436	9866923	9444482	9866998	846	13060	mcss19/LowAlternative.lean:57-59	low.tex:100-104	-
+Switching.Low.slope_dominates	thm	9837003	9413898	9836035	9414857	9837002	899	14172	mcss19/LowGerm.lean:89-97	low.tex:105-116	-
+Switching.Low.Orbit.in_support	thm	9840046	9414883	9837032	9417886	9840045	624	15942	mcss19/LowSupport.lean:42-64	low.tex:105-116	-
+Switching.Low.Orbit.out_support	thm	9841603	9417895	9840056	9419433	9841602	625	15934	mcss19/LowSupport.lean:18-40	low.tex:105-116	-
+Switching.Low.Side.active	thm	9816319	9394758	9816312	9394764	9816318	693	15974	mcss19/LowSupport.lean:78-78	low.tex:105-116	-
+Switching.Low.log_deriv	thm	9805067	9380682	9802128	9383602	9805066	826	14162	mcss19/LowGerm.lean:65-87	low.tex:117-123	-
+Switching.Low.moving_active	thm	9816290	9391717	9813260	9394737	9816289	837	14909	mcss19/LowMoving.lean:48-70	low.tex:117-123	-
+Switching.Low.moving_still	thm	9813157	9386429	9807934	9391623	9813156	838	14923	mcss19/LowMoving.lean:72-111	low.tex:117-123	-
+Switching.Low.Side.uniform	thm	9816769	9394789	9816349	9395208	9816768	698	14940	mcss19/LowMoving.lean:113-124	low.tex:117-123	-
+Switching.Low.no_dip_guard	thm	9868304	9445700	9868264	9445739	9868303	845	13067	mcss19/LowAlternative.lean:61-64	low.tex:117-123	prop:plane
+Switching.Low.glue_c1	thm	9820789	9397916	9819620	9399079	9820788	801	14292	mcss19/LowGlue.lean:67-103	low.tex:124-128	-
+Switching.Low.Guard.graph_c1	thm	9892895	9469409	9892751	9469548	9892894	589	14324	mcss19/LowGlue.lean:122-130	low.tex:124-128	prop:plane
+Switching.Low.Guard.safe	thm	9868469	9445880	9868461	9445887	9868468	594	14318	mcss19/LowGlue.lean:120-120	low.tex:124-128	-
+Switching.Low.clearance_deriv	thm	9873491	9449111	9871716	9450885	9873490	751	13229	mcss19/LowBarrier.lean:50-65	low.tex:124-128	-
+Switching.Low.Guard.local_control	thm	9871688	9445918	9868505	9449084	9871687	590	13220	mcss19/LowBarrier.lean:24-48	low.tex:129-132	-
+Switching.Low.arc_guard	thm	9875644	9452365	9874988	9453020	9875643	738	13236	mcss19/LowBarrier.lean:67-93	low.tex:129-132	-
+Switching.Low.trip_guard	thm	9876467	9453084	9875709	9453825	9876466	915	13249	mcss19/LowBarrier.lean:95-111	low.tex:129-132	-
+Switching.Low.Guard.obstruction	thm	9877269	9453846	9876493	9454607	9877268	592	13260	mcss19/LowBarrier.lean:113-125	low.tex:129-132	prop:plane
+Switching.Low.guard_excludes	thm	9877434	9454621	9877288	9454761	9877433	805	15144	mcss19/LowPlane.lean:16-23	low.tex:129-132	-
+Switching.Low.analytic_excursion	thm	9877512	9454767	9877445	9454828	9877511	731	15151	mcss19/LowPlane.lean:25-28	low.tex:133-138	prop:plane
+Switching.Low.Dip.interval	thm	9791449	9370364	9791253	9370543	9791448	577	14397	mcss19/LowHitting.lean:81-85	low.tex:133-138	-
+Switching.Low.lower_interval	thm	9877552	9454841	9877530	9454862	9877551	827	15171	mcss19/LowPlane.lean:37-39	low.tex:133-138	-
+Switching.Low.vertical	thm	9878416	9455512	9878221	9455706	9878415	920	15189	mcss19/LowPlane.lean:48-55	low.tex:133-138	-
+Switching.Low.extend_axis	thm	9879910	9456858	9879591	9457176	9879909	774	15197	mcss19/LowPlane.lean:58-63	low.tex:139-143	-
+Switching.Low.four_pieces	thm	9880575	9457311	9880061	9457811	9880574	793	15209	mcss19/LowPlane.lean:65-77	low.tex:139-143	prop:plane
+Switching.Low.axis_five	thm	9880638	9457819	9880588	9457864	9880637	740	15217	mcss19/LowPlane.lean:79-82	low.tex:144-146	-
+Switching.Low.plane	thm	9880877	9457877	9880656	9458088	9880876	866	15230	mcss19/LowPlane.lean:93-98	low.tex:144-146	-
+Switching.Certificate.Dyadic.Accurate	inductive	6299803	5941717	6299505	-	-	-	-	DyadicTable.lean:43-54	reproduction.tex:29-30	-
+Switching.Two.Smoothing.fixed	thm	12626131	12180076	12626100	12180106	12626130	1725	18212	mcss19/StrictDensity.lean:93-96	reproduction.tex:31-34	-
+Switching.Two.Smoothing.equals_normalized	thm	12625814	12179152	12625164	12179801	12625813	1723	18174	mcss19/StrictDensity.lean:50-65	reproduction.tex:31-34	-
+Switching.Two.Smoothing.equal_mass	thm	12625153	12178550	12624559	12179142	12625152	1722	11375	mcss19/EqualMass.lean:65-77	reproduction.tex:31-34	-
+Switching.Two.Smoothing.optimalRef	def	12539853	6484353	6862460	12096174	12539852	-	-	mcss19/SignedReference.lean:15-15	reproduction.tex:31-34	-
+Switching.Two.Smoothing.verified_ref	thm	12627118	12181057	12627106	12181068	12627117	1737	17968	mcss19/ReferenceTable.lean:14-16	reproduction.tex:31-34	-
+Switching.Two.Smoothing.signed_gap	thm	12545088	12101122	12544859	12101350	12545087	1734	17996	mcss19/SignedReference.lean:36-41	reproduction.tex:31-34	-
+Switching.Two.Smoothing.signed_limit	thm	12627094	12180747	12626794	12181046	12627093	1735	18002	mcss19/SignedReference.lean:43-48	reproduction.tex:31-34	-
+Switching.Two.Paper.signed_examples	thm	12563495	12118994	12563457	12119031	12563494	1621	11487	mcss19/FixedModel.lean:77-86	reproduction.tex:31-34	-
+Switching.Certificate.Sample.formulas	thm	6349420	5988782	6348887	5989314	6349419	378	8168	SampleEndpoint.lean:67-80	reproduction.tex:35-40	-
+Switching.Certificate.Sample.residual	thm	6439826	6076515	6439495	6076845	6439825	397	8203	SampleEndpoint.lean:97-102	reproduction.tex:35-40	-
+Switching.Certificate.Dyadic.Pass.real_test	thm	6424959	6062420	6424575	6062792	6424958	255	8591	DyadicRecovery.lean:32-44	reproduction.tex:35-40	-
+Switching.Certificate.Dyadic.Returns	inductive	6425714	6063071	6425303	-	-	-	-	DyadicRecovery.lean:46-60	reproduction.tex:35-40	-
+Switching.Certificate.Check	inductive	6281554	5924874	6281380	-	-	-	-	CertificateCube.lean:19-23	reproduction.tex:41-46	-
+Switching.Certificate.rowTest	def	6282267	5925691	6282244	5925713	6282266	-	-	CertificateSup.lean:20-22	reproduction.tex:41-46	-
+Switching.Certificate.Dyadic.ClosingTable	inductive	6314305	5955550	6313903	-	-	-	-	DyadicClosingTable.lean:37-46	reproduction.tex:41-46	-
+Switching.Certificate.Check.regular	thm	6288530	5931049	6287895	5931683	6288529	234	7970	CertificateCube.lean:31-54	reproduction.tex:47-49	-
+Switching.Certificate.Check.solve	thm	6294746	5936569	6293750	5937546	6294745	239	8027	CertificateReturn.lean:43-66	reproduction.tex:47-49	-
+Switching.Certificate.Dyadic.Returns.regular	thm	6451971	6088363	6451584	6088731	6451970	259	8624	DyadicRadius.lean:53-58	reproduction.tex:47-49	-
+Switching.Certificate.Dyadic.Quantified	inductive	6446407	6083079	6446179	-	-	-	-	DyadicRadius.lean:28-36	reproduction.tex:50-51	-
+Switching.Certificate.Dyadic.Word580.physical	thm	6660784	6290644	6660739	6290688	6660783	310	8981	NumericResults.lean:20-22	reproduction.tex:50-51	-
+Switching.Certificate.Dyadic.Word2316.physical	thm	6587669	6219694	6587613	6219749	6587668	272	9080	NumericResults.lean:35-37	reproduction.tex:50-51	-
+Switching.Certificate.Dyadic.Word9268.physical	thm	6838113	6461087	6838072	6461127	6838112	321	9245	NumericResults.lean:50-52	reproduction.tex:50-51	-
+Switching.Certificate.Dyadic.Word32.physical	thm	6649045	6279387	6649000	6279431	6649044	299	8805	NumericResults.lean:65-67	reproduction.tex:50-51	-
+Switching.Certificate.Dyadic.Word314.physical	thm	6648018	6278414	6647973	6278458	6648017	290	8893	NumericResults.lean:80-82	reproduction.tex:50-51	-
+Switching.Certificate.Dyadic.Word3136.physical	thm	6642158	6272725	6642104	6272778	6642157	281	9157	NumericResults.lean:95-97	reproduction.tex:50-51	-

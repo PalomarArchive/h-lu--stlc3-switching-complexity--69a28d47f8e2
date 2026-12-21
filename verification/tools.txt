@@ -1,0 +1,11 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Executable SHA-256 hashes
+db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00  lean
+2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798  leanchecker
+8298d4412a1f8986b5dbfd1d9925211778d8d320fc47b72040c8fdfdd5b603d5  leanexport
+8241c5e6baa29490aa118d382f97961b208ae730fdb96545c2abed74c9ece5a8  nanoda_bin
+*** Zstandard CLI (64-bit) v1.5.7, by Yann Collet ***
+pdfTeX 3.141592653-2.6-1.40.28 (TeX Live 2025/Debian)
+XeTeX 3.141592653-2.6-0.999997 (TeX Live 2025/Debian)
+pdfinfo version 26.01.0
+Python 3.14.4 SymPy 1.14.0 gmpy2 2.2.2 python-flint 0.9.0

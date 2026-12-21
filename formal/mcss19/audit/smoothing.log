@@ -1,0 +1,9 @@
+d3dbf24f6d96ca87ce9305092e3c4dcaf6409950a34be19625a6a5a25b360dbe manuscript.pdf
+d9e039c9e0ec37c9435706e87dc14d415cd7e940316fefd541bec509b0b7f844 manuscript-source.zip
+82adc08aed96c762656e28a02a9e8aa7550ab01e6271e9fc89719cff1aa16ccc ESM_1.zip
+ESM_1.zip: verified 38 payloads, including both scripts and six witnesses.
+simulate.py: leg_nodes matches after renaming eps and alpha. Smoothing stays at 0.0005.
+simulation.txt: b, depth and 1-b**(1-j) agree. All 14 rows agree cell by cell.
+simulate_affine.py: search matches after renaming eps and alpha. Smoothing stays at 0.0005.
+affine-samples.txt: b, depth and 1-b**(1-j) agree. All 12 rows agree cell by cell.
+Both revised reports explicitly exclude an inference about critical interiority.

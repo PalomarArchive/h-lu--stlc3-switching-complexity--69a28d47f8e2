@@ -1,0 +1,176 @@
+source	start	end	scope	subject	declarations
+main.tex	1	47	text	版式、记号和标题页	-
+main.tex	48	65	lean	摘要中的维数门槛、两场 STLC、计数和整球极限	Switching.Low.least_dimension Switching.Physical.affine_complete Switching.Physical.quadratic_complete
+main.tex	66	69	text	关键词及节标题	-
+main.tex	70	75	lean	非空正时长词、合并、细分至恰好 N+1 段、无穷预算	Switching.Low.Regular Switching.Low.Arc Switching.Low.Segment Switching.Low.Path Switching.Low.Trip Switching.Low.reach Switching.Low.compact_nonempty Switching.Low.reach_eq Switching.Low.exact_pieces Switching.Low.all_reach Switching.Low.physical_reach
+main.tex	76	77	lean	开邻域与所有正 T 的内点条件	Switching.Low.all Switching.Low.STLC Switching.Physical.controllable Switching.Low.physical_stlc
+main.tex	78	81	lean	每个 T 的有限界与同一 N 的区别	Switching.Access.immersions Switching.Access.select Switching.Access.fixed_time_bound Switching.Access.fixed_time_switches Switching.Low.Uniform Switching.Low.physical_uniform
+main.tex	82	89	literature	历史归属不作依赖。三维最小性及另一反例有本地证明	Switching.Low.dimension_lower Switching.Low.least_dimension Switching.Physical.affine Switching.Physical.four
+main.tex	90	97	lean	仿射场及解析性	Switching.Two.Affine.fields Switching.Two.Affine.analytic
+main.tex	98	105	lean	二次场及解析性	Switching.Two.Quadratic.fields Switching.Two.Quadratic.analytic
+main.tex	106	112	lean	端值和常凸组合、按相邻 p 变化计数	Switching.Physical.Weight Switching.Physical.blend Switching.Physical.blend_injective Switching.Physical.changes Switching.Physical.reach Switching.Physical.Coding.reach_eq Switching.Physical.all_changes
+main.tex	113	124	lean	最小值、空集、欧氏开球、上确界和凸化的单调性	Switching.Physical.minBudget Switching.Physical.minBudget_top Switching.Physical.minBudget_le Switching.Physical.allowed Switching.euclidean Switching.Physical.ballRadius Switching.Physical.ballRadius_real Switching.Physical.minBudget_pc Switching.Physical.ballRadius_pc
+main.tex	125	134	lean	定理 1.1 两种推导及同阶整球	Switching.Two.Theorem11 Switching.Two.Paper.simple_theorem11 Switching.Two.Paper.theorem11 Switching.Physical.affine Switching.Physical.quadratic Switching.Physical.affine_law Switching.Physical.quadratic_law Switching.Physical.half_pair
+main.tex	135	140	lean	十次幂球、无统一界、次数和场数最小	Switching.Physical.Law.power_ball Switching.Physical.Genuine.negative Switching.Physical.affine_minimal Switching.Physical.Translations.bounded Switching.Physical.one_mode Switching.Low.at_least_two Switching.Low.minimal_failure Switching.Low.two_germs Switching.Low.constant_bound Switching.Low.constant_spans Switching.Low.one_curve
+main.tex	141	159	lean	表 1 的 m、j、γ、四个常数	Switching.Two.Kind.m Switching.Two.Kind.j Switching.Two.gamma Switching.Two.Paper.price Switching.Physical.affine_complete Switching.Physical.quadratic_complete
+main.tex	160	162	lean	定理 1.2 最小预算比值与正性	Switching.Physical.Law Switching.Physical.Law.ratio Switching.Physical.CompleteLaw Switching.Physical.affine_complete Switching.Physical.quadratic_complete
+main.tex	163	175	lean	有限或无穷预算混用的极限、两个端值和负半轴全排除	Switching.Physical.scaledBudget Switching.Physical.limitProfile Switching.Physical.Law.mixed Switching.Physical.Law.mixed_miss Switching.Physical.affine_complete Switching.Physical.quadratic_complete Switching.Physical.limitProfile_positive Switching.Physical.limitProfile_zero Switching.Physical.limitProfile_top
+main.tex	176	182	lean	临界最小预算与前一整数、减半比	Switching.Physical.Law.previous Switching.Physical.Law.threshold Switching.Physical.half_affine Switching.Physical.half_quadratic
+main.tex	183	190	text	证明次序	-
+main.tex	191	199	literature	Petrov 朝向零和约定自达的定义。八类组合分类及文献史不作为引理	Switching.Low.Towards Switching.Low.Punctured Switching.Low.Towards.punctured
+main.tex	200	203	lean	反向保时、保次数和正时长自达	Switching.Low.reverse_path Switching.Low.reverse_duration Switching.Low.reverse_changes Switching.Low.Punctured.nonempty_words Switching.Low.towards_uniform
+main.tex	204	211	lean	四维比较系统、有界可测输入、任意指定终时与振幅	Switching.Access.Kawski.fields Switching.Access.Kawski.rhs Switching.Access.Kawski.Input Switching.Access.Kawski.D Switching.Access.Kawski.at_time Switching.Access.Kawski.prescribed_time Switching.Access.Kawski.boundedEnds Switching.Access.Kawski.Input.representative Switching.Access.Kawski.Solves Switching.Access.Kawski.Input.solves Switching.Access.Kawski.Solves.input Switching.Access.Kawski.odeEnds Switching.Access.Kawski.ode_eq Switching.Access.Kawski.prescribed_ode
+main.tex	212	215	lean	原函数的符号交替、短时阻断及分段常值的段数上界	Switching.Access.Kawski.Alternating Switching.Access.Kawski.AtMost Switching.Access.Kawski.sign_obstruction Switching.Access.Kawski.piece_bound Switching.Access.Kawski.two_pieces Switching.Access.Kawski.pc_obstruction
+main.tex	216	218	literature	文献指引和快速切换变分	-
+main.tex	219	222	lean	四维两场及反向的邻域 Lie 秩	Switching.Access.Kawski.g_generated Switching.Access.Kawski.first_eq Switching.Access.Kawski.h_eq Switching.Access.Kawski.vertical_eq Switching.Access.Kawski.at_zero Switching.Access.Kawski.near_zero Switching.Access.FullRank.reversed
+main.tex	223	228	lean	单元均值、略去零段、同时间逼近	Switching.Relax.measurableEnds Switching.Relax.measurable_cell Switching.Relax.Window.pulse Switching.Relax.Window.pulses Switching.Relax.Window.approx Switching.Relax.measurable_approx Switching.Access.Kawski.approximation
+main.tex	229	233	lean	开片、时间余量与精确转移	Switching.Access.local_access Switching.Access.exact_near Switching.Access.interior_transfer Switching.Relax.measurable_interior Switching.Access.Kawski.interior_recovery Switching.Access.Kawski.two_field_stlc Switching.Access.Kawski.comparison
+main.tex	234	241	lean	两对场直接核秩、常凸组合的内点转移和无预算夹逼	Switching.Access.AffineRank.near_zero Switching.Access.QuadraticRank.near_zero Switching.Relax.mix_approx Switching.Relax.mixed_interior Switching.Physical.affine_compare Switching.Physical.quadratic_compare Switching.Physical.affine_transfer Switching.Physical.quadratic_transfer
+main.tex	242	250	literature	另一篇四维手稿的结论、对数极限和网格匹配只属引述	-
+main.tex	251	255	conditional	正交投影及已显示长段不等式的推论。外稿两个代价估计不作本稿前提	Switching.Physical.projected_quadratic Switching.Physical.long_piece
+main.tex	256	262	lean	本稿加权求和、矩和共享节点的作用	Switching.Two.Paper.Selection.from_low Switching.Two.Paper.Moments41 Switching.Two.Paper.Regular.prescribed Switching.Two.Paper.SampleLaw.strict_recovery
+main.tex	263	263	lean	有符号输入换元与零漂移	Switching.Physical.signed_pair Switching.Physical.drift_zero
+main.tex	264	273	literature	有限喷流比较及本稿的幂次球反例	Switching.Physical.Law.power_ball Switching.Physical.Genuine.negative
+main.tex	274	281	literature	其他工作和目标词可依赖于目标及 T 的说明	Switching.Low.Uniform Switching.Two.Paper.Prefix
+main.tex	282	297	text	章节引入和文档结束	-
+coordinates.tex	1	11	lean	正时钟、切向恒等且逐点固定竖轴的解析坐标、式 (2.1)	Switching.Two.Paper.Normal Switching.Two.Paper.affine_normal Switching.Two.Paper.quadratic_normal Switching.Two.Paper.vertical_division
+coordinates.tex	12	19	lean	常值标签、段数、真实时间和归一时间双向比较	Switching.Two.Transport.duration_trip Switching.Two.Transport.accurate Switching.Two.Paper.Normal.center_clocks Switching.Two.Paper.Normal.chart Switching.Two.Reduction.change_clock Switching.Two.Reduction.original_trip Switching.Two.Reduction.read_tail
+coordinates.tex	20	33	lean	曲线、小量、可去商和局部偏导数界	Switching.Two.Paper.Data Switching.Two.Paper.Data.local_speeds Switching.Two.Paper.affine_data Switching.Two.Paper.quadratic_data
+coordinates.tex	34	42	lean	式 (2.3) 两组有符号系数	Switching.Two.Paper.affine_data Switching.Two.Paper.quadratic_data
+coordinates.tex	43	53	lean	二次场坐标方程和变动四次系数，仿射见 B	Switching.Two.Paper.quadratic_normal Switching.Two.Paper.Quad.free_coefficient Switching.Two.Paper.Quad.minimum Switching.Two.Paper.quadratic_data Switching.Two.Affine.Flow.affjet
+coordinates.tex	54	60	lean	回零时实际活跃时间、峰值	Switching.Two.Trip.half_clock Switching.Two.Trip.Peak Switching.Two.Trip.hasPeak Switching.Two.Key.scale
+coordinates.tex	61	66	lean	活跃斜率、负跳及回译的正时间	Switching.Two.active_slope Switching.Two.endpoint_slope Switching.Two.slope_mode Switching.Two.Paper.Normal.horizontal_legs Switching.Two.Paper.Normal.jump
+coordinates.tex	67	74	lean	合并后的切换预算、跳前后值和积分	Switching.Two.Trip.compress Switching.Two.Trip.live_bound Switching.Two.Trip.double_moment Switching.Two.Trip.read_ae Switching.Two.Leg.integral_join Switching.Two.Reduction.pack Switching.Two.Reduction.q Switching.Two.Reduction.count Switching.Two.Reduction.switches Switching.Two.Reduction.reduced
+coordinates.tex	75	88	lean	同一词的辅助标量、能量和真实轨道的一致估计	Switching.Two.Key Switching.Two.Relative.actual Switching.Two.Relative.key Switching.Two.Paper.affine_development Switching.Two.Paper.quadratic_development
+coordinates.tex	89	104	lean	比较两种能量及吸收误差	Switching.Two.Room.energy_replace Switching.Two.Relative.key
+coordinates.tex	105	107	lean	负轴深度、峰值和辅助末值	Switching.Two.Key.negative
+coordinates.tex	108	117	lean	积分系数、积分因子的一阶式和二阶式	Switching.Two.Paper.transverse_eq Switching.Two.Paper.coefficient_analytic Switching.Two.Paper.Active.integrating Switching.Two.Paper.Active.integrating_bound Switching.Two.Paper.Active.second Switching.Two.Paper.Normal.integration
+coordinates.tex	118	126	lean	式 (2.7) 对符号固定的一阶导数取非负幅度下界 u	Switching.Two.Profile.linear_bound Switching.Two.Profile.linear_fit Switching.Two.Profile.SignedBelow
+coordinates.tex	127	134	lean	引理 2.1 所有 x 回零且峰值正的短词	Switching.Two.Paper.CoarseCost Switching.Two.Paper.affine Switching.Two.Paper.quadratic Switching.Two.Flat.coarse Switching.Two.Reduction.EffectiveCoarse Switching.Two.Reduction.effective_coarse Switching.Two.Reduction.affine_coarse Switching.Two.Reduction.quadratic_coarse Switching.Two.Reduction.family_coarse
+coordinates.tex	135	141	lean	正向穿越峰值带，两种峰值符号	Switching.Two.Flat.support Switching.Two.Flat.telescope
+coordinates.tex	142	151	lean	正斜率截段、四分之一段和凸性求和	Switching.Two.Flat.rising Switching.Two.Flat.window Switching.Two.Flat.cost Switching.Two.Flat.coarse Switching.Two.Leg.soft_linear
+coordinates.tex	152	162	lean	负轴必要尺度、任一固定预算失效及有界尺度的可比性	Switching.Two.Key.scale Switching.Two.ScaleLaw Switching.Two.ScaleLaw.compare Switching.Two.Paper.FiniteScale Switching.Two.Paper.FiniteScale.bounded Switching.Physical.Genuine.missed Switching.Two.Shape.smooth_trip Switching.Two.Reduction.realise Switching.Two.Reduction.live_schedule Switching.Two.Reduction.switches
+coordinates.tex	163	169	lean	引理 2.2 先选 ε 和常数再取任意小量函数，闭球加强	Switching.Two.Paper.Lemma22 Switching.Two.Paper.ClosingLaw.depth Switching.Two.Paper.affine_close Switching.Two.Paper.quadratic_close Switching.Two.Paper.ClosingLaw Switching.Two.Paper.Blowup.affine Switching.Two.Paper.Blowup.quadratic
+coordinates.tex	170	178	lean	加权缩放、零参数延拓和极限场	Switching.Two.Paper.Blowup.scaled Switching.Two.Paper.Blowup.canonical Switching.Two.Paper.Blowup.minus Switching.Two.Paper.Blowup.plus
+coordinates.tex	179	186	lean	对称三段、水平回零和高度多项式	Switching.Two.Paper.Blowup.endpoint_xy Switching.Two.Paper.Blowup.endpoint_symmetric
+coordinates.tex	187	189	lean	水平行列式、竖直导数和满秩	Switching.Two.Paper.Blowup.horizontal_det Switching.Two.Paper.Blowup.vertical_pos Switching.Two.Paper.Blowup.regular
+coordinates.tex	190	198	lean	含参数开管、原球的像，双向换回物理坐标与时间	Switching.Two.Paper.Blowup.local_tube Switching.Two.Paper.Blowup.tube Switching.Two.Paper.Blowup.target_estimate Switching.Two.Paper.Blowup.back_short Switching.Two.Paper.Blowup.close
+coordinates.tex	199	206	lean	原点出发的偏心欧氏球，仅两次切换	Switching.Two.Paper.Blowup.origin_open Switching.Two.Paper.Blowup.offset_target Switching.Two.Paper.Blowup.OffCenter Switching.Two.Paper.Blowup.affine_off_center Switching.Two.Paper.Blowup.quadratic_off_center
+coordinates.tex	207	214	lean	第 3 节和第 5 节区分指定活跃长 L₀、实际 L 与原表时长	Switching.Two.Paper.Calibrated Switching.Two.Paper.Simple.calibrated Switching.Two.Paper.Sampled.calibrated Switching.Two.Paper.Realization.active_time
+coordinates.tex	215	222	lean	参考正负弧、唯一等高转点和中间跳	Switching.Two.Paper.Data.reference Switching.Two.Paper.Reference.join Switching.Two.Paper.Join.only Switching.Two.Paper.Reference.midpoint
+coordinates.tex	223	230	lean	式 (3.1) 的转点、两侧值和一致极限	Switching.Two.Paper.Reference.uniform Switching.Two.Paper.Data.tent_limit Switching.Two.Paper.Data.turn_ratio
+coordinates.tex	231	234	lean	两弧分格	Switching.Two.Paper.Grid.uniform Switching.Two.Paper.Data.mesh
+coordinates.tex	235	247	lean	端值内点射击、误差和能量、负段合并	Switching.Two.Paper.Prepared.shoot Switching.Two.Paper.Prepared.end_cell Switching.Two.Paper.merge_falls Switching.Two.Paper.Normal.endpoint_attainment Switching.Two.Paper.EndArc.calibrated
+coordinates.tex	248	256	lean	常凸组合零误差节点，斜率选择及实际长、能量	Switching.Two.Paper.Active.rolle Switching.Two.Paper.Normal.zero_speed Switching.Two.Paper.Straight.pinned_active Switching.Two.Paper.PinnedArc.calibrated Switching.Two.Paper.Simple
+coordinates.tex	257	259	lean	端值长度恒等、区间相对极限和实际词积分	Switching.Two.Paper.paired_clock Switching.Two.Paper.Simple.calibrated Switching.Two.Paper.Realization.active_time
+coordinates.tex	260	265	lean	辅助回零、实际积分增益及真实高度	Switching.Two.Paper.Normal.simple Switching.Two.Paper.Data.simple_gain Switching.Two.Key.lift_limits
+coordinates.tex	266	273	lean	取整、留时、三段闭合、任意词上界，完成定理 1.1	Switching.Two.Paper.simpleCount_limit Switching.Two.Paper.Normal.simple_law Switching.Two.Paper.Normal.simple_orders Switching.Two.Paper.affine_simple Switching.Two.Paper.quadratic_simple Switching.Two.Paper.simple_theorem11
+sharp.tex	1	20	lean	两种幂、帐篷矩和局部代价常数 K	Switching.Two.Kind.tent_low Switching.Two.Kind.tent_high Switching.Two.Paper.price Switching.Two.Paper.affine_development Switching.Two.Paper.quadratic_development
+sharp.tex	21	36	lean	引理 4.1 一条严格递增子列上同时处理所有实 p>0 和两条矩界，仅在有界尺度下附加 B>0	Switching.Two.Paper.Moments41 Switching.Two.Paper.TraceLaw.moments41 Switching.Two.Paper.affine_moments Switching.Two.Paper.quadratic_moments Switching.Two.Reduction.AnyCuts Switching.Two.Reduction.affine Switching.Two.Reduction.quadratic Switching.Two.Reduction.family Switching.Two.Paper.affine_trace Switching.Two.Paper.quadratic_trace Switching.Two.Paper.family_trace
+sharp.tex	37	51	lean	X、Y 与辅助解，几乎处处导数、平方误差、一致极限、Lipschitz 和非退化	Switching.Two.Trip.read_ae Switching.Two.Trip.unit_integral Switching.Two.Paper.ScalarRead.derivative Switching.Two.Paper.ScalarRead.l2 Switching.Two.Paper.Normal.comparison_limit Switching.Two.Paper.TraceLimit Switching.Two.Paper.TraceLimit.occupied Switching.Two.Reduction.Packed.moments Switching.Two.Reduction.BoundedChanges
+sharp.tex	52	58	lean	帐篷控制与到峰值的占用不等式	Switching.Two.MomentTest.occupation Switching.Two.Paper.Normal.trace_limit
+sharp.tex	59	74	lean	峰值为零的支路和幂次矩比较	Switching.Two.NegativeWords.Converges.bounds Switching.Two.NegativeWords.moments Switching.Two.Paper.Normal.trace_limit
+sharp.tex	75	86	lean	式 (4.3) 对符号固定的二阶导数取非负幅度下界 u，另有等号条件	Switching.Two.Profile.quadratic_bound Switching.Two.Profile.quadratic_fit Switching.Two.Profile.SignedBelow
+sharp.tex	87	92	lean	引理 4.2 对任一满足低阶矩极限的子列和同步标量能量列	Switching.Two.Paper.Local42 Switching.Two.Paper.Local42.of_budget Switching.Two.Paper.Selection.from_low Switching.Two.Paper.Selection.synchronized_bound Switching.Two.Reduction.any_cuts Switching.Two.Reduction.Packed.scalar Switching.Two.Reduction.Packed.cost Switching.Two.Reduction.effectiveCost Switching.Two.Paper.Selection.estimate
+sharp.tex	93	105	lean	保留整段，快段最大长 o(L)	Switching.Two.Paper.Selection.Setup.fast Switching.Two.Paper.Selection.Kept
+sharp.tex	106	112	lean	端值保留段一阶成本	Switching.Two.Paper.Selection.Setup.midpoint Switching.Two.Paper.Selection.Setup.leg_cost Switching.Two.Paper.Selection.ArcData.relative_cost
+sharp.tex	113	126	lean	区间保留段二阶成本与中点近似	Switching.Two.Paper.Active.second Switching.Two.Paper.Selection.Setup.midpoint Switching.Two.Paper.Selection.Setup.leg_cost Switching.Two.Paper.Selection.ArcData.relative_cost
+sharp.tex	127	138	lean	含任意负斜率与零斜率的删段长度界	Switching.Two.Paper.Selection.ArcData.discarded Switching.Two.Paper.Selection.Word.holder Switching.Two.Paper.Selection.Setup.discarded Switching.Two.Paper.Selection.Setup.length_rate Switching.Two.Paper.Selection.Setup.negligible Switching.Two.Paper.Selection.ArcData.linear_abs
+sharp.tex	139	150	lean	保留矩、以原 q 求和、下极限	Switching.Two.Paper.Selection.Setup.retained_mass Switching.Two.Paper.Selection.Setup.shortfall Switching.Two.Paper.Selection.Setup.aggregate Switching.Two.Paper.Selection.local_cost Switching.Two.Paper.Selection.from_low
+sharp.tex	151	156	lean	式 (4.5) 的 μ、切换、半径常数	Switching.Two.Jet.criticalRate_eq Switching.Two.Cstar Switching.Two.Rstar Switching.Two.Paper.affine_development Switching.Two.Paper.quadratic_development Switching.Two.Paper.affine_axis Switching.Two.Paper.quadratic_axis Switching.Two.Paper.family_axis
+sharp.tex	157	161	lean	先取物理深度上极限再沿同一子列选矩和 μ	Switching.Two.Paper.Record Switching.Two.Paper.AxisSequence.finite_record Switching.Two.Paper.AxisSequence.Selected.count_limit Switching.Two.Paper.JointAxis
+sharp.tex	162	169	lean	活跃长度归一的深度上界及 μ、λ 正下界	Switching.Two.NegativeWords.NecessaryLimit Switching.Two.Jet.critical_necessary Switching.Two.Paper.Normal.joint_axis Switching.Two.Paper.affine_joint_axis Switching.Two.Paper.quadratic_joint_axis
+sharp.tex	170	174	lean	无预算限制时的上界、整数预算和任意负轴点，无需取极值	Switching.Two.Paper.physical_limsup Switching.Two.Paper.select_unrestricted Switching.Two.Paper.Normal.joint_axis Switching.Two.NegativeWords.unrestricted_depth Switching.Physical.Law.unrestricted
+sharp.tex	175	185	lean	固定严格正且归一的密度、两弧取整和逐弧等质量网格	Switching.Two.Density Switching.Two.Paper.grid_exists Switching.Two.Paper.Grid.regular Switching.Two.Paper.Data.mesh Switching.Two.Paper.Mesh.riemann
+sharp.tex	186	193	lean	式 (5.2) 指定 L₀、实际积分、原时间、原标签及次数	Switching.Two.Paper.Normal.sampling Switching.Two.Paper.Sampled.calibrated Switching.Two.Paper.Realization.active_time Switching.Two.Paper.SamplingLaw Switching.Two.Paper.affine_samples Switching.Two.Paper.quadratic_samples
+sharp.tex	194	210	lean	端值单元的居中项与三次成本	Switching.Two.Paper.Response.mismatch Switching.Two.Paper.Response.offset_center Switching.Two.Paper.Response.profile Switching.Two.Paper.EndCell.FitsLine.cost Switching.Two.Paper.Normal.endpoint_sampling
+sharp.tex	211	222	lean	内部共享节点位移与弧端、中央跳的零位移	Switching.Two.Paper.disp_interior Switching.Two.Paper.Regular.prescribed Switching.Two.Paper.Prescribed
+sharp.tex	223	239	lean	移位大小、可行试探斜率和中间值	Switching.Two.Paper.Mesh.sized Switching.Two.Paper.straight_exists Switching.Two.Paper.Straight.speed
+sharp.tex	240	247	lean	区间单元实际活跃长、误差和二阶式	Switching.Two.Paper.Straight.time Switching.Two.Paper.Straight.model_active Switching.Two.Paper.Straight.tracks
+sharp.tex	248	258	lean	内格和最多四个边界格的成本	Switching.Two.Paper.Straight.interior_cost Switching.Two.Paper.Straight.boundary_cost Switching.Two.Paper.BlendArc.exists_arc Switching.Two.Paper.Mesh.blends
+sharp.tex	259	262	lean	共享节点免插段，正时长 q+1 段	Switching.Two.Paper.Normal.blend_attainment Switching.Two.Paper.BlendArc.calibrated
+sharp.tex	263	268	lean	比较同一局部时间比例，控制 L/L₀ 和一阶位移	Switching.Two.Paper.Tracks Switching.Two.Paper.Reference.fractions Switching.Two.Paper.EndCell.tracks Switching.Two.Paper.Straight.tracks Switching.Two.Paper.Realization.active_time
+sharp.tex	269	274	lean	按参考格求和，实际能量和矩的收敛	Switching.Two.Paper.Data.riemann Switching.Two.Paper.Normal.sampling Switching.Two.Paper.Measured.realize Switching.Two.Key.lift_limits Switching.Two.ReturnTransfer.transfer_limits
+sharp.tex	275	278	lean	密度优化，固定正平滑后才取长度极限	Switching.Two.Density.lower Switching.Two.Kind.normalized_density Switching.Two.Kind.normalized_lip Switching.Two.Kind.normalized_limit Switching.Two.Kind.density_inf Switching.Two.Density.strict_cost
+sharp.tex	279	284	literature	变节点样条仅作比较，单元代价在本稿独立证明	Switching.Two.Profile.linear_fit Switching.Two.Profile.quadratic_fit
+sharp.tex	285	293	lean	超临界预算、参数取舍、取整、深度和横向误差	Switching.Two.Paper.block_limit Switching.Two.Paper.sample_tune Switching.Two.Paper.SectionLaw.depth Switching.Two.Paper.Realization.with_budget
+sharp.tex	294	298	lean	闭合后的明示严格预算和物理总时长，整球共用前缀	Switching.Two.Paper.charge Switching.Two.Paper.strict_charge Switching.Two.Paper.Realization.strict_budget Switching.Two.Paper.SampleLaw.strict_recovery Switching.Two.Paper.Prefix Switching.Two.Paper.affine_physical Switching.Two.Paper.quadratic_physical
+sharp.tex	299	301	lean	整球下界与阈值以下的极限	Switching.Two.Paper.Normal.development Switching.Two.Paper.affine_law Switching.Two.Paper.quadratic_law Switching.Physical.Law.mixed
+sharp.tex	302	308	lean	上下整数测试和 N* 比值，完成定理 1.2	Switching.Physical.Law.integer_tests Switching.Physical.Law.ratio Switching.Physical.affine_complete Switching.Physical.quadratic_complete
+family.tex	1	8	lean	先固定任意整数 k≥4，指数同时无上界	Switching.Two.Family.fields Switching.Two.Family.unbounded Switching.Physical.arbitrarily_high Switching.Physical.family
+family.tex	9	25	lean	推论 6.1 两类指数、R 与 C，含混合无穷预算	Switching.Two.gamma Switching.Two.Family.radiusConstant Switching.Two.Family.switchConstant Switching.Two.Paper.family_law Switching.Physical.family_complete
+family.tex	26	28	lean	原时钟与高度精确恒等式	Switching.Two.Paper.Poly.formula Switching.Two.Paper.family_normal Switching.Two.Paper.family_data Switching.Two.Family.physical_clock Switching.Two.Family.physical_height Switching.Physical.family_balance
+family.tex	29	31	lean	任意 k 的粗估与负轴尺度	Switching.Two.Paper.family Switching.Two.Key.scale Switching.Two.Family.scale Switching.Two.ScaleLaw.compare
+family.tex	32	34	lean	缩放后的幂和同一三段闭合	Switching.Two.Family.scaled_rate Switching.Two.Paper.Blowup.family Switching.Two.Paper.family_close
+family.tex	35	42	lean	所有 k 的矩不等式和系数	Switching.Two.NegativeWords.moments Switching.Two.Paper.family_moments Switching.Two.Paper.family_joint_axis Switching.Two.Reduction.family
+family.tex	43	48	lean	快段、删段 O(L^(k/3)) 与局部成本常数	Switching.Two.Paper.Selection.Setup.fast Switching.Two.Paper.Selection.Setup.length_rate Switching.Two.Paper.Selection.Setup.negligible Switching.Two.Paper.family_moments Switching.Two.Reduction.family_cuts
+family.tex	49	54	lean	逐弧网格、实际词能量、闭合余时	Switching.Two.Paper.family_samples Switching.Two.Paper.family_physical Switching.Two.Paper.family_close Switching.Two.Paper.family_development
+family.tex	55	57	lean	必要性与整球恢复	Switching.Two.Paper.family_joint_axis Switching.Two.Paper.family_law Switching.Physical.family_complete
+four.tex	1	7	lean	两符号独立的四个场、显式唯一流和物理表	Switching.field Switching.analytic_field Switching.arc_iff Switching.chain_iff Switching.Physical.four_reach
+four.tex	8	12	lean	式 (A.1) 真实轨线的两个积分及 N≥1	Switching.Four.track_finish Switching.Four.track_continuous Switching.Four.cost_integral Switching.Four.gain_integral Switching.Four.integrals
+four.tex	13	19	lean	首尾半权与负轴必要性	Switching.Four.length_lower Switching.Four.change_lower Switching.Four.integrals Switching.Four.negative_iff
+four.tex	20	23	lean	奇数交替峰和单帐篷取等	Switching.Four.odd_balanced Switching.Four.odd_perfect
+four.tex	24	31	lean	伸缩导数、端点满秩和最小预算的双边界	Switching.Four.Rank.dilation_speed Switching.Four.Rank.saw_return Switching.Four.Rank.saw_open Switching.Physical.four_matching
+four.tex	32	39	lean	原四场反例与正方形速度一次切换的比较	Switching.Physical.four Switching.Four.Square.comparison Switching.Four.Rank.square_open
+four.tex	40	53	lean	所有奇偶预算和严格阈值，首个成功整数	Switching.Four.D Switching.Four.Groups.physical_iff Switching.Four.Rank.exact_iff Switching.Physical.four_least Switching.Physical.four_budgets
+four.tex	54	56	lean	至多两段时对角线外有限纤维	Switching.Four.Groups.finite_fiber Switching.Four.Groups.empty_two
+four.tex	57	60	lean	三段水平回路同对角线及三角形高度	Switching.Four.Groups.one_diagonal Switching.Four.Groups.triangle_height
+four.tex	61	68	lean	N=2 双符号参数图，末段为零略去	Switching.Four.Rank.signed_rank Switching.Four.Rank.signed_gap Switching.Four.Rank.two_open
+four.tex	69	77	lean	U、V 缩放、比值最大化和 P 的导数	Switching.Four.Groups.maximum Switching.Four.Groups.ratio_changes Switching.Physical.p_derivative Switching.Four.Groups.decreasing Switching.Four.Groups.half Switching.Four.Groups.strict_range
+four.tex	78	83	lean	未处处转向的损失	Switching.Four.Groups.failed_price
+four.tex	84	90	lean	首末同号，切开为两部分约束第五幂	Switching.Four.Groups.zero_cut Switching.Four.Groups.fifths Switching.Four.Groups.same
+four.tex	91	95	lean	有非正内转值时的代价	Switching.Four.Groups.failed_price
+four.tex	96	104	lean	全部正转值的时间和、代价和水平平衡	Switching.Four.Groups.tally_sums
+four.tex	105	108	lean	三组分类与奇偶约束	Switching.Four.Groups.counts Switching.Four.Groups.tally_sums Switching.Four.Groups.groups
+four.tex	109	118	lean	两层 Jensen、容量上界和等号	Switching.Four.Groups.jensen Switching.Four.Groups.across Switching.Four.Groups.capacity_exact Switching.Four.Groups.optimum Switching.Four.Groups.groups
+four.tex	119	127	lean	偶数最优构造、等号形状和严格阈值	Switching.Four.even_balanced Switching.Four.even_perfect Switching.Four.Groups.Parts.template Switching.Four.Groups.physical_maximizer Switching.Four.Rank.saw_open Switching.Four.Groups.physical_iff
+four.tex	128	135	lean	T⁵ 内半径、有限与无穷预算、负轴上界	Switching.Four.negative_iff Switching.Four.effective_radius Switching.Physical.four_inradius Switching.Physical.four_asymptotics Switching.Physical.four_mixed
+four.tex	136	138	lean	奇数锯齿回路的深度	Switching.Four.odd_perfect Switching.Four.Rank.duration_formula Switching.Four.duration_depth
+four.tex	139	146	lean	四段竖向校正、伸缩与欧氏球恢复	Switching.Four.Rank.block_value Switching.Four.Rank.block_speed Switching.Four.Rank.correct Switching.Four.Rank.uniform Switching.Four.effective_ball Switching.Physical.four_mixed
+affine.tex	1	13	lean	增广列向量及矩阵指数有符号坐标	Switching.Two.Affine.Flow.matrices Switching.Two.Affine.Flow.cancel Switching.Two.Affine.Flow.chart_tangent
+affine.tex	14	20	lean	切于恒等、逆坐标、竖轴与正时钟	Switching.Two.Affine.Flow.change_tangent Switching.Two.Affine.Flow.out_back Switching.Two.Affine.Flow.back_out Switching.Two.Affine.Flow.fixed_axis Switching.Two.Affine.Flow.clock_pos Switching.Two.Affine.Flow.matrix_clocks
+affine.tex	21	37	lean	拉回向量、三个分量、时钟及 w 整除	Switching.Two.Affine.Flow.push Switching.Two.Affine.Flow.forward_equation Switching.Two.Affine.Flow.reverse_equation Switching.Two.Paper.vertical_division Switching.Two.Paper.affine_normal
+affine.tex	38	45	lean	权 (1,2) 展开及解析余项	Switching.Two.Affine.Flow.gradeX Switching.Two.Affine.Flow.gradeZ Switching.Two.Affine.Flow.gradeG Switching.Two.Affine.Flow.gradeH
+affine.tex	46	52	lean	式 (B.1) 的任意实参数 l 和九阶余项	Switching.Two.Affine.Flow.affjet
+affine.tex	53	66	lean	递推及变动 h、l 的六、七、八次项	Switching.Two.Affine.Flow.pulled_deriv Switching.Two.Affine.Flow.pulled_expansion Switching.Two.Affine.Flow.inverse_expansion Switching.Two.Affine.Flow.varying Switching.Two.Affine.Flow.affjet
+affine.tex	67	69	resource	补充脚本另行代数检算	Switching.Two.Affine.Flow.affjet Switching.Two.Affine.Graph.graph_check
+affine.tex	70	74	lean	极小参数与定 r 偏导、径向偏导	Switching.Two.Affine.Flow.minimizing Switching.Two.Affine.Flow.derivatives
+affine.tex	75	86	lean	定 x 偏导、纵向曲率和所有系数	Switching.Two.Affine.Flow.fixed_eta Switching.Two.Affine.Flow.ψ_expansion Switching.Two.Affine.Flow.g_expansion Switching.Two.Affine.Flow.h_expansion Switching.Two.Affine.Flow.speed_values Switching.Two.Affine.Flow.curvature Switching.Two.Paper.affine_data
+affine.tex	87	95	lean	不变图的真实方程和初值	Switching.Two.Affine.Graph.initial Switching.Two.Affine.Graph.equation
+affine.tex	96	99	lean	直接以显式多项式残差核到所需权次	Switching.Two.Affine.Graph.poly_minus Switching.Two.Affine.Graph.poly_plus Switching.Two.Affine.Graph.agreement
+affine.tex	100	105	lean	指定节点上的系数、余项与 w=0 坐标面的吻合	Switching.Two.Affine.Graph.node_partial Switching.Two.Affine.Graph.graph_check Switching.Two.Affine.Graph.agreement
+low.tex	1	6	text	附录动机	-
+low.tex	7	13	lean	命题 C.1 原陈述、逐点列表、正时返回、按不同场的数目和指定邻域的版本	Switching.Low.proposition_C1 Switching.Low.C1_lists Switching.Low.C1_return Switching.Low.C1_distinct Switching.Low.C1_local Switching.Low.germs Switching.Low.C1_germs Switching.Low.C1_germ_lists Switching.Low.reachable Switching.Low.germ_representatives
+low.tex	14	18	lean	局部延拓、首次出界与小时间约化	Switching.Low.Regular.locality Switching.Low.same_germs Switching.Low.Covers.localized Switching.Low.flow_analytic Switching.Low.flow_deriv
+low.tex	19	26	lean	反流只用来找起点，加一段正时间流并覆盖零	Switching.Low.Short Switching.Low.flow_back Switching.Low.positive_cover Switching.Low.Punctured.nonempty_words Switching.Low.STLC.not_pointed
+low.tex	27	30	lean	一维初速两号，穿过两侧，再加一段	Switching.Low.line_signs Switching.Low.both_sides Switching.Low.one_piece Switching.Low.line
+low.tex	31	35	lean	正锥满平面与所有分量严格正的平衡	Switching.Low.velocityCone Switching.Low.spans_iff Switching.Low.balance Switching.Low.Spans.columns
+low.tex	36	42	lean	归一端点的解析延拓、独立两列、正时回路及开映射	Switching.Low.endpoint_trip Switching.Low.normalized_endpoint Switching.Low.solve_scaled Switching.Low.Spans.coefficients Switching.Low.Spans.returns Switching.Low.Spans.plane_cover
+low.tex	43	49	lean	尖锥分离，零初速场不计入有效时长，以位移和支撑泛函排除	Switching.Low.Pointed.separate Switching.Low.Trip.weight Switching.Low.Trip.deviation Switching.Low.STLC.not_pointed Switching.Low.STLC.line_in_cone
+low.tex	50	58	lean	直线或闭半平面、双向水平速度与反射	Switching.Low.Axis.cone Switching.Low.Axis.horizontal Switching.Low.STLC.plane_cases Switching.Low.both_horizontal Switching.Low.Axis.flip_y Switching.Low.both_excursions
+low.tex	59	67	lean	有向下初速时的一段与解析校正，零位移略段	Switching.Low.rect_exists Switching.Low.Rect.sign Switching.Low.Rect.correction Switching.Low.germ_sign Switching.Low.dip_vertical
+low.tex	68	76	lean	解析轨道图、两侧取固定出入场包络	Switching.Low.orbit_exists Switching.Low.Orbit.equation Switching.Low.germ_min Switching.Low.germ_max Switching.Low.select_side
+low.tex	77	80	lean	逆向定义的图只用于比较，正时回轴，时长线性界	Switching.Low.Rect.hit Switching.Low.Rect.go Switching.Low.Rect.time_bound Switching.Low.Parametric.to_axis
+low.tex	81	87	lean	出弧在入弧下方时的两段构造和残差	Switching.Low.Orbit.starting Switching.Low.dip_direct Switching.Low.residual
+low.tex	88	91	lean	负首项，幂次比较和重合图，挑选插入时长	Switching.Low.negative_lead Switching.Low.positive_lead Switching.Low.compare_orders Switching.Low.monomial_time Switching.Low.insert_below Switching.Low.insert_coincident
+low.tex	92	96	lean	水平相对误差和相对高度的带符号等价，比较使用移动后的横坐标	Switching.Low.horizontal_rate Switching.Low.relative_speed Switching.Low.horizontal_ratio Switching.Low.moved_power Switching.Low.inserted_height Switching.Low.crossing_limit
+low.tex	97	99	lean	至多三段连续族、标签固定、真正的正时长和总时趋零	Switching.Low.dip_insert Switching.Low.Dip Switching.Low.Parametric.positive Switching.Low.Parametric.length_bound
+low.tex	100	104	lean	试探全失败时静止场的统一下界，包括恒等重合	Switching.Low.no_dip_gap Switching.Low.no_dip_stationary Switching.Low.no_dip_side
+low.tex	105	116	lean	出入场在两条图上的支撑不等式，非零解析差的导数主导	Switching.Low.slope_dominates Switching.Low.Orbit.in_support Switching.Low.Orbit.out_support Switching.Low.Side.active
+low.tex	117	123	lean	斜率插值、静止场和竖直正分量，参数一致性	Switching.Low.log_deriv Switching.Low.moving_active Switching.Low.moving_still Switching.Low.Side.uniform Switching.Low.no_dip_guard
+low.tex	124	128	lean	左右移动图在轴上拼成 C¹，图上不等式	Switching.Low.glue_c1 Switching.Low.Guard.graph_c1 Switching.Low.Guard.safe Switching.Low.clearance_deriv
+low.tex	129	132	lean	离图的 Lipschitz 误差、逐段不穿越，排除负竖轴	Switching.Low.Guard.local_control Switching.Low.arc_guard Switching.Low.trip_guard Switching.Low.Guard.obstruction Switching.Low.guard_excludes
+low.tex	133	138	lean	试探必成，反射和中值定理取得两向竖直区间	Switching.Low.analytic_excursion Switching.Low.both_excursions Switching.Low.Dip.interval Switching.Low.lower_interval Switching.Low.vertical
+low.tex	139	143	lean	两张流图和符号，横向补一段，时长零时略去	Switching.Low.Rect.sign Switching.Low.extend_axis Switching.Low.four_pieces
+low.tex	144	146	lean	至多四段后追加真流，五段或每场一次。合并两支	Switching.Low.positive_cover Switching.Low.axis_five Switching.Low.plane Switching.Low.proposition_C1
+reproduction.tex	1	6	resource	补充包的文件和计算范围	-
+reproduction.tex	7	19	resource	包内单独的四场证明，只声称奇数判据等子集。右列为本工作区对应结果	Switching.arc_iff Switching.chain_iff Switching.Physical.four Switching.Physical.four_matching Switching.Four.Rank.exact_iff
+reproduction.tex	20	28	resource	脚本代数检算。数学恒等式有独立 Lean 证明	Switching.Two.Affine.Flow.affjet Switching.Two.Affine.Graph.graph_check Switching.Two.Paper.quadratic_data Switching.Two.Paper.family_data Switching.Physical.affine_complete Switching.Physical.quadratic_complete
+reproduction.tex	29	30	numeric	二次浮点示例与仿射搜索、Arb 的计算方式	Switching.Certificate.Dyadic.Accurate
+reproduction.tex	31	34	mixed	两个脚本固定平滑，最优有符号参照。真实构造族与脚本的有限表分开	Switching.Two.Smoothing.fixed Switching.Two.Smoothing.equals_normalized Switching.Two.Smoothing.equal_mass Switching.Two.Smoothing.optimalRef Switching.Two.Smoothing.verified_ref Switching.Two.Smoothing.signed_gap Switching.Two.Smoothing.signed_limit Switching.Two.Paper.signed_examples
+reproduction.tex	35	40	lean	六个仿射立方体的精确输入和正时长尾段	Switching.Certificate.Sample.formulas Switching.Certificate.Sample.residual Switching.Certificate.Dyadic.Pass.real_test Switching.Certificate.Dyadic.Returns
+reproduction.tex	41	46	lean	逐项上确界的压缩检验	Switching.Certificate.Check Switching.Certificate.rowTest Switching.Certificate.Dyadic.ClosingTable
+reproduction.tex	47	49	lean	立方体内部唯一不动点及满秩	Switching.Certificate.Check.regular Switching.Certificate.Check.solve Switching.Certificate.Dyadic.Returns.regular
+reproduction.tex	50	51	lean	立方体上的正时长和严格上界，六例独立物理球	Switching.Certificate.Dyadic.Quantified Switching.Certificate.Dyadic.Word580.physical Switching.Certificate.Dyadic.Word2316.physical Switching.Certificate.Dyadic.Word9268.physical Switching.Certificate.Dyadic.Word32.physical Switching.Certificate.Dyadic.Word314.physical Switching.Certificate.Dyadic.Word3136.physical
+declarations.tex	1	21	text	作者声明、资助、利益、材料和工具使用	-
+references.tex	1	52	literature	参考文献条目	-

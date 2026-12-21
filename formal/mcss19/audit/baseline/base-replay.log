@@ -1,0 +1,21 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+audit/all.ndjson.zst: OK
+audit/declarations.tsv: OK
+audit/coverage.py: OK
+nanoda-full.json: OK
+Replay directory replay.B8LYopej
+Export SHA-256 cf613b40e00d628506470e3328777a2e9449fa3bafe5b1c0b2670d2d2cbc2fa8
+Export format 3.1.0 Lean 4.36.0
+Exported declarations 60613
+Axioms Classical.choice, Quot.sound, propext
+All 11661 safe local declarations included, 8204 local theorems with proof terms.
+Lean default kernel accepts the solution
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 60613 declarations with no errors
+Standalone Lean kernel and Nanoda replay passed.

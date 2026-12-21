@@ -1,0 +1,20 @@
+Python 3.14.4 gmpy2 2.2.2 python-flint 0.9.0
+Search: 384 bits; Arb: 768 bits
+mode    N   duration   N*t^gamma/C   depth/(R*t^9)   prediction    |xy|/t^9   return time*  contraction*
+end    372    0.02041      0.835736       -0.446535    -0.431732    1.25e-40
+end    580    0.02041      1.303030        0.427576     0.411033    7.55e-16      0.022219     5.07e-06
+end   1484     0.0101      0.817294       -0.502237    -0.497073    3.92e-18
+end   2316     0.0101      1.275508        0.390280     0.385342    3.39e-19     0.0106057     3.81e-07
+end   5932   0.005026      0.808472       -0.531771    -0.529926    1.73e-21
+end   9268   0.005026      1.263135        0.374967     0.373241    1.41e-22    0.00516788     3.02e-08
+pc      20     0.0001      0.797466       -2.101779    -1.472580    9.01e-45
+pc      32     0.0001      1.275946        0.562831     0.622714    4.34e-46   0.000100144     2.66e-14
+pc     200      1e-06      0.797425       -1.534704    -1.473097    1.84e-15
+pc     314      1e-06      1.251957        0.586560     0.592955    9.72e-17   1.00003e-06     1.71e-21
+pc    2006      1e-08      0.799817       -1.449288    -1.443646    7.30e-17
+pc    3136      1e-08      1.250361        0.590277     0.590873    1.35e-17         1e-08     1.08e-28
+N is a switch budget before closing. Durations are physical.
+* For negative samples the last columns describe a certified regular
+  return with at most N+3 switches. Display values are rounded.
+  The cube passes strict tests (time < 2*duration, contraction < 1).
+All interval replay and contraction checks passed.

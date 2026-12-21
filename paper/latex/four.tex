@@ -1,0 +1,146 @@
+\section{An independent example with four modes}\label{sec:four}
+For the literal finite-family question there is a short alternative.
+The four fields are
+\[
+ (\epsilon,\delta,12x^2-80y^4),\qquad
+ \epsilon,\delta\in\{-1,1\}\ \text{independently}.
+\]
+A return to $x=y=0$ at time $\tau>0$ with at most $N$ switches requires $N\ge1$ and
+\begin{equation}\label{eq:four}
+ 12\int_0^\tau x^2\dd t\ge\tau^3/N^2,\qquad
+ 80\int_0^\tau y^4\dd t\le\tau^5 .
+\end{equation}
+Indeed $|y|\le\min(t,\tau-t)$. On a piece of length $h$ and midpoint
+value $m_x$, the first integral including its factor $12$ contributes
+$h^3+12hm_x^2$, which is $4h^3$ on the first and last pieces.
+Give these two weight $1/2$ and all others weight $1$. The weights
+sum to at most $N$, so Jensen applied to $\sum_i w_i(h_i/w_i)^3$
+gives the first inequality. Hence a negative-axis point requires $N>1/T$.
+
+For odd $n\ge3$, let $x$ run at unit speed from zero through the $n$
+alternating extrema $\pm\tau/(2n)$ starting positive and back to zero.
+Let $y=\min(t,\tau-t)$. Its turn coincides with one of the $x$ turns.
+Both bounds in \eqref{eq:four} are equalities with $N=n$.
+At $\tau=1/n$ the height $\tau^3/n^2-\tau^5$ vanishes with derivative
+$-2/n^4$. The first two durations give independent horizontal derivative
+columns $(1,1),(-1,1)$. Thus the endpoint map has rank three there.
+If $T>1/n$, all sufficiently small changes of the positive durations
+are allowed. Taking the least odd $n>1/T$ proves
+\[
+ 1/T<N_*(T)\le 1/T+2 \qquad(0<T\le1/2).
+\]
+This alone answers question (c). For comparison, if one permits
+the entire square of horizontal velocities, one switch suffices.
+Take $(a,1),(-a,-1)$ for equal durations $\tau/2$.
+The height is $a^2\tau^3-\tau^5$. Fix $0<a<\min(1,T)$ and set
+$\tau=a$. Dilation has nonzero vertical derivative, while varying
+the first duration and the first horizontal speed of the first piece
+gives independent horizontal columns. These two arcs use interior
+first speeds and are unavailable in the four-mode problem.
+
+\subsection*{The exact threshold, including even budgets}
+For completeness put
+\[
+ D_N=
+ \begin{cases}
+ N,&N\text{ odd},\\[2pt]
+ 1+\dfrac{(N-1)^2-1}{\sqrt{(N-1)^2+1}},&N\text{ even}.
+ \end{cases}
+\]
+For each $N\ge2$ the condition for the origin to be interior is exactly
+$T>1/D_N$. For every $T>0$ the minimum is the first $N\ge2$ with
+$D_N>1/T$.
+
+At most two pieces cannot give interior. Over any horizontal point
+off both diagonals each possible word of length two fixes the two
+durations, allowing only finitely many heights. A horizontal return
+with at most three pieces uses only one diagonal, since the total
+duration on each vertex must equal that on its opposite. Thus
+$|x|=|y|$, with one or two triangular excursions of lengths $\tau_i$.
+The height is $\sum_i\tau_i^3(1-\tau_i^2)$, nonnegative if $T\le1$.
+For $T>1$ start with velocities $(1,1),(-1,-1)$ for time $1/2$ each,
+a return to zero. Append either $(1,-1)$ or $(-1,1)$ with base
+duration zero. Both signed endpoint maps are regular there, by the
+dilation derivative $-2$ and horizontal independence. Near zero choose
+the map for which the last duration is $|x-y|/2$, omitting the piece
+if it vanishes. The first two durations stay positive and total time
+stays below $T$. This proves the case $N=2$.
+
+For larger budgets scale the horizontal path to duration one by dividing
+both positions and time by $\tau$. Set
+$U=12\int_0^1 x^2\dd t$, $V=80\int_0^1 y^4\dd t$ in these units.
+The original height is $\tau^3 U-\tau^5 V$.
+For even $N\ge4$ we maximize $\sqrt{V/U}$ among horizontal returns.
+For $s\ge1$ let $P(s)=(s^2-1)/\sqrt{s^2+1}$.
+Since $P'(s)=s(s^2+3)/(s^2+1)^{3/2}>1$, the function $s-P(s)$
+decreases strictly. Thus $s-P(s)\le3-P(3)<1/2$ for $s\ge3$
+and $D_N>N-1/2$.
+If $x$ has fewer than $N$ turns, \eqref{eq:four} applied to its own
+pieces gives $\sqrt{V/U}\le N-1$. We may therefore assume $x$ turns
+at every switch, initially increasing after a reflection. Denote the
+piece lengths by $h_0,\ldots,h_N$ and the signs of $\dot y$ by
+$\delta_0,\ldots,\delta_N$.
+
+If $\delta_0=\delta_N$, put $h=\min(h_0,h_N)\le1/4$. The first and last
+excursions of $y$ from zero have opposite signs and each lasts at least
+$2h$. Every excursion therefore has length at most $1-2h$.
+Summing the fifth powers of their lengths gives $V\le(1-2h)^4\le(1-h)^3$.
+Jensen on all pieces except the shorter end piece gives
+$U\ge(1-h)^3/(N-1/2)^2$, whence $\sqrt{V/U}\le N-1/2$.
+
+Suppose $\delta_0=-\delta_N$. Write $p_i=(-1)^{i-1}x(t_i)$ at the
+successive $x$ turns, $1\le i\le N$. The first and last $p_i$ are
+positive. If an interior $p_i\le0$, the two adjacent pieces stay on
+one side of $x=0$. Each then contributes at least $4h_k^3$ to $U$,
+so both can receive weight $1/2$ and $U\ge 1/(N-1)^2$.
+It remains to consider $p_i>0$ throughout. Then
+\[
+  \sum_i p_i=1/2,\qquad U=8\sum_i p_i^3,\qquad
+  \sum_i(\delta_{i-1}+\delta_i)p_i=0 .
+\]
+The first and third formulas follow by summing the lengths
+$h_i=p_i+p_{i+1}$ with $p_0=p_{N+1}=0$. The second follows by
+integrating between consecutive extrema.
+
+There are $M$ turns at which $\delta$ changes, with $M$ odd, and
+$A,B$ turns with two positive or two negative adjacent signs respectively.
+The last two groups have equal sums of $p_i$. Their total size
+$s=A+B=N-M$ is odd. Both groups are nonempty.
+Writing $R=(8/(A^{-2}+B^{-2}))^{1/2}$, Jensen within the three groups
+and then between them gives, for $a$ the sum in the changing group,
+\[
+ U\ge8\left(\frac{a^3}{M^2}+
+                  \frac{(1/2-a)^3}{R^2}\right)
+ \ge\frac{1}{(M+R)^2}.
+\]
+At fixed odd $s$ convexity gives $R\le P(s)$, with equality when
+$|A-B|=1$. Thus $M+R\le N-s+P(s)\le D_N$.
+
+Equality is attained with the only change of $\delta$ at turn $N/2$,
+from positive to negative. Take the changing $p_i$ equal to
+$1/(2D_N)$ and distribute $P(N-1)/(4D_N)$ equally within each of the
+other two groups, as the total for each group. The lengths are positive,
+$y$ is the tent, $V=1$ and $U=D_N^{-2}$. At $\tau=1/D_N$ the dilation
+derivative of the height is nonzero and the first two horizontal
+velocities are independent. The same rank argument proves sufficiency.
+Strict time excludes equality at $T=1/D_N$.
+
+\subsection*{The inradius for the four fields}
+If $NT\to\lambda\in[0,\infty]$, then
+\[
+ R_N(T)/T^5\ \longrightarrow\ [1-\lambda^{-2}]_+
+\]
+with the endpoint conventions of Theorem~\ref{thm:sharp}. Indeed
+\eqref{eq:four} bounds the depth of any negative-axis endpoint by
+$T^5[1-(NT)^{-2}]_+$, since $\tau<T$. For $\lambda>1$ fix
+$1<\lambda'<\lambda$ and choose odd $n$ with $nT\to\lambda'$.
+At $\tau=(1-\eps)T$ with $(1-\eps)\lambda'>1$ the odd word produces
+depth $B\sim T^5(1-\eps)^5(1-((1-\eps)\lambda')^{-2})$.
+Starting from $(0,0,-B)$ scale $x,y,t$ by $B^{1/3}$ and $z$ by $B$.
+The limiting fields are $(\pm1,\pm1,12X^2)$. Use the four horizontal
+velocities $(1,1),(-1,1),(-1,-1),(1,-1)$ for equal scaled times $a$.
+The limiting endpoint is $(0,0,-1+16a^3)$, and the first two
+velocities are independent. As in Lemma~\ref{lem:close}, dilation
+and the two duration variations give radius $(1-\eps)B$ in additional
+time $O_\eps(B^{1/3})=o(T)$ with at most four more switches.
+Let $\eps\downarrow0$ and then $\lambda'\uparrow\lambda$.

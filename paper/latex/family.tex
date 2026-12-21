@@ -1,0 +1,57 @@
+\section{Arbitrarily high powers with two polynomial fields}\label{sec:family}
+The growth exponents have no universal upper bound if the polynomial
+degree is allowed to vary. For an integer $k\ge4$ keep just the pair
+\begin{equation}\label{eq:degrees}
+ F_-=(-1,0,0),\qquad F_+=\bigl(1,x+x^2,(y-x^2)^2-x^{2k}\bigr).
+\end{equation}
+The integer is fixed before the time budget is chosen.
+
+\begin{cor}\label{cor:degrees}
+For \eqref{eq:degrees} one has
+\[
+ N_{\bang}(T)\sim C_{\bang}T^{-(k-2)},\qquad
+ N_{\pc}(T)\sim C_{\pc}T^{-(k-3)/2}.
+\]
+The law \eqref{eq:law} holds with denominator $T^{2k+1}$, with
+$m,j$ as before and
+\[
+ \gamma=\frac{2k-j-1}{j-1},\quad
+ K=\begin{cases}1/12&(j=3),\\1/2880&(j=5),\end{cases}\qquad
+ \astar=\frac{4^{-2/j}}{1+2/j},\quad
+ \bstar=\frac{4^{-2k}}{2k+1}.
+\]
+Here $\Cstar=m2^\gamma(K\astar^j/\bstar)^{1/(j-1)}$ and
+$\rstar=\bstar/2^{2k+1}$.
+\end{cor}
+\begin{proof}
+Use the original coordinates and clock. Now $\psi=x^2$, $v=(1+x)/2$
+and $z=E-J$ exactly, with $E=\int e^2\dd s$ and $J=\int x^{2k}\dd s$.
+Lemma~\ref{lem:coarse} is unchanged. For negative-axis endpoints it gives
+$q^{j-1} L r^{2k-j-2}\ge c_0$. This yields the indicated exponents and
+again $r\asymp L\asymp T$ when $NT^\gamma$ stays bounded. The scaled
+last component of $F_+$ in Lemma~\ref{lem:close} is
+$(Y-X^2)^2-\sigma^{2k-4} X^{2k}$, with the same limiting regular return.
+
+For the moment estimate in Lemma~\ref{lem:mom}, use $2k$ in place of
+eight. Then $J\ge c_0 r^{2k+1}$, $B/R^{2k}\le h/(2k+1)+s$ and
+\[
+ \frac{B/\bstar}{(A/\astar)^j}
+ \le\frac{1+(2k+1)t}
+ {(1+t)^{2k-1-j}(1+(1+\alpha)t)^j}\le1.
+\]
+The linear coefficients agree. In Lemma~\ref{lem:local} the bound
+$E=O(L^{2k+1})$ still gives maximum length $o(L)$ for pieces with
+$b\ge\nu/2$. In the interval class the discarded length above
+$2\delta L$ is $O_{\delta,\zeta}(q^{2/3}(E/L^4)^{1/3})
+=O_{\delta,\zeta}(L^{k/3})=o(L)$. Thus the same local inequality
+holds with $k_1=1$, $k_2=1/2$ in \eqref{eq:k}.
+
+The mesh and shooting in Section~\ref{sec:optimal} use only the
+horizontal equations. All local errors there are uniform as
+$\max h_i/L_0\to0$. Their sums are $o(L_0^{j+2}/q^{j-1})$ and now
+$L_0^{j+2}/q^{j-1}\sim L_0^{2k+1}/\mu^{j-1}$. This gives both limits
+in \eqref{eq:attain} with denominator $L_0^{2k+1}$ and the displayed
+constants. The closing time is $O(L_0^{(2k+1)/5})=o(L_0)$.
+The argument of Section~\ref{sec:necessary} and the final passage to
+balls in Section~\ref{sec:optimal} prove the assertions.
+\end{proof}

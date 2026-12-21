@@ -1,0 +1,5 @@
+d7ca141197a5ea36296503e56b7e44e2fbbf7682592f9a18c8bed22b231fd016  proof.ndjson
+f3b0facd9b5ae59efb4cf418154af62a81c654ae4abb82373f3a7b3bd54eadea  nanoda.log
+8ef5b45cbb1cefc5134baf4b08d3b8a26bbde02da3624055e08aadadf891ae5f  coverage.log
+38365c9c551adc168790ee8b29a06d217755901a1d3edb3a1ef849592e62ba25  export.sha256
+Fresh build and standalone replay have identical proof, coverage, digest and Nanoda output.
