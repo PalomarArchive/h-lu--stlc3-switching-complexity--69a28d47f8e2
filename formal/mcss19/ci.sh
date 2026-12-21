@@ -2,6 +2,8 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 here=$PWD
+export ELAN_TOOLCHAIN="$(cat ../lean-toolchain)"
+trap 'rc=$?; printf "CI error at line %s (exit %s)\n" "$LINENO" "$rc" >&2' ERR
 packages=$(cd ../.lake/packages && pwd)
 pin=fc4f59e577feb1a4956671bc04ac18aaaf8cd842
 test "$(git -C "$packages/mathlib" rev-parse HEAD)" = "$pin"
@@ -9,7 +11,8 @@ test -z "$(git -C "$packages/mathlib" status --porcelain --untracked-files=no)"
 lean --version | grep -F 'version 4.36.0'
 export LEAN_NUM_THREADS=2
 ulimit -s 65536
-work=$(mktemp -d)
+mkdir -p ../.build
+work=$(mktemp -d "$(cd ../.build && pwd)/mcss-ci.XXXXXXXX")
 trap 'rm -rf "$work"' EXIT
 python3 -B audit/snapshot.py "$work"
 export LEAN_PATH="$work"
@@ -21,8 +24,10 @@ done
 (
   cd "$work/src"
   mapfile -t modules < "$work/modules"
+  printf "Ready to elaborate %s modules\n" "${#modules[@]}"
   test "${#modules[@]}" -eq 612
   for name in "${modules[@]}"; do
+    printf "Elaborating %s\n" "$name"
     lean -DwarningAsError=true -o "$work/$name.olean" "$name.lean"
   done
   lean -DwarningAsError=true Inspect.lean
