@@ -1,4 +1,9 @@
-import AttainEndProfile
+module
+public import MCSSStatementBase
+
+public import AttainEndProfile
+
+@[expose] public section
 
 /-! A single constant amplitude on a rising horizontal cell. -/
 set_option autoImplicit false

@@ -1,5 +1,10 @@
-import PaperIntegrating
-import PaperBlends
+module
+public import MCSSStatementBase
+
+public import PaperIntegrating
+public import PaperBlends
+
+@[expose] public section
 
 /-! A zero-error leg has exactly an intermediate active speed on
 a one-sided arc. Use the integrating factor and Rolle's theorem. -/

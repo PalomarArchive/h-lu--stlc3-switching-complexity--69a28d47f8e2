@@ -1,4 +1,9 @@
-import CertificateRows
+module
+public import MCSSStatementBase
+
+public import CertificateRows
+
+@[expose] public section
 
 /-! Fixed-point arithmetic for independently checking the finite samples.
 A box has centre (a-b)/scale and radius e/scale. The two natural

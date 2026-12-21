@@ -1,4 +1,9 @@
-import TraceRate
+module
+public import MCSSStatementBase
+
+public import TraceRate
+
+@[expose] public section
 
 /-! The lower Lipschitz envelope on the trace. Although a jump may
 visit more than one physical state at one active time, the estimates

@@ -1,5 +1,10 @@
-import PhysicalBands
-import PaperTheorems
+module
+public import MCSSStatementBase
+
+public import PhysicalBands
+public import PaperTheorems
+
+@[expose] public section
 
 /-! Side-by-side conclusions for the original alphabets. On the
 displayed nonempty range of budgets, every finite mixed control

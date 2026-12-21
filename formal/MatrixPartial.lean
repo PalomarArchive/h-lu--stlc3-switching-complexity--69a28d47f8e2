@@ -1,4 +1,9 @@
-import MatrixJet
+module
+public import MCSSStatementBase
+
+public import MatrixJet
+
+@[expose] public section
 
 /-! Partial derivatives on and near the optimizing curve. -/
 set_option autoImplicit false

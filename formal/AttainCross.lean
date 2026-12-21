@@ -1,4 +1,9 @@
-import AttainArms
+module
+public import MCSSStatementBase
+
+public import AttainArms
+
+@[expose] public section
 
 /-! Reuse the coarse exact transverse crossing. On its sole negative
 leg the affine x law and a refined midpoint estimate force the exit

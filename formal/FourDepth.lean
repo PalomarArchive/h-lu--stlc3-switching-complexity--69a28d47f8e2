@@ -1,4 +1,9 @@
-import FourOptimum
+module
+public import MCSSStatementBase
+
+public import FourOptimum
+
+@[expose] public section
 
 /-! Sharp negative depth at fixed duration and the exact open
 interval on the negative axis for a strict time budget. -/

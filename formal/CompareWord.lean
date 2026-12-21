@@ -1,4 +1,9 @@
-import CompareShape
+module
+public import MCSSStatementBase
+
+public import CompareShape
+
+@[expose] public section
 
 /-! A synchronized pair of genuine words carries all knot times and
 controls, not only the total time. A relation is imposed throughout
@@ -21,13 +26,13 @@ variable {R₀ C₀ : ℝ} {p : ℕ}
 variable {v : ℝ} {a' b' c' : State}
 
 namespace Trip
-inductive Paired {F G : Pair} {C : Alphabet} (P : State → State → Prop) :
-    {a b a' b' : State} → Trip F C a b → Trip G C a' b' → Prop where
-  | nil {a a' : State} (ha : P a a') : Paired P (.nil a) (.nil a')
-  | cons {a b c a' b' c' : State} {u : ℝ} {hu : C u}
-      {s : Leg F u a b} {s' : Leg G u a' b'} {w : Trip F C b c} {w' : Trip G C b' c'}
-      (ht : s.h = s'.h) (hs : ∀ t ∈ Icc 0 s.h, P (s.g t) (s'.g t))
-      (hw : Paired P w w') : Paired P (.cons hu s w) (.cons hu s' w')
+
+
+
+
+
+
+
 
 variable {P Q : State → State → Prop} {w : Trip F C a b} {w' : Trip G C a' b'}
 

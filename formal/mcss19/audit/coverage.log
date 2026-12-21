@@ -1,5 +1,0 @@
-Export SHA-256 d7ca141197a5ea36296503e56b7e44e2fbbf7682592f9a18c8bed22b231fd016
-Export format 3.1.0 Lean 4.36.0
-Exported declarations 65687
-Axioms Classical.choice, Quot.sound, propext
-All 13251 safe local declarations included, 9398 local theorems with proof terms.

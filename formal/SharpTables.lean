@@ -1,4 +1,9 @@
-import SharpModels
+module
+public import MCSSStatementBase
+
+public import SharpModels
+
+@[expose] public section
 
 /-! Evaluation of the constants. We take the positive roots, including
 the fourth roots for the alphabet of arbitrary constant amplitudes. -/

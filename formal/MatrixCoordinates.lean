@@ -1,4 +1,9 @@
-import MatrixPush
+module
+public import MCSSStatementBase
+
+public import MatrixPush
+
+@[expose] public section
 
 /-! Analytic transformations between the physical state and (x,η,w).
 The x projection is unchanged and the vertical axis is fixed. -/
@@ -10,15 +15,15 @@ open Set Filter Metric Matrix NormedSpace
 open scoped Topology Matrix.Norms.Operator Asymptotics
 
 def out := change ∘ chart_tangent.inv
-def back := chart ∘ change_tangent.inv
-def clock (p : State) := 1-87*(back p).2.2
-def speedG (p : State) :=
-  G (change_tangent.inv p).1 p.2.1 p.2.2 / clock p
-def speedH (p : State) :=
-  H (change_tangent.inv p).1 p.2.1 p.2.2 / clock p
-def modes : Pair
-  | false, _ => (-1,0,0)
-  | true, p => (1,speedG p,speedH p)
+
+
+
+
+
+
+
+
+
 
 theorem out_tangent : Tangent out := change_tangent.seq chart_tangent.inverse_tangent
 theorem back_tangent : Tangent back := chart_tangent.seq change_tangent.inverse_tangent

@@ -1,5 +1,10 @@
-import VariationSolution
-import PaperLimitJacobian
+module
+public import MCSSStatementBase
+
+public import VariationSolution
+public import PaperLimitJacobian
+
+@[expose] public section
 
 /-! The spatial variation of each limiting field is strictly lower
 triangular. The integral operator inherits this property along every

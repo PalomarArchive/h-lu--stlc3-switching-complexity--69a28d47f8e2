@@ -1,4 +1,9 @@
-import TraceSqrt
+module
+public import MCSSStatementBase
+
+public import TraceSqrt
+
+@[expose] public section
 
 /-! Uniform asymptotic Lipschitz estimate on the entire active trace.
 The error due to the regularization is removed after the scale limit. -/

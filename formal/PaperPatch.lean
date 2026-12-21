@@ -1,4 +1,9 @@
-import PaperWeight
+module
+public import MCSSStatementBase
+
+public import PaperWeight
+
+@[expose] public section
 
 /-! A single neighbourhood for the local scalar equations. The bounds
 are independent of the duration, number of legs and negative slopes. -/

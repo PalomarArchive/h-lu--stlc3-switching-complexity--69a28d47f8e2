@@ -1,4 +1,9 @@
-import ClockLimit
+module
+public import MCSSStatementBase
+
+public import ClockLimit
+
+@[expose] public section
 
 /-! Original-coordinate density limits with the constants computed
 from the three pairs. The statements quantify over both input sets. -/
@@ -21,9 +26,9 @@ variable {v : ℝ} {a' b' c' : State}
 variable {μ μ₀ μ₁ μ₂ ρ₀ : ℝ} {N₀ : ℝ → ℕ}
 
 
-def unitPrice (i : Kind) (endK pcK : ℝ) := match i with
-  | .ends => endK
-  | .interval => pcK
+
+
+
 
 def DensityLaw (G F : Pair) (k : ℕ) (ν β d endK pcK : ℝ) : Prop :=
   ∀ (i : Kind) (μ : ℝ) (N₀ : ℝ → ℕ), 0 < μ →

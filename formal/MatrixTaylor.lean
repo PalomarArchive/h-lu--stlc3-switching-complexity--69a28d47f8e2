@@ -1,4 +1,9 @@
-import AffineMatrix
+module
+public import MCSSStatementBase
+
+public import AffineMatrix
+
+@[expose] public section
 
 /-! Taylor coefficients of a matrix ODE with left and right multiplication.
 The tail is an actual continuous factor at zero, for signed arguments. -/

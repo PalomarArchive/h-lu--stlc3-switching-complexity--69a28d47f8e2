@@ -1,4 +1,9 @@
-import PaperDevelopment
+module
+public import MCSSStatementBase
+
+public import PaperDevelopment
+
+@[expose] public section
 
 /-! Main numbered results directly in the physical alphabets. -/
 set_option autoImplicit false

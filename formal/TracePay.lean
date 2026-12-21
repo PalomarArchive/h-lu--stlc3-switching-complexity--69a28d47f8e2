@@ -1,4 +1,9 @@
-import TraceIntegral
+module
+public import MCSSStatementBase
+
+public import TraceIntegral
+
+@[expose] public section
 
 /-! Integrals in normalized active time. A continuous test of the
 absolute horizontal position is close to the same test of the limiting

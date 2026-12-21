@@ -1,4 +1,9 @@
-import MatrixInverse
+module
+public import MCSSStatementBase
+
+public import MatrixInverse
+
+@[expose] public section
 
 /-! Differentiate the signed coordinate map. Its derivative, after
 multiplication by exp(r M₋), has the three columns of Appendix B. -/
@@ -79,7 +84,7 @@ theorem chart_tangent : Tangent chart := by
   exact (analytic_chart _).differentiableAt.hasFDerivAt
 
 
-def change (q : State) := ((chart q).1,q.2)
+
 @[simp] theorem change_slice (η w : ℝ) : change (0,η,w) = (0,η,w) := by simp [change]
 
 theorem analytic_change (q : State) : AnalyticAt ℝ change q :=
@@ -95,14 +100,14 @@ theorem derivative_change (q v : State) :
   change ((fderiv ℝ chart q v).1,v.2) = _
   rw [chart_action]
 
-theorem change_tangent : Tangent change := by
-  refine ⟨change_slice 0 0,analytic_change _,?_⟩
-  have h : fderiv ℝ change 0 = ContinuousLinearMap.id ℝ State := by
-    apply ContinuousLinearMap.ext
-    intro v
-    rw [derivative_change,← chart_action,chart_tangent.deriv.fderiv]
-    rfl
-  rw [← h]
-  exact (analytic_change _).differentiableAt.hasFDerivAt
+
+
+
+
+
+
+
+
+
 
 end Switching.Two.Affine.Flow

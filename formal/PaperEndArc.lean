@@ -1,4 +1,9 @@
-import PaperEndCost
+module
+public import MCSSStatementBase
+
+public import PaperEndCost
+
+@[expose] public section
 
 /-! Every cell of the equal-mass subdivision is realized by the
 corresponding exact-duration endpoint triple. -/

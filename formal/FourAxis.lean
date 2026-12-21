@@ -1,4 +1,9 @@
-import FourDepth
+module
+public import MCSSStatementBase
+
+public import FourDepth
+
+@[expose] public section
 
 /-! Exact open negative-axis sections, including the unrestricted
 union. At N=1 the negative section can be nonempty without interior. -/

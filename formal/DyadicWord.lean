@@ -1,5 +1,10 @@
-import DyadicExponential
-import SampleReplay
+module
+public import MCSSStatementBase
+
+public import DyadicExponential
+public import SampleReplay
+
+@[expose] public section
 
 /-! A tick stores two nonnegative multiples of 2^(-448) and the
 Taylor order minus one. The kernel checks the admissibility and

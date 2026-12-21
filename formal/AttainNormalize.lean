@@ -1,4 +1,9 @@
-import AttainCircuit
+module
+public import MCSSStatementBase
+
+public import AttainCircuit
+
+@[expose] public section
 
 /-! Exact conversion from horizontal radius to elapsed time and from
 cells per arm to the switch budget. -/

@@ -1,0 +1,36 @@
+{
+  "challenge_module": "AllChallenge",
+  "solution_module": "AllSolution",
+  "theorem_names": [
+    "MCSSClaims.thm_1_1_simple_theorem11",
+    "MCSSClaims.thm_1_1_theorem11",
+    "MCSSClaims.thm_1_2_affine_complete",
+    "MCSSClaims.thm_1_2_quadratic_complete",
+    "MCSSClaims.lem_2_1_affine_coarse",
+    "MCSSClaims.lem_2_1_quadratic_coarse",
+    "MCSSClaims.lem_2_2_affine_close",
+    "MCSSClaims.lem_2_2_quadratic_close",
+    "MCSSClaims.lem_4_1_affine_moments",
+    "MCSSClaims.lem_4_1_quadratic_moments",
+    "MCSSClaims.lem_4_1_affine",
+    "MCSSClaims.lem_4_1_quadratic",
+    "MCSSClaims.lem_4_2_of_budget",
+    "MCSSClaims.lem_4_2_from_low",
+    "MCSSClaims.lem_4_2_any_cuts",
+    "MCSSClaims.cor_6_1_family_complete",
+    "MCSSClaims.cor_6_1_family",
+    "MCSSClaims.cor_6_1_arbitrarily_high",
+    "MCSSClaims.prop_C_1_proposition_C1",
+    "MCSSClaims.prop_C_1_C1_lists",
+    "MCSSClaims.prop_C_1_C1_return",
+    "MCSSClaims.prop_C_1_C1_germ_lists",
+    "Switching.Two.Affine.Flow.X_tangent",
+    "Switching.Two.Affine.Flow.change_tangent"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

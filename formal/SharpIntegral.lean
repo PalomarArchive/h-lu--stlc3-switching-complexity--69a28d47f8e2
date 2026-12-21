@@ -1,4 +1,9 @@
-import SharpClose
+module
+public import MCSSStatementBase
+
+public import SharpClose
+
+@[expose] public section
 
 /-! Integration on finite words. All integrals on a leg use its own clock.
 Only the control weight enters the active-time integral. -/
@@ -37,7 +42,7 @@ theorem integrate_abs {f d g : ℝ → ℝ} (h : x ≤ y) (hf : ContinuousOn f (
 
 namespace Leg
 variable (v : Leg F u a b)
-def integral (f : State → ℝ) : ℝ := ∫ s in 0..v.h, f (v.g s)
+
 
 theorem integrable (hf : Continuous f) :
     IntervalIntegrable (fun t => f (v.g t)) volume 0 v.h :=
@@ -75,11 +80,11 @@ theorem integral_ge {r : ℝ} (hf : Continuous f) (h : v.On (fun q => r ≤ f q)
 end Leg
 
 namespace Trip
-def total : {a b : State} → Trip F C a b → (ℝ → State → ℝ) → ℝ
-  | _, _, .nil _, _ => 0
-  | _, _, .cons (u := u) _ v w, φ => v.integral (φ u)+w.total φ
 
-def active (w : Trip F C a b) (f : State → ℝ) := w.total (fun u q => wt u*f q)
+
+
+
+
 
 variable (w : Trip F C a b)
 theorem active_cons (hu : C u) (v : Leg F u a b) (w : Trip F C b c) (f : State → ℝ) :

@@ -1,4 +1,9 @@
-import PaperSelectSum
+module
+public import MCSSStatementBase
+
+public import PaperSelectSum
+
+@[expose] public section
 
 /-! Discarded active duration. The estimates are on the actual whole
 pieces so no refinement alters the original count q. -/

@@ -1,4 +1,9 @@
-import PaperLimitTube
+module
+public import MCSSStatementBase
+
+public import PaperLimitTube
+
+@[expose] public section
 
 /-! The actual scaled fields at all nonzero scales, extended through
 zero. This choice allows reversing the spatial and temporal dilations

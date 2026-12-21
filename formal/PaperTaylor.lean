@@ -1,4 +1,9 @@
-import PaperCenter
+module
+public import MCSSStatementBase
+
+public import PaperCenter
+
+@[expose] public section
 
 /-! Joint analytic Taylor coefficients in the transverse error. -/
 set_option autoImplicit false

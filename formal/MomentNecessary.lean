@@ -1,4 +1,9 @@
-import MomentExtraction
+module
+public import MCSSStatementBase
+
+public import MomentExtraction
+
+@[expose] public section
 
 /-! The critical active count μ* and the two successive inequalities
 for negative depth in Section 4. -/

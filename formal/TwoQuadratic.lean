@@ -1,5 +1,10 @@
-import TwoShear
-import TwoVertical
+module
+public import MCSSStatementBase
+
+public import TwoShear
+public import TwoVertical
+
+@[expose] public section
 
 /-! The independent quadratic pair (1.2). In particular nothing about the
 physical last coordinate is inferred from the affine example. -/
@@ -13,9 +18,9 @@ variable {F G : Pair} {C : Alphabet} {a b c : State} {u : ℝ}
 
 namespace Quadratic
 
-def fields : Pair
-  | false, (x,_,_) => (-1,0,-3*x^2)
-  | true, (x,y,z) => (1,x+(x+y/2)^2,3*x^2+2*x*y+y^2+(x+y)*z-z^2/4)
+
+
+
 
 theorem analytic (i : Bool) (q : State) : AnalyticAt ℝ (fields i) q := by
   have x := px.analyticAt q
@@ -28,7 +33,7 @@ theorem analytic (i : Bool) (q : State) : AnalyticAt ℝ (fields i) q := by
       ((((((hc 3).mul (x.pow 2)).add (((hc 2).mul x).mul y)).add (y.pow 2)).add
         ((x.add y).mul z)).sub (z.pow 2).div_const))
 
-def S (x : ℝ) := x^2+x^3/2-x^4/4
+
 def H (x : ℝ) := 2*x+3*x^2/2-x^3
 def P (x e : ℝ) := x^3+(e+S x)^2
 

@@ -1,5 +1,10 @@
-import PaperTargetScale
-import PaperClose
+module
+public import MCSSStatementBase
+
+public import PaperTargetScale
+public import PaperClose
+
+@[expose] public section
 
 /-! The parameter inverse function proof of the closing lemma.
 The normal form and its Taylor data suffice, without extra numerical

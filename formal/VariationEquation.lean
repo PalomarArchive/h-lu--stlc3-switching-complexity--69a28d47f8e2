@@ -1,5 +1,10 @@
-import VariationIntegral
-import Mathlib.Analysis.Calculus.FDeriv.Mul
+module
+public import MCSSStatementBase
+
+public import VariationIntegral
+public import Mathlib.Analysis.Calculus.FDeriv.Mul
+
+@[expose] public section
 
 /-! An implicit equation with scale, starting point, and duration as
 parameters. Only the derivative with respect to the unknown path must

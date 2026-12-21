@@ -1,5 +1,10 @@
-import TracePay
-import SharpFunctions
+module
+public import MCSSStatementBase
+
+public import TracePay
+public import SharpFunctions
+
+@[expose] public section
 
 /-! Weak convergence of the normalized active occupation integrals,
 including all positive real moments on one and the same subsequence. -/

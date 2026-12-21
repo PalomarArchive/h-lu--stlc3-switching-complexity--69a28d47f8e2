@@ -1,4 +1,9 @@
-import PaperRiemann
+module
+public import MCSSStatementBase
+
+public import PaperRiemann
+
+@[expose] public section
 
 /-! Removing the auxiliary normalisations in the Riemann sums.
 For a cell of length h and midpoint value x, the energy model uses

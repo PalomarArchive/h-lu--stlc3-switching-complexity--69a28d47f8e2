@@ -1,4 +1,9 @@
-import RelativeHeight
+module
+public import MCSSStatementBase
+
+public import RelativeHeight
+
+@[expose] public section
 
 /-! Comparison and price of replacing actual transverse energy by
 that of the scalar word, with a common bound based on the true peak. -/

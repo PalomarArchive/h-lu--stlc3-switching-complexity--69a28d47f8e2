@@ -1,4 +1,9 @@
-import MatrixRadial
+module
+public import MCSSStatementBase
+
+public import MatrixRadial
+
+@[expose] public section
 
 /-! A local analytic inverse tangent to the identity, used both for
 the three-coordinate change and for the parameter of the curve. -/
@@ -12,21 +17,21 @@ open scoped Topology Matrix.Norms.Operator Asymptotics
 variable {E : Type} [NormedAddCommGroup E] [NormedSpace ℝ E] [CompleteSpace E]
   {F I : E → E}
 
-structure Tangent (F : E → E) : Prop where
-  zero : F 0 = 0
-  analytic : AnalyticAt ℝ F 0
-  deriv : HasFDerivAt F (ContinuousLinearMap.id ℝ E) 0
+
+
+
+
 
 namespace Tangent
 variable (h : Tangent F)
 
-omit [CompleteSpace E] in
-include h in
-theorem strict : HasStrictFDerivAt F (ContinuousLinearEquiv.refl ℝ E).toContinuousLinearMap 0 := by
-  have hd := h.analytic.hasStrictFDerivAt
-  rwa [h.deriv.fderiv] at hd
 
-def inv := h.strict.localInverse F (ContinuousLinearEquiv.refl ℝ E) 0
+
+
+
+
+
+
 
 theorem left : ∀ᶠ x in 𝓝 (0:E), h.inv (F x) = x := h.strict.eventually_left_inverse
 

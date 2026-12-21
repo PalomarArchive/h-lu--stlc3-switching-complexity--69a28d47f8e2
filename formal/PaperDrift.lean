@@ -1,4 +1,9 @@
-import PaperError
+module
+public import MCSSStatementBase
+
+public import PaperError
+
+@[expose] public section
 
 /-! Relation between velocities in active time and in the common
 clock. The numerical inequalities in Bounds are auxiliary margins for

@@ -1,4 +1,9 @@
-import TwoEnvelope
+module
+public import MCSSStatementBase
+
+public import TwoEnvelope
+
+@[expose] public section
 
 /-! A cost test on an arbitrary subinterval. We differentiate a polynomial
 multiplier times the transverse error, so we need neither a smooth control

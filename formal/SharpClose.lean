@@ -1,6 +1,11 @@
-import SharpClock
-import TwoFill
-import SwitchGeometry
+module
+public import MCSSStatementBase
+
+public import SharpClock
+public import TwoFill
+public import SwitchGeometry
+
+@[expose] public section
 
 /-! A sharp closing lemma. In fifth-root units the initial transverse
 error can be a small fixed multiple of σ². Three positive pieces cover

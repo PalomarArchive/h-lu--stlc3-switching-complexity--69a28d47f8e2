@@ -1,4 +1,9 @@
-import SampleFlow
+module
+public import MCSSStatementBase
+
+public import SampleFlow
+
+@[expose] public section
 
 /-! Taylor terms acting on a column. As soon as at least one
 nonconstant term has been retained and the matrix norm is at most

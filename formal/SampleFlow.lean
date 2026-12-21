@@ -1,5 +1,10 @@
-import AffineMatrix
-import PhysicalModes
+module
+public import MCSSStatementBase
+
+public import AffineMatrix
+public import PhysicalModes
+
+@[expose] public section
 
 /-! Exact matrix exponentials for physical arcs of (1.1). The first
 coordinate stays equal to one along each homogeneous trajectory. -/

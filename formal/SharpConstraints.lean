@@ -1,4 +1,9 @@
-import SharpFunctions
+module
+public import MCSSStatementBase
+
+public import SharpFunctions
+
+@[expose] public section
 
 /-! Only three scalar inequalities are needed at a fixed positive scale. -/
 set_option autoImplicit false

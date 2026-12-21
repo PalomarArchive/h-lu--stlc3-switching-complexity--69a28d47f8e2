@@ -1,4 +1,9 @@
-import SharpCap
+module
+public import MCSSStatementBase
+
+public import SharpCap
+
+@[expose] public section
 
 /-! The centered linear and quadratic profiles and their antiderivatives.
 The energy is exact even before passing to a limit. -/

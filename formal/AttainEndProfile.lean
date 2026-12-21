@@ -1,4 +1,9 @@
-import AttainEndShoot
+module
+public import MCSSStatementBase
+
+public import AttainEndShoot
+
+@[expose] public section
 
 /-! On a successful symmetric word the first and last transverse
 increments agree to leading order. Exact closure then centers the

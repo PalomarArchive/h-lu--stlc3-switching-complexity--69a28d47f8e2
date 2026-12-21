@@ -1,5 +1,10 @@
-import FourRankCorrection
-import TwoScale
+module
+public import MCSSStatementBase
+
+public import FourRankCorrection
+public import TwoScale
+
+@[expose] public section
 
 /-! Compactness of the vertical segment yields a common time bound
 for the four-piece correction. -/

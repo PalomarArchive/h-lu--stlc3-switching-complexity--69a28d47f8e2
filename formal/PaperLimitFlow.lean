@@ -1,4 +1,9 @@
-import PaperVerticalScale
+module
+public import MCSSStatementBase
+
+public import PaperVerticalScale
+
+@[expose] public section
 
 /-! Explicit polynomial flows of the limiting fields. -/
 set_option autoImplicit false

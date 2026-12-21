@@ -1,4 +1,9 @@
-import SharpIntegral
+module
+public import MCSSStatementBase
+
+public import SharpIntegral
+
+@[expose] public section
 
 /-! Chain-rule bounds for primitive functions along arbitrary finite words. -/
 set_option autoImplicit false

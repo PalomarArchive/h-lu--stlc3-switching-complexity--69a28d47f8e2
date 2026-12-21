@@ -1,4 +1,9 @@
-import FourGroups
+module
+public import MCSSStatementBase
+
+public import FourGroups
+
+@[expose] public section
 
 /-! Positivity and parity exclude empty groups in the only case
 where an even-budget extremum can be attained. -/

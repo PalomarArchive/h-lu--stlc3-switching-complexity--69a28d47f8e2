@@ -1,5 +1,10 @@
-import MomentBounds
-import CompareCost
+module
+public import MCSSStatementBase
+
+public import MomentBounds
+public import CompareCost
+
+@[expose] public section
 
 /-! The liminf of the local energy with q equal to the active count.
 The conclusion holds for the scalar comparison on every synchronized
@@ -41,12 +46,12 @@ theorem scaled_liminf {a b : ℕ → ℝ} (ha : Tendsto a atTop (𝓝 x))
 namespace NegativeWords
 variable {S : NegativeWords F i}
 
-def ScalarEnergy (S : NegativeWords F i) (β : ℝ) (E : ℕ → ℝ) : Prop :=
-  ∀ᶠ n in atTop, ∃ b', ∃ w' : Trip (shadow F) i.allows 0 b',
-    Synchronized (S.trip n) w' ∧ E n = β*w'.energy
 
-def cost (S : NegativeWords F i) (E : ℕ → ℝ) (n : ℕ) :=
-  ((S.trip n).liveCount:ℝ)^i.power*E n/(S.L n)^(i.j+2)
+
+
+
+
+
 
 theorem scalar_exists (S : NegativeWords F i) (J : Shape F k) (β : ℝ) :
     ∃ E, S.ScalarEnergy β E := by

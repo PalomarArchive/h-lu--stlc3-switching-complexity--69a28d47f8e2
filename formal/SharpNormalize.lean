@@ -1,4 +1,9 @@
-import SharpJensen
+module
+public import MCSSStatementBase
+
+public import SharpJensen
+
+@[expose] public section
 
 /-! Scale the summed local costs. Q can exceed the actual number of
 active arcs, so only an upper bound on the counted budget is used. -/

@@ -1,6 +1,11 @@
-import DyadicRecovery
-import SampleBound
-import PhysicalRadius
+module
+public import MCSSStatementBase
+
+public import DyadicRecovery
+public import SampleBound
+public import PhysicalRadius
+
+@[expose] public section
 
 /-! Explicit certified Euclidean inradii in the notation of Theorem 1.2.
 The proof for a particular sample never uses the asymptotic theorem. -/

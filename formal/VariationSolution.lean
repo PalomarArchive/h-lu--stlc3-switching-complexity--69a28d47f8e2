@@ -1,6 +1,11 @@
-import VariationEquation
-import Mathlib.Analysis.Calculus.Deriv.Mul
-import Mathlib.Analysis.Calculus.Deriv.Inv
+module
+public import MCSSStatementBase
+
+public import VariationEquation
+public import Mathlib.Analysis.Calculus.Deriv.Mul
+public import Mathlib.Analysis.Calculus.Deriv.Inv
+
+@[expose] public section
 
 /-! Equivalence of the path equation and actual positive-time solutions. -/
 set_option autoImplicit false

@@ -1,4 +1,9 @@
-import SharpNormalize
+module
+public import MCSSStatementBase
+
+public import SharpNormalize
+
+@[expose] public section
 
 /-! The local estimate with the actual number q of active pieces,
 including the interval alphabet. -/

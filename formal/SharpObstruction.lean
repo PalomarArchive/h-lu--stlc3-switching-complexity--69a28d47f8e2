@@ -1,4 +1,9 @@
-import SharpBudget
+module
+public import MCSSStatementBase
+
+public import SharpBudget
+
+@[expose] public section
 
 /-! The switch obstruction and the upper half of the radius profile.
 At zero the power quotient is not evaluated. -/
@@ -15,8 +20,8 @@ variable {A : Jet J} {H D₀ δ η ξ ν β d T : ℝ}
 variable {M Q ρ Λ : ℝ} {N : ℕ}
 
 
-def radiusProfile (r c : ℝ) (p : ℕ) (x : ℝ) :=
-  if x ≤ 0 then 0 else r * max 0 (1-(c/x)^p)
+
+
 
 theorem profile_pos_formula {r c : ℝ} {p : ℕ} (hx : 0 < x) :
     radiusProfile r c p x = r*max 0 (1-(c/x)^p) := ite_eq_right hx.not_ge

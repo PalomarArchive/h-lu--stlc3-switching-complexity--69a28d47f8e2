@@ -1,4 +1,9 @@
-import TwoTrack
+module
+public import MCSSStatementBase
+
+public import TwoTrack
+
+@[expose] public section
 
 /-! Two-sided estimates, including a potential that charges the vertical drop
 on any rising arm. The exponent k stays a parameter. -/

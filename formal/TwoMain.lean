@@ -1,5 +1,10 @@
-import TwoOrders
-import TwoLower
+module
+public import MCSSStatementBase
+
+public import TwoOrders
+public import TwoLower
+
+@[expose] public section
 
 /-! Main results for the two input classes. The order estimates include a
 uniform constructive budget for a Euclidean ball in the physical coordinates.
@@ -12,10 +17,10 @@ open Set Filter Metric
 open scoped Topology
 variable {F G : Pair} {C D : Alphabet} {a b c : State} {u : ℝ}
 
-def Counterexamples (F : Pair) : Prop :=
-  (∀ j q, AnalyticAt ℝ (F j) q) ∧ F false 0 ≠ F true 0 ∧ act F 0 0 = 0 ∧
-  STLC F End ∧ STLC F PC ∧ Blocked F End ∧ Blocked F PC ∧
-  ¬ UniformBound F End ∧ ¬ UniformBound F PC
+
+
+
+
 
 def Orders (F : Pair) (k : ℕ) : Prop :=
   Counterexamples F ∧
@@ -52,8 +57,8 @@ theorem Family.orders (k : ℕ) (hk : 4 ≤ k) : Orders (Family.fields k) k :=
   (presentation k).orders (verified k hk) (analytic k) (by norm_num [fields])
     (by ext <;> norm_num [act,wt,fields,zero_pow (show 2*k ≠ 0 by omega)])
 
-def Theorem11 (F : Pair) : Prop :=
-  Counterexamples F ∧ OrderLaw F End 2 9 ∧ OrderLaw F PC (1/2) 9
+
+
 
 theorem Orders.specialize (ho : Orders F 4) : Theorem11 F := by
   refine ⟨ho.1,?_,?_⟩

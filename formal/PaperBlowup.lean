@@ -1,6 +1,11 @@
-import PaperTubeClosing
-import PaperFamily
-import PaperQuadData
+module
+public import MCSSStatementBase
+
+public import PaperTubeClosing
+public import PaperFamily
+public import PaperQuadData
+
+@[expose] public section
 
 /-! Closing lemma with all constants instantiated. These proofs do
 not need the extra numerical bounds used in the order estimates. -/

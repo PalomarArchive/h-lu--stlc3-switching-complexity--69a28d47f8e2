@@ -1,4 +1,9 @@
-import PaperPartition
+module
+public import MCSSStatementBase
+
+public import PaperPartition
+
+@[expose] public section
 
 /-! The Riemann sum in §5, for any rounded grids with the prescribed
 relative mesh error. Both cost and high moment follow from one limit. -/

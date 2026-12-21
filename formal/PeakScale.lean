@@ -1,4 +1,9 @@
-import RelativeKey
+module
+public import MCSSStatementBase
+
+public import RelativeKey
+
+@[expose] public section
 
 /-! The scale inequalities of (2.8) with the actual number of
 positive-weight legs and the exponent appropriate to every k ≥ 4. -/

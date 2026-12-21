@@ -1,4 +1,9 @@
-import MatrixCoordinates
+module
+public import MCSSStatementBase
+
+public import MatrixCoordinates
+
+@[expose] public section
 
 /-! The exact rectification and common positive clock, for every
 constant control value. Both directions are local identities. -/

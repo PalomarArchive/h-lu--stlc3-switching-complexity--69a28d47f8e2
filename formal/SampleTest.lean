@@ -1,4 +1,9 @@
-import SamplePath
+module
+public import MCSSStatementBase
+
+public import SamplePath
+
+@[expose] public section
 
 /-! The real-valued hypotheses checked by interval arithmetic on the
 reproduction page. The numerical production of enclosures is separate. -/

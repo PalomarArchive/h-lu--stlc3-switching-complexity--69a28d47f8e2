@@ -1,6 +1,11 @@
-import TraceLimit
-import SharpMoments
-import SharpScale
+module
+public import MCSSStatementBase
+
+public import TraceLimit
+public import SharpMoments
+public import SharpScale
+
+@[expose] public section
 
 /-! Moment inequalities and noncollapse for every limiting curve
 obtained by extraction. -/

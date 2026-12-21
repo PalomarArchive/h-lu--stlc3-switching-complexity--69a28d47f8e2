@@ -1,6 +1,11 @@
-import SharpVariation
-import TwoOrders
-import TwoVertical
+module
+public import MCSSStatementBase
+
+public import SharpVariation
+public import TwoOrders
+public import TwoVertical
+
+@[expose] public section
 
 /-! Static data. The clock used for the local flow has dx/dt = u.
 The nominal speed in active time is ν = v(0)/p₀. -/
@@ -15,11 +20,11 @@ variable {F G : Pair} {C D : Alphabet} {a b c : State} {u : ℝ}
 variable {k : ℕ} {i : Kind} {J : Shape F k} {U : Room J} {h t r s x y z R L ε : ℝ}
 
 namespace Kind
-def j (i : Kind) := i.power+1
-def m : Kind → ℝ
-  | .ends => 2
-  | .interval => 1
-def α (i : Kind) : ℝ := 2/(i.j:ℝ)
+
+
+
+
+
 theorem jpos (i : Kind) : 0 < (i.j:ℝ) := by unfold j; positivity
 theorem mpos (i : Kind) : 0 < i.m := by cases i <;> norm_num [m]
 theorem αpos (i : Kind) : 0 < i.α := by have := i.jpos; unfold α; positivity
@@ -40,8 +45,8 @@ theorem gamma_pos (hk : 4 ≤ k) (i : Kind) : 0 < gamma k i := by
   unfold gamma
   positivity
 
-def Astar (ν : ℝ) (i : Kind) := (ν/2)^i.α/(1+i.α)
-def Bstar (ν : ℝ) (k : ℕ) := (ν/2)^(2*k)/(2*(k:ℝ)+1)
+
+
 def Rstar (ν d : ℝ) (k : ℕ) := d*Bstar ν k/2^(2*k+1)
 def criticalPower (ν d K : ℝ) (k : ℕ) (i : Kind) :=
   i.m^i.power * 2^(timePower k i) * (K*(Astar ν i)^i.j)/(d*Bstar ν k)

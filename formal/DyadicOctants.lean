@@ -1,4 +1,9 @@
-import DyadicHalves
+module
+public import MCSSStatementBase
+
+public import DyadicHalves
+
+@[expose] public section
 
 /-! Independent enclosures of the row test used in the supplement.
 For each entry, the maximum error is taken before the row sum. -/

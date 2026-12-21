@@ -1,4 +1,9 @@
-import PaperSamples
+module
+public import MCSSStatementBase
+
+public import PaperSamples
+
+@[expose] public section
 
 /-! Two equal-mass subdivisions with the jump as a shared endpoint. -/
 set_option autoImplicit false

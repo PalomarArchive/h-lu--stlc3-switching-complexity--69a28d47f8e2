@@ -1,4 +1,9 @@
-import PaperMismatch
+module
+public import MCSSStatementBase
+
+public import PaperMismatch
+
+@[expose] public section
 
 /-! Uniform derivative control at the actual midpoint of a retained
 piece, including the endpoint case and both signs of the second jet. -/

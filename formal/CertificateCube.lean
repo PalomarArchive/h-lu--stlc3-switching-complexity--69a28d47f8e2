@@ -1,4 +1,9 @@
-import CertificateRows
+module
+public import MCSSStatementBase
+
+public import CertificateRows
+
+@[expose] public section
 
 /-! Interval enclosures imply a strict contraction and regularity
 throughout the closed cube. M need only be a fixed linear map. -/

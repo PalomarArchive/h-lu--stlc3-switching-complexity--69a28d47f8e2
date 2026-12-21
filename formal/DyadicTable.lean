@@ -1,4 +1,9 @@
-import DyadicReadout
+module
+public import MCSSStatementBase
+
+public import DyadicReadout
+
+@[expose] public section
 
 /-! The columns of the affine sample table. Positive sign refers to
 depth (negative height). Counts are for the prefix, before closing. -/

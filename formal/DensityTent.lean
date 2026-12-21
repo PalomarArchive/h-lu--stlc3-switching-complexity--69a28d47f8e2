@@ -1,5 +1,10 @@
-import DensityProject
-import SharpJensen
+module
+public import MCSSStatementBase
+
+public import DensityProject
+public import SharpJensen
+
+@[expose] public section
 
 /-! Normalization of the two tent moments on the reference unit interval. -/
 set_option autoImplicit false

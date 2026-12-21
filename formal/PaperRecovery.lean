@@ -1,4 +1,9 @@
-import PaperBudget
+module
+public import MCSSStatementBase
+
+public import PaperBudget
+
+@[expose] public section
 
 /-! Recover all strict subradii by a single fixed positive Lipschitz
 density and one explicit integer rounding rule. -/

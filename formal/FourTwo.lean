@@ -1,5 +1,10 @@
-import FourRegular
-import FourSmall
+module
+public import MCSSStatementBase
+
+public import FourRegular
+public import FourSmall
+
+@[expose] public section
 
 /-! At two switches the last duration is one sided. When this duration
 vanishes the corresponding piece is omitted from the positive word. -/

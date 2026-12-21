@@ -1,5 +1,10 @@
-import PaperAxisSequence
-import PaperLocalBound
+module
+public import MCSSStatementBase
+
+public import PaperAxisSequence
+public import PaperLocalBound
+
+@[expose] public section
 
 /-! Both finite-input classes, in the analytic coordinates of each pair. -/
 set_option autoImplicit false

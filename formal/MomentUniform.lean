@@ -1,4 +1,9 @@
-import MomentSubsequence
+module
+public import MCSSStatementBase
+
+public import MomentSubsequence
+
+@[expose] public section
 
 /-! From subsequences to uniform estimates on every negative word.
 All the bounds hold before taking the inradius supremum. -/

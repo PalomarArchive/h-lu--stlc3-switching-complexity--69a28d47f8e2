@@ -1,6 +1,11 @@
-import MatrixSeries
-import Mathlib.Analysis.Analytic.IsolatedZeros
-import Mathlib.Analysis.Calculus.InverseFunctionTheorem.Analytic
+module
+public import MCSSStatementBase
+
+public import MatrixSeries
+public import Mathlib.Analysis.Analytic.IsolatedZeros
+public import Mathlib.Analysis.Calculus.InverseFunctionTheorem.Analytic
+
+@[expose] public section
 
 /-! A continuous quotient of an analytic germ by a power is analytic.
 We apply this to the *same* remainders supplied by Taylor's theorem.

@@ -1,4 +1,9 @@
-import PaperTheorems
+module
+public import MCSSStatementBase
+
+public import PaperTheorems
+
+@[expose] public section
 
 /-! Realize the manuscript's selection of a single limit μ in original
 physical time for a finite scaled budget λ, with shrinking slack. -/

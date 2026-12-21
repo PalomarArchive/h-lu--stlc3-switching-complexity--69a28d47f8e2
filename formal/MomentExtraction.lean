@@ -1,4 +1,9 @@
-import MomentBalance
+module
+public import MCSSStatementBase
+
+public import MomentBalance
+
+@[expose] public section
 
 /-! Extract a nonzero finite limit of q L^γ at bounded budgets
 and pass the height identity to the limit. -/

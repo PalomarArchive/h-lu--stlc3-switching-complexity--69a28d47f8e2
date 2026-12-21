@@ -1,4 +1,9 @@
-import AttainRate
+module
+public import MCSSStatementBase
+
+public import AttainRate
+
+@[expose] public section
 
 /-! A fixed subinterval on either arm with prescribed constant cell density. -/
 set_option autoImplicit false

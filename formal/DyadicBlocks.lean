@@ -1,5 +1,10 @@
-import DyadicWord
-import SamplePath
+module
+public import MCSSStatementBase
+
+public import DyadicWord
+public import SamplePath
+
+@[expose] public section
 
 /-! Finite certificates can be checked in bounded blocks, then joined.
 The incoming and outgoing enclosures are checked for exact agreement.

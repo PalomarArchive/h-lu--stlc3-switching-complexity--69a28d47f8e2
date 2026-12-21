@@ -1,4 +1,9 @@
-import TwoCap
+module
+public import MCSSStatementBase
+
+public import TwoCap
+
+@[expose] public section
 
 /-! Choice of the two height scales. Both turning times can be made
 smaller than any prescribed positive multiple of the arm radius. -/

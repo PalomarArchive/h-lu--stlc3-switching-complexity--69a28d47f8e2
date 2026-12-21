@@ -1,5 +1,10 @@
-import RelativeCompare
-import RelativeExamples
+module
+public import MCSSStatementBase
+
+public import RelativeCompare
+public import RelativeExamples
+
+@[expose] public section
 
 /-! The three relative bounds of Section 2 for all short returns to
 x=0. The transverse coordinate in these hypotheses is already the

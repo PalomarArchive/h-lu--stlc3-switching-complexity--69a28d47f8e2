@@ -1,4 +1,9 @@
-import PaperTrial
+module
+public import MCSSStatementBase
+
+public import PaperTrial
+
+@[expose] public section
 
 /-! Shooting through the reference endpoints with a prescribed active
 length. The two outer durations are strictly positive. -/

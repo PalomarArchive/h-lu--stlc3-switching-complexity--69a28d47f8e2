@@ -1,4 +1,9 @@
-import DyadicOctants
+module
+public import MCSSStatementBase
+
+public import DyadicOctants
+
+@[expose] public section
 
 /-! Every duration triple in the closed witness cube gives the
 same printed return time to six significant figures. -/

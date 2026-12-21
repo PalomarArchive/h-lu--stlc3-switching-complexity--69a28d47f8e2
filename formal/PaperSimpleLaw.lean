@@ -1,5 +1,10 @@
-import PaperTubeClosing
-import PaperSimpleBudget
+module
+public import MCSSStatementBase
+
+public import PaperTubeClosing
+public import PaperSimpleBudget
+
+@[expose] public section
 
 /-! Ball recovery at L=T/4 without the optimal displacement or
 the optimal density. The integer budget includes the closing pieces. -/

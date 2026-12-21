@@ -1,4 +1,9 @@
-import AttainShot
+module
+public import MCSSStatementBase
+
+public import AttainShot
+
+@[expose] public section
 
 /-! Upper energy cost on a shot. The bound on an exceptional cell is
 paid only at block boundaries and is independent of the mesh size. -/

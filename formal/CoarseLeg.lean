@@ -1,5 +1,10 @@
-import LiveCount
-import SharpDrive
+module
+public import MCSSStatementBase
+
+public import LiveCount
+public import SharpDrive
+
+@[expose] public section
 
 /-! An uncoupled scalar comparison equation. The third component is
 irrelevant to this estimate. It is enough that the absolute transverse

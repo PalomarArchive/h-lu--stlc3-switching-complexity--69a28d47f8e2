@@ -1,4 +1,9 @@
-import MatrixAnalytic
+module
+public import MCSSStatementBase
+
+public import MatrixAnalytic
+
+@[expose] public section
 
 /-! Analytic dependence of the signed chart and its physical rates. -/
 set_option autoImplicit false

@@ -1,4 +1,9 @@
-import CompareWord
+module
+public import MCSSStatementBase
+
+public import CompareWord
+
+@[expose] public section
 
 /-! Stability of the scalar comparison, with the absolute error
 budget propagated from the elapsed time, including zero-weight legs. -/

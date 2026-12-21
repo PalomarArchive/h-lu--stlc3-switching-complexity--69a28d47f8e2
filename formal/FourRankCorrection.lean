@@ -1,4 +1,9 @@
-import FourRank
+module
+public import MCSSStatementBase
+
+public import FourRank
+
+@[expose] public section
 
 /-! Four correcting pieces. The scale is the cube root of the negative
 depth, and (x,y) vary the first two scaled durations independently. -/

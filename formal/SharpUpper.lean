@@ -1,5 +1,10 @@
-import SharpTables
-import SharpObstruction
+module
+public import MCSSStatementBase
+
+public import SharpTables
+public import SharpObstruction
+
+@[expose] public section
 
 /-! Necessity in the original coordinates and the original clock.
 The budget is in switches. The endpoint inequality is uniform over

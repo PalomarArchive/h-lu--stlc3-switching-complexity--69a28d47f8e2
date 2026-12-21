@@ -1,5 +1,10 @@
-import FourLedger
-import SwitchUpper
+module
+public import MCSSStatementBase
+
+public import FourLedger
+public import SwitchUpper
+
+@[expose] public section
 
 /-! Local coverage from a regular return. We use two independent duration
 variations for the horizontal coordinates and scalar intermediate values

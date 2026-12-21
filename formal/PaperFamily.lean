@@ -1,5 +1,10 @@
-import PaperCoordinates
-import TwoFamily
+module
+public import MCSSStatementBase
+
+public import PaperCoordinates
+public import TwoFamily
+
+@[expose] public section
 
 /-! For all fixed k ≥ 4 the polynomial model is already in the
 coordinates of the paper. Its active-time speed is (1+x)/2. -/
@@ -13,7 +18,7 @@ open scoped Topology
 namespace Poly
 def g (x _ : ℝ) := x+x^2
 def H (k : ℕ) (x y : ℝ) := (y-x^2)^2-x^(2*k)
-def ψ (x : ℝ) := x^2
+
 
 theorem clock (F : Pair) : Accurate F F id := by
   refine ⟨1,1,one_pos,one_pos,?_⟩

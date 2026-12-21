@@ -1,4 +1,9 @@
-import PaperSlice
+module
+public import MCSSStatementBase
+
+public import PaperSlice
+
+@[expose] public section
 
 /-! The shared node displacement (5.3). Each endpoint of each arc is
 set to zero. Both neighbouring cells use the very same interior value. -/

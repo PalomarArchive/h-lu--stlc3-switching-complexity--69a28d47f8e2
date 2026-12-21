@@ -1,4 +1,9 @@
-import AttainMesh
+module
+public import MCSSStatementBase
+
+public import AttainMesh
+
+@[expose] public section
 
 /-! Round the number of cells upwards. The extra cell consumes o(1)
 of the scaled budget and can only reduce the main energy term. -/

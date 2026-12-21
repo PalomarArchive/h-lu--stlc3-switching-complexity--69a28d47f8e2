@@ -1,5 +1,10 @@
-import SwitchLower
-import SwitchUpper
+module
+public import MCSSStatementBase
+
+public import SwitchLower
+public import SwitchUpper
+
+@[expose] public section
 
 /-!
 The counterexample uses Bool × Bool (four fixed modes) and ℝ × ℝ × ℝ.

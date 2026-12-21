@@ -1,4 +1,10 @@
-import SharpMass
+module
+public import MCSSStatementBase
+
+public import SharpMass
+public import Mathlib.Analysis.Calculus.FDeriv.Extend
+
+@[expose] public section
 
 /-! Equal neighboring arcs really do glue to a single classical solution.
 This is used both for sharp obstruction and for counting constructive words. -/

@@ -1,4 +1,9 @@
-import TwoLegBound
+module
+public import MCSSStatementBase
+
+public import TwoLegBound
+
+@[expose] public section
 
 /-! A common domain for the finite constructions. Every use of the local
 flow below has a proof that its allotted time still fits in the domain. -/

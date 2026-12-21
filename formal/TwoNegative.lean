@@ -1,4 +1,9 @@
-import TwoJump
+module
+public import MCSSStatementBase
+
+public import TwoJump
+
+@[expose] public section
 
 /-! A finite excursion with a quantitatively negative endpoint.
 The two arms use the same integer mesh. The joining arc has strictly

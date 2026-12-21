@@ -1,8 +1,13 @@
-import MomentSubsequence
-import PaperRateBounds
-import PaperLaw
-import PaperIntegrating
-import ProfileSigned
+module
+public import MCSSStatementBase
+
+public import MomentSubsequence
+public import PaperRateBounds
+public import PaperLaw
+public import PaperIntegrating
+public import ProfileSigned
+
+@[expose] public section
 
 /-! Selecting whole active pieces in the scalar comparison.
 The energy always refers to the integral in active time. -/

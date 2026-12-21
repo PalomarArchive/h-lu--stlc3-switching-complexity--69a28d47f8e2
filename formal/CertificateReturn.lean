@@ -1,4 +1,9 @@
-import CertificateCube
+module
+public import MCSSStatementBase
+
+public import CertificateCube
+
+@[expose] public section
 
 /-! Strict margins in the sample certificate give a positive explicit
 radius in the target space. Banach's theorem also gives uniqueness of

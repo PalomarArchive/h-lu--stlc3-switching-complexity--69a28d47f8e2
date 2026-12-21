@@ -1,4 +1,9 @@
-import FourGroupData
+module
+public import MCSSStatementBase
+
+public import FourGroupData
+
+@[expose] public section
 
 /-! The two Jensen estimates on the three sets of actual turns,
 including a characterization of equality in the final bound. -/

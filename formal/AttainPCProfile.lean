@@ -1,4 +1,9 @@
-import AttainQuadratic
+module
+public import MCSSStatementBase
+
+public import AttainQuadratic
+
+@[expose] public section
 
 /-! Uniform approximation by the centered quadratic on interior cells.
 Only two endpoint cells in each constant-density block may be exceptional. -/

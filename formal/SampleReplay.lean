@@ -1,4 +1,9 @@
-import SampleArcs
+module
+public import MCSSStatementBase
+
+public import SampleArcs
+
+@[expose] public section
 
 /-! Realization and lossless merging of consecutive minus arcs in a
 sample prefix. Both replay and total time use the input list order. -/

@@ -1,4 +1,9 @@
-import SwitchGeometry
+module
+public import MCSSStatementBase
+
+public import SwitchGeometry
+
+@[expose] public section
 
 /-! Appendix A comparison with the entire square of horizontal
 velocities. This is a different input set from the four corner modes. -/

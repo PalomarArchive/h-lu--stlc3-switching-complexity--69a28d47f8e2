@@ -1,4 +1,9 @@
-import PaperRetained
+module
+public import MCSSStatementBase
+
+public import PaperRetained
+
+@[expose] public section
 
 /-! Preserve the factors 1/12 and 1/720 after removing the
 integrating factor on every selected piece, simultaneously. -/

@@ -1,4 +1,9 @@
-import PaperSimple
+module
+public import MCSSStatementBase
+
+public import PaperSimple
+
+@[expose] public section
 
 /-! Integer rounding at L=T/4 and the elementary large fixed
 multiplier for the two Section 3 constructions. -/

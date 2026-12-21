@@ -1,4 +1,9 @@
-import PhysicalFourLaw
+module
+public import MCSSStatementBase
+
+public import PhysicalFourLaw
+
+@[expose] public section
 
 /-! The full-time trajectory of a given word, without any change
 of duration or of controls. -/

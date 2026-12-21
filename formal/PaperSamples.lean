@@ -1,4 +1,9 @@
-import PaperSum
+module
+public import MCSSStatementBase
+
+public import PaperSum
+
+@[expose] public section
 
 /-! Approximation of the profile and reciprocal density on each cell,
 including cells incident to the jump. -/

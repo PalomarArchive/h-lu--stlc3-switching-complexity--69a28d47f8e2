@@ -1,6 +1,11 @@
-import MatrixSurface
-import MatrixB
-import MatrixC
+module
+public import MCSSStatementBase
+
+public import MatrixSurface
+public import MatrixB
+public import MatrixC
+
+@[expose] public section
 
 /-! The explicit degree-eight matrix polynomials and their actual
 remainders. All coefficients come from the ODE recurrence. -/

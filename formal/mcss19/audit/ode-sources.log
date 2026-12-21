@@ -1,9 +1,0 @@
-STLC3/AnalyticInverse.lean: OK
-STLC3/Superposition.lean: OK
-STLC3/IntegralDriver.lean: OK
-STLC3/Average.lean: OK
-STLC3/Evolution.lean: OK
-STLC3/ODEPath.lean: OK
-STLC3/ODEEndpoint.lean: OK
-STLC3/ODELaw.lean: OK
-STLC3/Implicit.lean: OK

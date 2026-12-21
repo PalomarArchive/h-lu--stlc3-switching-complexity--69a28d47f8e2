@@ -1,4 +1,9 @@
-import PaperPrescribed
+module
+public import MCSSStatementBase
+
+public import PaperPrescribed
+
+@[expose] public section
 
 /-! Transfer of the reference time mesh to the horizontal mesh
 used by the single-leg interpolation results. -/

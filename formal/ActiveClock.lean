@@ -1,4 +1,9 @@
-import ActiveTrace
+module
+public import MCSSStatementBase
+
+public import ActiveTrace
+
+@[expose] public section
 
 /-! The exact relation between normalized time and active time. All
 trace statements include both endpoints of a zero-weight jump. -/

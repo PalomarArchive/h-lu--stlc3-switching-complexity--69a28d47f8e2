@@ -1,4 +1,9 @@
-import PhysicalModes
+module
+public import MCSSStatementBase
+
+public import PhysicalModes
+
+@[expose] public section
 
 /-! Exact physical schedules. All labels and all positive durations are
 kept when passing to the two-mode alphabet used in the estimates. -/
@@ -15,9 +20,9 @@ variable {j j' : ι} {w w' : List (ι × ℝ)}
 
 namespace Two.Trip
 
-def schedule : {a b : State} → Trip F C a b → List (ℝ × ℝ)
-  | _,_,.nil _ => []
-  | _,_,.cons (u := u) _ v w => (u,v.h)::w.schedule
+
+
+
 
 @[simp] theorem schedule_map (v : Trip F C a b) :
     v.schedule.map Prod.fst = v.labels := by
@@ -49,8 +54,8 @@ namespace Physical
 namespace Coding
 variable (B : Coding V F C)
 
-def convertWord (w : List (ι × ℝ)) : List (ℝ × ℝ) :=
-  w.map fun p => (B.code p.1,p.2)
+
+
 
 @[simp] theorem convertWord_length (w : List (ι × ℝ)) :
     (B.convertWord w).length = w.length := by simp [convertWord]

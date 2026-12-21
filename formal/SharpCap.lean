@@ -1,4 +1,9 @@
-import SharpMoments
+module
+public import MCSSStatementBase
+
+public import SharpMoments
+
+@[expose] public section
 
 /-! Transfer the sharp upper bound back to physical time. All budgets
 use the same sufficiently small time interval. -/

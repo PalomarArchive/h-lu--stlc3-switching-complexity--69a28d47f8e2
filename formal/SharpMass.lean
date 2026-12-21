@@ -1,4 +1,9 @@
-import SharpNear
+module
+public import MCSSStatementBase
+
+public import SharpNear
+
+@[expose] public section
 
 /-! Complete per-leg estimate with a small additive error. The moment
 of a discarded leg is paid for by the original duration. -/

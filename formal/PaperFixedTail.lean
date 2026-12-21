@@ -1,4 +1,9 @@
-import PaperSampleTables
+module
+public import MCSSStatementBase
+
+public import PaperSampleTables
+
+@[expose] public section
 
 /-! Decode the three positive closing times on either physical alphabet. -/
 set_option autoImplicit false

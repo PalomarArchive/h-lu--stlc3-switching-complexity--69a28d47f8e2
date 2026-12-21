@@ -1,4 +1,9 @@
-import PaperSection
+module
+public import MCSSStatementBase
+
+public import PaperSection
+
+@[expose] public section
 
 /-! A common prefix for every target in the ball. Exactly three
 positive bang pieces remain to be chosen after that prefix. -/

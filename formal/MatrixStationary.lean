@@ -1,4 +1,9 @@
-import MatrixPartial
+module
+public import MCSSStatementBase
+
+public import MatrixPartial
+
+@[expose] public section
 
 /-! Differentiate the joint identity in the optimizing parameter.
 Division by r⁴ is performed away from zero and extended continuously. -/

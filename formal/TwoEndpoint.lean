@@ -1,4 +1,9 @@
-import TwoTrack
+module
+public import MCSSStatementBase
+
+public import TwoTrack
+
+@[expose] public section
 
 /-! A cell implemented only by the two endpoints. Its two positive times
 balance the leading horizontal derivative evaluated at the left node. -/

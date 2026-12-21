@@ -1,4 +1,9 @@
-import PaperStraight
+module
+public import MCSSStatementBase
+
+public import PaperStraight
+
+@[expose] public section
 
 /-! The actual active duration of a straight leg is h+O(h²).
 The estimate is uniform over the two arcs and over the shooting root. -/

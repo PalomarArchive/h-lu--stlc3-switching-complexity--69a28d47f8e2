@@ -1,4 +1,9 @@
-import PaperMiddlePrice
+module
+public import MCSSStatementBase
+
+public import PaperMiddlePrice
+
+@[expose] public section
 
 /-! Uniform error of replacing the active moment on each kept piece
 by its midpoint value. The estimate is uniform even when alpha < 1. -/

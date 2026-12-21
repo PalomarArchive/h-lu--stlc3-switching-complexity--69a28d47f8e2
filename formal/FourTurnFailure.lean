@@ -1,4 +1,9 @@
-import FourCredit
+module
+public import MCSSStatementBase
+
+public import FourCredit
+
+@[expose] public section
 
 /-! A junction that does not reverse x can be removed in x alone.
 At an actual reversal with nonpositive signed amplitude, both adjacent

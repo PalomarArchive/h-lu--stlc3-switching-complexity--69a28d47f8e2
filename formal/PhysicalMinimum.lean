@@ -1,5 +1,10 @@
-import PhysicalCounter
-import PhysicalTranslations
+module
+public import MCSSStatementBase
+
+public import PhysicalCounter
+public import PhysicalTranslations
+
+@[expose] public section
 
 /-! Minimality in the finite-family problem. A single smooth mode
 cannot be STLC. A finite family of translations has a fixed budget

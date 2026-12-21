@@ -1,6 +1,11 @@
-import Mathlib.Analysis.Analytic.Basic
-import Mathlib.Analysis.Normed.Module.Multilinear.Curry
-import Mathlib.Tactic.GCongr
+module
+public import MCSSStatementBase
+
+public import Mathlib.Analysis.Analytic.Basic
+public import Mathlib.Analysis.Normed.Module.Multilinear.Curry
+public import Mathlib.Tactic.GCongr
+
+@[expose] public section
 
 /-! Hadamard's lemma for a single real analytic coordinate. The
 coefficient series uses a telescoping difference of multilinear forms.

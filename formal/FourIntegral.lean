@@ -1,4 +1,9 @@
-import FourTrace
+module
+public import MCSSStatementBase
+
+public import FourTrace
+
+@[expose] public section
 
 /-! Exact integrals of the cubic cost and quintic gain on the
 trajectory defined by the ODE. -/

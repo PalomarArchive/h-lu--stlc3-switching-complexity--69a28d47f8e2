@@ -1,4 +1,9 @@
-import ClockError
+module
+public import MCSSStatementBase
+
+public import ClockError
+
+@[expose] public section
 
 /-! Quantified clocks in both directions of the triangular changes. -/
 set_option autoImplicit false

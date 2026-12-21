@@ -1,4 +1,9 @@
-import AttainFlow
+module
+public import MCSSStatementBase
+
+public import AttainFlow
+
+@[expose] public section
 
 /-! Mesh parameters and one-sided horizontal cells. For both alphabets
 the scale d^a is comparable to R^(k-1), where d is the horizontal step. -/

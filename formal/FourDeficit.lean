@@ -1,6 +1,11 @@
-import FourRates
-import Mathlib.Analysis.Calculus.Deriv.Inv
-import Mathlib.Analysis.SpecialFunctions.Sqrt
+module
+public import MCSSStatementBase
+
+public import FourRates
+public import Mathlib.Analysis.Calculus.Deriv.Inv
+public import Mathlib.Analysis.SpecialFunctions.Sqrt
+
+@[expose] public section
 
 /-! Appendix A, monotonicity of the deficit and its strict half-unit
 bound. This also yields strict comparison of all odd and even budgets. -/

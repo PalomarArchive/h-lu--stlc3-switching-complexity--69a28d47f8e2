@@ -1,5 +1,10 @@
-import PaperScaleWord
-import SwitchGeometry
+module
+public import MCSSStatementBase
+
+public import PaperScaleWord
+public import SwitchGeometry
+
+@[expose] public section
 
 /-! The blow-up of the original Euclidean target ball. Its horizontal
 coordinates are uniformly O(σ⁴), O(σ³), respectively, and the scaled

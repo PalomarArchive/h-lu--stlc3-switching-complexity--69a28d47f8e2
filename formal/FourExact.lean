@@ -1,6 +1,11 @@
-import FourSaw
-import FourTwo
-import Switching
+module
+public import MCSSStatementBase
+
+public import FourSaw
+public import FourTwo
+public import Switching
+
+@[expose] public section
 
 /-! The exact switch budget for the original four independent signs. -/
 set_option autoImplicit false

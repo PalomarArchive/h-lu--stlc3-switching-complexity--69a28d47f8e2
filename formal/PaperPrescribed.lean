@@ -1,4 +1,9 @@
-import PaperNodes
+module
+public import MCSSStatementBase
+
+public import PaperNodes
+
+@[expose] public section
 
 /-! The displacement bounds needed by the constant-amplitude shooting
 lemma and the leading boundary values of the centred quadratic. -/

@@ -1,4 +1,9 @@
-import PaperBoundary
+module
+public import MCSSStatementBase
+
+public import PaperBoundary
+
+@[expose] public section
 
 /-! Uniform quadratic approximation on all the unexceptional cells,
 with the midpoint of the reference arc as coefficient. -/

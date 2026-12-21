@@ -1,4 +1,9 @@
-import FourRankSaw
+module
+public import MCSSStatementBase
+
+public import FourRankSaw
+
+@[expose] public section
 
 /-! At N=2 both signed endpoint maps are submersions. Only the
 nonnegative half of the last duration is used for the control. -/

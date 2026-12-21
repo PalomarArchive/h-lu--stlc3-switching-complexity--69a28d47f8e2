@@ -1,5 +1,10 @@
-import FourUniform
-import PhysicalFourLaw
+module
+public import MCSSStatementBase
+
+public import FourUniform
+public import PhysicalFourLaw
+
+@[expose] public section
 
 /-! An explicit error bound for the four-mode radius, uniform in N.
 We set θ = 42 T^(2/3) in the direct polynomial correction. -/

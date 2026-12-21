@@ -1,4 +1,10 @@
-import SharpOccupation
+module
+public import MCSSStatementBase
+
+public import SharpOccupation
+public import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
+
+@[expose] public section
 
 /-! The three tests used in the moment comparison. -/
 set_option autoImplicit false

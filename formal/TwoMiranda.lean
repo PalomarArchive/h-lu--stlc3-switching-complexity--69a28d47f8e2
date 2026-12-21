@@ -1,4 +1,9 @@
-import TwoCalculus
+module
+public import MCSSStatementBase
+
+public import TwoCalculus
+
+@[expose] public section
 
 /-! Two-dimensional intermediate value theorem on rectangles. A fine grid
 has zero circulation in each cell missing one of the two sign changes.

@@ -1,5 +1,10 @@
-import SharpSlow
-import SharpSlice
+module
+public import MCSSStatementBase
+
+public import SharpSlow
+public import SharpSlice
+
+@[expose] public section
 
 /-! Uniform small-scale linearization of the horizontal drive. The deviation
 from a constant control is measured in the flow clock. The quadratic

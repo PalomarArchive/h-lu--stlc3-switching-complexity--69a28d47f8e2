@@ -1,4 +1,9 @@
-import MatrixTaylor
+module
+public import MCSSStatementBase
+
+public import MatrixTaylor
+
+@[expose] public section
 
 /-! Exact column formulas of the signed-flow chart. The symbols G
 and H₀ on the surface are physical-time rates. -/
@@ -11,13 +16,13 @@ open scoped Topology Matrix.Norms.Operator Asymptotics
 
 variable {M P : Mat} {r s x η w a b c : ℝ} {i j : Fin 4}
 
-def f (η : ℝ) := -η^2/4-9*η^3/8+474617*η^4/2016
-def fp (η : ℝ) := -η/2-27*η^2/8+474617*η^3/504
+
+
 def Q (η w : ℝ) : Col := ![1,0,η,w+f η]
-def read (M : Mat) (i : Fin 4) (η w : ℝ) := M i 0 + η*M i 2 + (w+f η)*M i 3
-def space (M : Mat) (η w : ℝ) : State := (read M 1 η w,read M 2 η w,read M 3 η w)
-def chart (q : State) := space (inverse q.1) q.2.1 q.2.2
-def surface (r η : ℝ) := chart (r,η,0)
+
+
+
+
 
 theorem f_deriv (η : ℝ) : HasDerivAt f (fp η) η := by
   have h := hasDerivAt_id' η
@@ -62,12 +67,12 @@ theorem pulled_top (r η w : ℝ) : (pulled r *ᵥ Q η w) 0 = 0 := by
   rw [pulled,← mulVec_mulVec,← mulVec_mulVec,h₀,leading,chart_column,(matrices _).2]
   rfl
 
-def base (η w : ℝ) := 1-87*(w+f η)
-def D (r η w : ℝ) := read (pulled r) 1 η w / base η w
-def dy (η w : ℝ) := (13*η+97*(w+f η))/2
-def dz (η w : ℝ) := (-η+53*(w+f η))/2
-def G (r η w : ℝ) := read (pulled r) 2 η w + dy η w * D r η w
-def H (r η w : ℝ) := read (pulled r) 3 η w + dz η w * D r η w - fp η*G r η w
+
+
+
+
+
+
 def H₀ (r η : ℝ) := H r η 0
 
 def K (M : Mat) (η : ℝ) :=

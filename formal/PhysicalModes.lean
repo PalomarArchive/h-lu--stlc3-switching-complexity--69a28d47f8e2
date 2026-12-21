@@ -1,4 +1,9 @@
-import PhysicalWords
+module
+public import MCSSStatementBase
+
+public import PhysicalWords
+
+@[expose] public section
 
 /-! Identify the two physically distinct input types with the two
 alphabets used in the local proof. This is an equality of reachable
@@ -13,10 +18,10 @@ variable {ι : Type} {V : ι → State → State} {f : State → State}
 variable {F : Pair} {C : Alphabet} {a b c : State} {u v h d T : ℝ} {N : ℕ}
 variable {j j' : ι} {w w' : List (ι × ℝ)}
 
-abbrev Weight := Icc (0:ℝ) 1
 
-def blend (F : Pair) (p : Weight) (q : State) :=
-  (1-p.val) • F false q + p.val • F true q
+
+
+
 
 theorem blend_smooth (hF : ∀ j, ContDiff ℝ 1 (F j)) (p : Weight) :
     ContDiff ℝ 1 (blend F p) :=
@@ -38,26 +43,26 @@ theorem blend_injective (hF : F false 0 ≠ F true 0) : Function.Injective (blen
   exact Subtype.ext (sub_eq_zero.mp ((smul_eq_zero.mp h₀).resolve_right
     (sub_ne_zero.mpr (Ne.symm hF))))
 
-structure Coding (V : ι → State → State) (F : Pair) (C : Alphabet) where
-  code : ι → ℝ
-  allowed : ∀ j, C (code j)
-  onto : ∀ u, C u → ∃ j, code j = u
-  action : ∀ j, V j = act F (code j)
 
-def discrete (F : Pair) : Coding F F End where
-  code := sgn
-  allowed j := by cases j <;> simp [sgn,End]
-  onto u hu := by
-    rcases hu with rfl|rfl
-    · exact ⟨false,rfl⟩
-    · exact ⟨true,rfl⟩
-  action j := by funext q; cases j <;> simp [sgn]
 
-def interval (F : Pair) : Coding (blend F) F PC where
-  code p := 2*p.val-1
-  allowed p := (convex_segment F p.property).1
-  onto u hu := ⟨⟨wt u,wt_mem hu⟩,by dsimp [wt]; ring⟩
-  action p := funext fun q => ((convex_segment F p.property).2 q).symm
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 namespace Coding
 variable (B : Coding V F C) (hv : ∀ j, Continuous (V j))

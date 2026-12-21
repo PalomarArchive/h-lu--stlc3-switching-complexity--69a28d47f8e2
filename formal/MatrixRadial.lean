@@ -1,4 +1,9 @@
-import MatrixStationary
+module
+public import MCSSStatementBase
+
+public import MatrixStationary
+
+@[expose] public section
 
 /-! Differentiating a one-variable analytic remainder loses only
 one power. The two contributions to the radial derivative are kept

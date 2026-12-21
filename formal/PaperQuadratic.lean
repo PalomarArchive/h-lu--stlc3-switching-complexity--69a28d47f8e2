@@ -1,5 +1,10 @@
-import PaperShear
-import TwoQuadratic
+module
+public import MCSSStatementBase
+
+public import PaperShear
+public import TwoQuadratic
+
+@[expose] public section
 
 /-! The quadratic change of coordinates before subtracting ψ.
 In these coordinates the entire w dependence is explicit. -/
@@ -11,30 +16,30 @@ open Set Filter Metric Affine.Flow
 open scoped Topology
 
 namespace Quad
-def P (x y : ℝ) := x^3+y^2
+
 def g (x y : ℝ) := x+(x+y/2)^2
 def H (x y : ℝ) := (y-x^2)^2-x*y^2+x^3*y+y^3/2-(P x y)^2/4
 def B (p : State) := p.1+p.2.1-P p.1 p.2.1/2-p.2.2/4
 
-def shift : Shear where
-  S _ := 0
-  H _ := 0
-  P := P
-  A x _ := 3*x^2
-  B _ y := 2*y
-  S0 := rfl
-  P0 := by norm_num [P]
-  cs := contDiff_const
-  ch := contDiff_const
-  cp := by unfold Function.uncurry P; fun_prop
-  ca := by unfold Function.uncurry; fun_prop
-  cb := by unfold Function.uncurry; fun_prop
-  ds := by intro f t r _; simp; exact hasDerivAt_const _ _
-  dp := by
-    intro f g t r s hf hg
-    simpa only [Nat.cast_ofNat,Nat.reduceSub,pow_one] using! (hf.pow 3).add (hg.pow 2)
 
-def modes := shift.normal Quadratic.fields (fun _ => 1)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 theorem tangent : Affine.Flow.Tangent shift.out ∧ Affine.Flow.Tangent shift.back := by
   have hx : AnalyticAt ℝ (fun p : State => p.1) 0 := px.analyticAt _

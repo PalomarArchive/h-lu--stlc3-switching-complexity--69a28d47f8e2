@@ -1,4 +1,9 @@
-import ScalarLimit
+module
+public import MCSSStatementBase
+
+public import ScalarLimit
+
+@[expose] public section
 
 /-! Exact clock on each leg, including equality to the rate integral.
 The list of controls records all cuts, before any optional compression. -/

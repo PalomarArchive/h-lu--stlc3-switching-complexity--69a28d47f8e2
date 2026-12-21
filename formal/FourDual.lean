@@ -1,4 +1,9 @@
-import FourCredit
+module
+public import MCSSStatementBase
+
+public import FourCredit
+
+@[expose] public section
 
 /-! At a genuine turn the two outward coordinates coincide. A linear
 multiplier for the return in y assigns two slopes to the unmixed turns.

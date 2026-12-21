@@ -1,5 +1,10 @@
-import DyadicRecovery
-import DyadicDecimal
+module
+public import MCSSStatementBase
+
+public import DyadicRecovery
+public import DyadicDecimal
+
+@[expose] public section
 
 /-! Refinement for the last two columns of the six negative samples.
 Only the initial enclosure is recentered. The eight half-size cubes

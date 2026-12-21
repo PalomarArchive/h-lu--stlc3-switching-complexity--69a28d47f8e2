@@ -1,4 +1,9 @@
-import PaperTraceClock
+module
+public import MCSSStatementBase
+
+public import PaperTraceClock
+
+@[expose] public section
 
 /-! Equicontinuity, a.e. differential estimates and the L² estimate
 in the scalar comparison, in the units of the limiting-curve argument. -/

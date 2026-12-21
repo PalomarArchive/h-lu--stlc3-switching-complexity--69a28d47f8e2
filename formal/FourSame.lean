@@ -1,5 +1,10 @@
-import FourLine
-import FourTurnFailure
+module
+public import MCSSStatementBase
+
+public import FourLine
+public import FourTurnFailure
+
+@[expose] public section
 
 /-! Sharper estimates when the first and last y-velocities agree.
 Splitting at a single intermediate zero suffices for the fifth powers. -/

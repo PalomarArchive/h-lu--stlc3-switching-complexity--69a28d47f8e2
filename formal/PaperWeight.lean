@@ -1,4 +1,9 @@
-import PaperActive
+module
+public import MCSSStatementBase
+
+public import PaperActive
+
+@[expose] public section
 
 /-! Local exponential integrating factors in active time. -/
 set_option autoImplicit false

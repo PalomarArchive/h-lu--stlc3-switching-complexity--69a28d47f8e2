@@ -1,4 +1,9 @@
-import RelativeModel
+module
+public import MCSSStatementBase
+
+public import RelativeModel
+
+@[expose] public section
 
 /-! A primitive controls the fourth power of the transverse coordinate
 on zero-weight stretches. In the polynomial affine chart these stretches

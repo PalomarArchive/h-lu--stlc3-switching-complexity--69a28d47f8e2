@@ -1,4 +1,9 @@
-import DyadicPrediction
+module
+public import MCSSStatementBase
+
+public import DyadicPrediction
+
+@[expose] public section
 
 /-! Exact signed depth and horizontal residual for a finite sample.
 The decimal error uses the actual prefix time in the denominator. -/

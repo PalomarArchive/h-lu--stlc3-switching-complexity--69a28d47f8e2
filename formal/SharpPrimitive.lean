@@ -1,4 +1,9 @@
-import SharpProjection
+module
+public import MCSSStatementBase
+
+public import SharpProjection
+
+@[expose] public section
 
 /-! Nonnegative tests on the range of the square root. Truncation near
 zero yields everywhere differentiable primitives and a uniform error. -/

@@ -1,6 +1,11 @@
-import PhysicalFour
-import FourLimits
-import SharpResults
+module
+public import MCSSStatementBase
+
+public import PhysicalFour
+public import FourLimits
+public import SharpResults
+
+@[expose] public section
 
 /-! Physical switch counts, least budgets and open Euclidean balls.
 The open ball of the supremal radius itself is covered. This does not
@@ -43,10 +48,10 @@ open Two
 variable {ι : Type} {V : ι → State → State} {F : Pair} {C : Alphabet} {T : ℝ}
 variable [DecidableEq ι]
 
-def minimum (V : ι → State → State) (T : ℝ) : ℕ :=
-  sInf {N : ℕ | (0:State) ∈ interior (reach V T N)}
-def radius (V : ι → State → State) (T : ℝ) (N : ℕ) := inradius (reach V T N)
-def fullRadius (V : ι → State → State) (T : ℝ) := inradius (all V T)
+
+
+
+
 
 theorem least (h : Genuine V) (hT : 0 < T) :
     IsLeast {N : ℕ | (0:State) ∈ interior (reach V T N)} (minimum V T) := by

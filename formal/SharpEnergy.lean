@@ -1,4 +1,9 @@
-import SharpJet
+module
+public import MCSSStatementBase
+
+public import SharpJet
+
+@[expose] public section
 
 /-! Uniform integral expansion of the vertical coordinate. This version
 also applies to the constructive words before they are closed. -/
@@ -14,7 +19,7 @@ variable {k : ℕ} {i : Kind} {J : Shape F k} {U : Room J} {h t r s x y z R L ε
 variable {A : Jet J} {H D₀ δ η ξ ν β d T : ℝ}
 
 
-def errSq (q : State) := q.2.1^2
+
 def highMoment (k : ℕ) (q : State) := |q.1|^(2*k)
 def lowMoment (i : Kind) (L : ℝ) (q : State) := (|q.1|/L)^i.α
 theorem cont_err : Continuous errSq := by unfold errSq; fun_prop
@@ -24,7 +29,7 @@ theorem cont_low (i : Kind) (L : ℝ) : Continuous (lowMoment i L) :=
     (fun q : State => |q.1|/L))
 
 namespace Trip
-def energy (w : Trip F C a b) := w.active errSq
+
 def amplitude (w : Trip F C a b) (k : ℕ) := w.active (highMoment k)
 def mass (w : Trip F C a b) (i : Kind) (L : ℝ) := w.active (lowMoment i L)
 

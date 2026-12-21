@@ -1,4 +1,9 @@
-import PaperDrift
+module
+public import MCSSStatementBase
+
+public import PaperDrift
+
+@[expose] public section
 
 /-! The single scalar flow giving both reference arcs in §3.
 The signed parameter of this auxiliary solution is never a physical

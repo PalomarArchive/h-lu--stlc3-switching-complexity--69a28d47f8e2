@@ -1,5 +1,10 @@
-import DyadicArithmetic
-import DyadicSeries
+module
+public import MCSSStatementBase
+
+public import DyadicArithmetic
+public import DyadicSeries
+
+@[expose] public section
 
 /-! Pointwise enclosures for the original two matrices. Only the
 last three components must be stored. The homogeneous coordinate is

@@ -1,5 +1,10 @@
-import PaperSampling
-import PhysicalPolynomial
+module
+public import MCSSStatementBase
+
+public import PaperSampling
+public import PhysicalPolynomial
+
+@[expose] public section
 
 /-! Carry the selected mesh words through the true height dynamics
 and the physical clock. -/

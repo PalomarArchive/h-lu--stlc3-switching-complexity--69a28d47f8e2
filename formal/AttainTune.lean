@@ -1,4 +1,9 @@
-import AttainNormalize
+module
+public import MCSSStatementBase
+
+public import AttainNormalize
+
+@[expose] public section
 
 /-! Keep a strict reserve for the near-identity clock, the three closing
 pieces and the loss of a small fraction in the final ball. -/

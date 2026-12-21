@@ -1,4 +1,9 @@
-import FourCompress
+module
+public import MCSSStatementBase
+
+public import FourCompress
+
+@[expose] public section
 
 /-! Deterministic removal of redundant labelled subdivisions.
 The representative and its length depend only on the given word. -/

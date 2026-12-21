@@ -1,4 +1,9 @@
-import PaperRealization
+module
+public import MCSSStatementBase
+
+public import PaperRealization
+
+@[expose] public section
 
 /-! Physical schedules for the literal construction. The scalar and
 lifted words agree in all times and labels. Clock conversion preserves

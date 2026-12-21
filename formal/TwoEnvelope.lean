@@ -1,4 +1,9 @@
-import TwoShape
+module
+public import MCSSStatementBase
+
+public import TwoShape
+
+@[expose] public section
 
 /-! Estimates for *every* concrete trip. The maximum may occur in the interior
 of a leg. No compactness over the number of concatenations is used. -/

@@ -1,5 +1,10 @@
-import FourLine
-import FourRegular
+module
+public import MCSSStatementBase
+
+public import FourLine
+public import FourRegular
+
+@[expose] public section
 
 /-! A quantitative replacement for the regular-return argument in
 Appendix A. The four correcting pieces sweep a range of heights while

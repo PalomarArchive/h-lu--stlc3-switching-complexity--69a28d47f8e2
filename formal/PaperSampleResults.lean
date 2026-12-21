@@ -1,4 +1,9 @@
-import PaperSchedules
+module
+public import MCSSStatementBase
+
+public import PaperSchedules
+
+@[expose] public section
 
 /-! Application of the explicit sampled-word theorem to all the
 normal forms of the manuscript. -/

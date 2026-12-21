@@ -1,4 +1,9 @@
-import DensityScale
+module
+public import MCSSStatementBase
+
+public import DensityScale
+
+@[expose] public section
 
 /-! Leave room for integer rounding, compression, and the small time
 error by taking first a slightly smaller density and then a slightly

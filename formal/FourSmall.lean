@@ -1,4 +1,9 @@
-import FourEvenLower
+module
+public import MCSSStatementBase
+
+public import FourEvenLower
+
+@[expose] public section
 
 /-! The small budgets use their own geometric obstructions. At most two
 pieces miss arbitrarily small nonzero points of the x-axis. Three pieces

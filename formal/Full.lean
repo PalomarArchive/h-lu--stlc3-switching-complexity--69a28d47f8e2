@@ -1,42 +1,47 @@
-import Switching
-import TwoMain
-import FourExact
-import FourLimits
-import FourSquare
-import SharpResults
-import MomentLocal
-import PhysicalMinimum
-import PhysicalFour
-import DensityOptimal
-import PeakCompare
-import FourAxis
-import MatrixClock
-import PaperFamily
-import PaperQuadData
-import PaperExtend
-import PaperDensity
-import ProfileSigned
-import PaperMesh
-import GraphCheck
-import PaperIntegrating
-import PhysicalPolynomial
-import PaperBlends
-import PaperPhysicalRecovery
-import PaperTheorems
-import PaperAxisResults
-import PaperSimpleResults
-import PaperBlowup
-import FourRankSmall
-import FourRankSquare
-import FourRankFill
-import FourEffectiveBall
-import PaperTraceResults
-import SampleTest
-import NumericResults
-import FourGroupResult
-import PhysicalSeparation
-import NumericClosing
-import SampleGlobal
+module
+public import MCSSStatementBase
+
+public import Switching
+public import TwoMain
+public import FourExact
+public import FourLimits
+public import FourSquare
+public import SharpResults
+public import MomentLocal
+public import PhysicalMinimum
+public import PhysicalFour
+public import DensityOptimal
+public import PeakCompare
+public import FourAxis
+public import MatrixClock
+public import PaperFamily
+public import PaperQuadData
+public import PaperExtend
+public import PaperDensity
+public import ProfileSigned
+public import PaperMesh
+public import GraphCheck
+public import PaperIntegrating
+public import PhysicalPolynomial
+public import PaperBlends
+public import PaperPhysicalRecovery
+public import PaperTheorems
+public import PaperAxisResults
+public import PaperSimpleResults
+public import PaperBlowup
+public import FourRankSmall
+public import FourRankSquare
+public import FourRankFill
+public import FourEffectiveBall
+public import PaperTraceResults
+public import SampleTest
+public import NumericResults
+public import FourGroupResult
+public import PhysicalSeparation
+public import NumericClosing
+public import SampleGlobal
+
+@[expose] public section
 
 /-! Declared roots of the exported proof closure. See FULL.md for the
 statements and the correspondences to the manuscript. -/

@@ -1,4 +1,9 @@
-import AttainPCSign
+module
+public import MCSSStatementBase
+
+public import AttainPCSign
+
+@[expose] public section
 
 /-! Exact interpolation of successive transverse data by a single
 positive-time leg of a constant convex combination. -/

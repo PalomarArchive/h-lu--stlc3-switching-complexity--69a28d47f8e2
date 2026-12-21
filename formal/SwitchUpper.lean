@@ -1,4 +1,9 @@
-import SwitchFlows
+module
+public import MCSSStatementBase
+
+public import SwitchFlows
+
+@[expose] public section
 
 /-!
 The word with 2m+3 switches. Around the returning word, two independently

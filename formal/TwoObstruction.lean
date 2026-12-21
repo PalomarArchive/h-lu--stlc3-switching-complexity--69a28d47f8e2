@@ -1,4 +1,9 @@
-import TwoNodes
+module
+public import MCSSStatementBase
+
+public import TwoNodes
+
+@[expose] public section
 
 /-! Quantitative necessity for the two alphabets. Exponents are given with
 integer powers to avoid any convention for fractional powers at zero. -/
@@ -12,7 +17,7 @@ variable {F G : Pair} {C D : Alphabet} {a b c : State} {u : ℝ}
 
 variable {k : ℕ}
 
-def timePower (k : ℕ) (i : Kind) := 2*k-(i.power+2)
+
 
 theorem timePower_pos (hk : 4 ≤ k) (i : Kind) : 0 < timePower k i := by
   unfold timePower

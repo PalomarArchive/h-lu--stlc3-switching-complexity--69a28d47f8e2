@@ -1,5 +1,10 @@
-import FourRankTube
-import FourUniform
+module
+public import MCSSStatementBase
+
+public import FourRankTube
+public import FourUniform
+
+@[expose] public section
 
 /-! Appending the four-piece block to an actual odd-budget word. The
 same prefix works for every target in the physical Euclidean ball. -/

@@ -1,4 +1,9 @@
-import SharpScale
+module
+public import MCSSStatementBase
+
+public import SharpScale
+
+@[expose] public section
 
 /-! Passing continuous inequalities on bounded finite-dimensional sets to
 nearby approximate constraints. This is used with finitely many moments,

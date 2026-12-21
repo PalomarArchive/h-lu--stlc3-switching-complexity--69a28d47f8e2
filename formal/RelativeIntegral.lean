@@ -1,4 +1,9 @@
-import RelativeTail
+module
+public import MCSSStatementBase
+
+public import RelativeTail
+
+@[expose] public section
 
 /-! Integrate the polynomial primitive on a horizontal return. -/
 set_option autoImplicit false

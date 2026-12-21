@@ -1,4 +1,9 @@
-import FourUniform
+module
+public import MCSSStatementBase
+
+public import FourUniform
+
+@[expose] public section
 
 /-! Appendix A, last paragraph. These statements include the zero and
 infinite endpoint conventions. No regularity of the budget function is used. -/

@@ -1,5 +1,10 @@
-import SampleReplay
-import CertificateReturn
+module
+public import MCSSStatementBase
+
+public import SampleReplay
+public import CertificateReturn
+
+@[expose] public section
 
 /-! The final three matrix exponentials and the three Jacobian columns,
 in the physical order +, -, +. -/

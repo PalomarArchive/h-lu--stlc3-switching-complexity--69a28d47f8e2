@@ -1,4 +1,9 @@
-import PaperDiscardWord
+module
+public import MCSSStatementBase
+
+public import PaperDiscardWord
+
+@[expose] public section
 
 /-! Normalized coefficients of the first and second derivatives.
 The value at x = 0 uses the removable slope of the stationary curve. -/

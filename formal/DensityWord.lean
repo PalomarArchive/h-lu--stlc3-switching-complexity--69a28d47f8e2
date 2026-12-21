@@ -1,4 +1,9 @@
-import DensityTune
+module
+public import MCSSStatementBase
+
+public import DensityTune
+
+@[expose] public section
 
 /-! Candidate words for the two integral limits. The cost on the last
 line of Feasible uses the compressed positive count in the endpoint

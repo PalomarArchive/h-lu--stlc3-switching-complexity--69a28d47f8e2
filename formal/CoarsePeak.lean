@@ -1,4 +1,9 @@
-import CoarseWord
+module
+public import MCSSStatementBase
+
+public import CoarseWord
+
+@[expose] public section
 
 /-! Coarse crossing cost. The positive coefficient after multiplication
 by β is explicit and uniform in the number of subdivisions. -/
@@ -20,8 +25,8 @@ variable {R₀ C₀ : ℝ} {p : ℕ}
 variable {v : ℝ} {a' b' c' : State}
 
 namespace Trip
-def Peak (w : Trip F C a b) (r : ℝ) : Prop :=
-  w.On (fun q => |q.1| ≤ r) ∧ ∀ t, w.On (fun q => |q.1| ≤ t) → r ≤ t
+
+
 
 theorem hasPeak (w : Trip F C a b) (J : Shape F k) (hc : ∀ {u}, C u → PC u)
     (hs : w.On (fun q => ‖q‖ ≤ J.r)) : ∃ r, w.Peak r := by

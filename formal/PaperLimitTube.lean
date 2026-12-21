@@ -1,5 +1,10 @@
-import PaperLimitOpen
-import TwoBracket
+module
+public import MCSSStatementBase
+
+public import PaperLimitOpen
+public import TwoBracket
+
+@[expose] public section
 
 /-! Uniform solvability on a neighborhood of the whole vertical segment,
 including both endpoints. The scaled durations are bounded above and

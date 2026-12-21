@@ -1,4 +1,9 @@
-import AttainCross
+module
+public import MCSSStatementBase
+
+public import AttainCross
+
+@[expose] public section
 
 /-! The two rising arms and the single crossing have nominal total time
 4R/ν. Uniform continuity absorbs the small error in the returned abscissa. -/

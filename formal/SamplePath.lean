@@ -1,4 +1,9 @@
-import SampleEndpoint
+module
+public import MCSSStatementBase
+
+public import SampleEndpoint
+
+@[expose] public section
 
 /-! One fixed physical prefix, followed by three positive durations.
 The same prefix, the same final labels, and the same switch budget

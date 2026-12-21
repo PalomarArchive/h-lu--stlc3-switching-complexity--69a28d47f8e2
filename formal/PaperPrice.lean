@@ -1,4 +1,9 @@
-import PaperApproximation
+module
+public import MCSSStatementBase
+
+public import PaperApproximation
+
+@[expose] public section
 
 /-! Estimates converting uniform errors into two-sided cost bounds,
 in both alphabets and before any summation over a partition. -/

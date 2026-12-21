@@ -1,4 +1,9 @@
-import SharpConstraints
+module
+public import MCSSStatementBase
+
+public import SharpConstraints
+
+@[expose] public section
 
 /-! Finite-dimensional comparison for the two moments. Bernoulli's
 inequality supplies precisely the missing linear coefficient. -/

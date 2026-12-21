@@ -1,4 +1,9 @@
-import ScalarReturn
+module
+public import MCSSStatementBase
+
+public import ScalarReturn
+
+@[expose] public section
 
 /-! Two integral limits imply a genuine endpoint limit on the same
 positive-duration controls, as well as a uniform transverse estimate. -/

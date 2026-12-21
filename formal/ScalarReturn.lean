@@ -1,4 +1,9 @@
-import ScalarLift
+module
+public import MCSSStatementBase
+
+public import ScalarLift
+
+@[expose] public section
 
 /-! Quantified error of the actual endpoint on the controls of any
 closed scalar word, whether or not the target gain is positive. -/

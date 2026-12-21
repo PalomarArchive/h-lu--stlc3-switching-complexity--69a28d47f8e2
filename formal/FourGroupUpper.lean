@@ -1,6 +1,11 @@
-import FourSame
-import FourGroupTent
-import FourInequality
+module
+public import MCSSStatementBase
+
+public import FourSame
+public import FourGroupTent
+public import FourInequality
+
+@[expose] public section
 
 /-! The even-budget objective, obtained directly from the durations.
 All strict alternatives exclude equality. The remaining branch yields

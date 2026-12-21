@@ -1,4 +1,9 @@
-import ProfileFit
+module
+public import MCSSStatementBase
+
+public import ProfileFit
+
+@[expose] public section
 
 /-! The sharp second-derivative inequality and the optimal translated
 quadratic, with the full L² error to the extremizer. -/

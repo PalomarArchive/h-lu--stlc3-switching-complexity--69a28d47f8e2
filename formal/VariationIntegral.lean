@@ -1,6 +1,11 @@
-import VariationOnPath
-import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
-import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+module
+public import MCSSStatementBase
+
+public import VariationOnPath
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+public import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+
+@[expose] public section
 
 /-! Definite integration as a bounded operator on continuous paths. -/
 set_option autoImplicit false

@@ -1,4 +1,9 @@
-import CoarsePeak
+module
+public import MCSSStatementBase
+
+public import CoarsePeak
+
+@[expose] public section
 
 /-! Freeze only the vertical argument of each normalized vector field.
 The second component now solves a closed scalar comparison equation
@@ -20,8 +25,8 @@ variable {m₀ m₁ m₂ Z Z₀ Z₁ Z₂ x₀ x₁ x₂ : ℝ}
 variable {R₀ C₀ : ℝ} {p : ℕ}
 variable {v : ℝ} {a' b' c' : State}
 
-def planeProj (q : State) : State := (q.1,q.2.1,0)
-def shadow (F : Pair) : Pair := fun j q => F j (planeProj q)
+
+
 
 theorem planeProj_bound (hq : ‖a‖ ≤ r) : ‖planeProj a‖ ≤ r := by
   have hr := (norm_nonneg _).trans hq

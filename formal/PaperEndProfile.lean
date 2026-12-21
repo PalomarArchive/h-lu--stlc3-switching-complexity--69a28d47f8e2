@@ -1,4 +1,9 @@
-import PaperBracket
+module
+public import MCSSStatementBase
+
+public import PaperBracket
+
+@[expose] public section
 
 /-! Scalar shape of a successful endpoint cell. All constants are
 independent of the cell and the choice of the shooting root. -/

@@ -1,4 +1,9 @@
-import DensityWord
+module
+public import MCSSStatementBase
+
+public import DensityWord
+
+@[expose] public section
 
 /-! One choice of a word for every sufficiently small reference
 length. Approximation of an infimum needs no maximizing trajectory,

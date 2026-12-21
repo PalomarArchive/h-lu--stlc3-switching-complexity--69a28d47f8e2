@@ -1,4 +1,9 @@
-import PaperEndPrice
+module
+public import MCSSStatementBase
+
+public import PaperEndPrice
+
+@[expose] public section
 
 /-! Uniform two-sided energy estimates for the endpoint cells,
 including the first and last cell of each arc. -/

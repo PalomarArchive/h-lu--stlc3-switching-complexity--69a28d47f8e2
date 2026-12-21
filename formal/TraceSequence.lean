@@ -1,4 +1,9 @@
-import TraceCompact
+module
+public import MCSSStatementBase
+
+public import TraceCompact
+
+@[expose] public section
 
 /-! Negative-axis words with no prior bound on the number of switches.
 The extraction occurs before choosing any test function. -/
@@ -29,24 +34,24 @@ structure Curve (ν : ℝ) (g : ℝ → ℝ) : Prop where
   right : g 1 = 0
   lip : ∀ s ∈ Domain, ∀ t ∈ Domain, |g s-g t| ≤ ν*|s-t|
 
-structure NegativeWords (F : Pair) (i : Kind) where
-  z : ℕ → ℝ
-  L : ℕ → ℝ
-  trip : (n : ℕ) → Trip F i.allows 0 (0,0,z n)
-  neg : ∀ n, z n < 0
-  time : ∀ n, (trip n).time = 2*L n
-  small : Tendsto L atTop (𝓝[>] 0)
+
+
+
+
+
+
+
 
 namespace NegativeWords
 variable (S : NegativeWords F i)
 
-def sub {σ : ℕ → ℕ} (hσ : StrictMono σ) : NegativeWords F i where
-  z := S.z ∘ σ
-  L := S.L ∘ σ
-  trip n := S.trip (σ n)
-  neg n := S.neg (σ n)
-  time n := S.time (σ n)
-  small := S.small.comp hσ.tendsto_atTop
+
+
+
+
+
+
+
 
 def Bounded (S : NegativeWords F i) (k : ℕ) : Prop :=
   ∃ H : ℝ, 0 < H ∧ ∀ᶠ n in atTop, ((S.trip n).len:ℝ)*(S.L n)^(gamma k i) ≤ H

@@ -1,4 +1,9 @@
-import TwoUpper
+module
+public import MCSSStatementBase
+
+public import TwoUpper
+
+@[expose] public section
 
 /-! The minimum is over switch budgets. We use the real exponent γ,
 including half-integral exponents, and the original Euclidean inradius. -/
@@ -12,13 +17,13 @@ variable {F G : Pair} {C D : Alphabet} {a b c : State} {u : ℝ}
 
 variable {k : ℕ} {i : Kind} {T : ℝ} {N : ℕ}
 
-def minimum (F : Pair) (C : Alphabet) (T : ℝ) :=
-  sInf {N : ℕ | (0:State) ∈ interior (reach F C T N)}
+
+
 
 def radius (F : Pair) (C : Alphabet) (T : ℝ) (N : ℕ) :=
   inradius (reach F C T N)
-def fullRadius (F : Pair) (C : Alphabet) (T : ℝ) :=
-  inradius (allReach F C T)
+
+
 
 theorem minimum_le (h : (0:State) ∈ interior (reach F C T N)) : minimum F C T ≤ N :=
   Nat.sInf_le (s := {n : ℕ | (0:State) ∈ interior (reach F C T n)}) h
@@ -27,7 +32,7 @@ theorem Sufficient.minimum_mem (H : Sufficient F k i) (hT : 0 < T) :
     (0:State) ∈ interior (reach F i.allows T (minimum F i.allows T)) :=
   Nat.sInf_mem (s := {n : ℕ | (0:State) ∈ interior (reach F i.allows T n)}) (H.every hT)
 
-def gamma (k : ℕ) (i : Kind) : ℝ := (timePower k i:ℝ) / i.power
+
 
 theorem kind_pos (i : Kind) : 0 < i.power := by cases i <;> decide
 
@@ -83,12 +88,12 @@ theorem Necessary.under (hk : 4 ≤ k) (H : Necessary F k i) :
   rw [mul_pow]
   ring
 
-def OrderLaw (F : Pair) (C : Alphabet) (g : ℝ) (p : ℕ) : Prop :=
-  ∃ l L c D : ℝ, 0 < l ∧ 0 < L ∧ 0 < c ∧ 0 < D ∧ ∀ᶠ T in 𝓝[>] 0,
-    (minimum F C T:ℝ)*T^g ∈ Icc l L ∧
-    fullRadius F C T ∈ Icc (c*T^p) (D*T^p) ∧
-    (∃ N : ℕ, (N:ℝ)*T^g ≤ L ∧ euclidean (c*T^p) ⊆ reach F C T N) ∧
-    ∀ N : ℕ, (N:ℝ)*T^g < l → ∀ z : ℝ, z < 0 → (0,0,z) ∉ reach F C T N
+
+
+
+
+
+
 
 theorem orders (hk : 4 ≤ k) (lo : Necessary F k i) (hi : Sufficient F k i) :
     OrderLaw F i.allows (gamma k i) (2*k+1) := by

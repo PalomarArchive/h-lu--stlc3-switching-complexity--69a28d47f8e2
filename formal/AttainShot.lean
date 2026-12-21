@@ -1,4 +1,9 @@
-import AttainPCProfile
+module
+public import MCSSStatementBase
+
+public import AttainPCProfile
+
+@[expose] public section
 
 /-! Common cell interface. For endpoint control there is one active leg
 between the two retreats. With the segment alphabet there is a single leg

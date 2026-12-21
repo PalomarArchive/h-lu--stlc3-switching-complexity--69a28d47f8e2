@@ -1,4 +1,9 @@
-import PaperSampleLaw
+module
+public import MCSSStatementBase
+
+public import PaperSampleLaw
+
+@[expose] public section
 
 /-! Concrete numerical sharp laws with recovery via the sampled
 active-time mesh and the analytic coordinates of the paper. -/

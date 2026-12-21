@@ -1,4 +1,9 @@
-import SharpCount
+module
+public import MCSSStatementBase
+
+public import SharpCount
+
+@[expose] public section
 
 /-! Active arcs count precisely the positive weights. A zero-weight
 piece has positive physical duration but makes no contribution to this
@@ -21,7 +26,7 @@ variable {R₀ C₀ : ℝ} {p : ℕ}
 variable {v : ℝ} {a' b' c' : State}
 
 
-def liveCharge (u : ℝ) : ℕ := if u = -1 then 0 else 1
+
 
 theorem charge_iff (hu : PC u) : liveCharge u = 1 ↔ 0 < wt u := by
   by_cases h : u = -1
@@ -31,9 +36,9 @@ theorem charge_iff (hu : PC u) : liveCharge u = 1 ↔ 0 < wt u := by
 
 namespace Trip
 
-def liveCount : {a b : State} → Trip F C a b → ℕ
-  | _, _, .nil _ => 0
-  | _, _, .cons (u := u) _ _ w => w.liveCount + liveCharge u
+
+
+
 
 theorem live_le (w : Trip F C a b) : w.liveCount ≤ w.len := by
   induction w with

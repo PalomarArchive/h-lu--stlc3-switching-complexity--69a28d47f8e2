@@ -1,6 +1,11 @@
-import PeakScale
-import ClockResults
-import SharpResults
+module
+public import MCSSStatementBase
+
+public import PeakScale
+public import ClockResults
+public import SharpResults
+
+@[expose] public section
 
 /-! Quantitative comparison at bounded switch budgets and the lack of
 a universal power bound when polynomial degree may increase. -/

@@ -1,4 +1,9 @@
-import PaperQuadratic
+module
+public import MCSSStatementBase
+
+public import PaperQuadratic
+
+@[expose] public section
 
 /-! The free quartic coefficient and all five constants for (1.2). -/
 set_option autoImplicit false

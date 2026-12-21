@@ -1,5 +1,10 @@
-import RelativeKey
-import DensityOptimal
+module
+public import MCSSStatementBase
+
+public import RelativeKey
+public import DensityOptimal
+
+@[expose] public section
 
 /-! The unused third coordinate of the scalar comparison can be
 inserted by a primitive on each leg. Both first coordinates, the

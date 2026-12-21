@@ -1,5 +1,10 @@
-import ActiveClock
-import CompareCost
+module
+public import MCSSStatementBase
+
+public import ActiveClock
+public import CompareCost
+
+@[expose] public section
 
 /-! Parameterizing a word by its active clock. At a jump read the state
 after the jump. The trace still contains all states traversed at that time. -/
@@ -21,11 +26,11 @@ open MeasureTheory
 namespace Trip
 
 
-/-- Right-hand convention, also after an initial or terminal string of jumps. -/
-def read : {a b : State} → Trip F C a b → ℝ → State
-  | a, _, .nil _, _ => a
-  | _, _, .cons (u := u) _ v w, s =>
-    if s < wt u*v.h then v.g (s/wt u) else w.read (s-wt u*v.h)
+
+
+
+
+
 
 theorem read_trace (w : Trip F C a b) (hs : s ∈ Icc 0 w.clock) :
     w.Trace s (w.read s) := by

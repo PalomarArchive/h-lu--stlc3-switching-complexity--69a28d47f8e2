@@ -1,5 +1,10 @@
-import PaperTaylor
-import RelativeModel
+module
+public import MCSSStatementBase
+
+public import PaperTaylor
+public import RelativeModel
+
+@[expose] public section
 
 /-! Pointwise version of the vertical estimate in §2. The right side
 carries the active weight even for the highest-order term. -/

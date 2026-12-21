@@ -1,4 +1,9 @@
-import SharpEnergy
+module
+public import MCSSStatementBase
+
+public import SharpEnergy
+
+@[expose] public section
 
 /-! Every sufficiently short negative-axis word satisfies the same tube
 and energy bounds, independently of the control alphabet and number of legs. -/

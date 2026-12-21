@@ -1,4 +1,9 @@
-import TwoCost
+module
+public import MCSSStatementBase
+
+public import TwoCost
+
+@[expose] public section
 
 /-! Quantitative crossing estimates. One leg is tested near the larger endpoint
 in absolute value. An almost stationary positive leg and a fast positive leg

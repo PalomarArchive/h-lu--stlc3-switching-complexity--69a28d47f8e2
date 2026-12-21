@@ -1,6 +1,11 @@
-import PaperMassError
-import PaperTent
-import SharpBudget
+module
+public import MCSSStatementBase
+
+public import PaperMassError
+public import PaperTent
+public import SharpBudget
+
+@[expose] public section
 
 /-! Choice of the rounded counts and the precise mesh assertion (5.1).
 The functions w on ℕ are used only at indices from 0 through n. -/

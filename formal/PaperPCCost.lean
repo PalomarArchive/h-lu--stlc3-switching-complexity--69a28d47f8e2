@@ -1,4 +1,9 @@
-import PaperPrice
+module
+public import MCSSStatementBase
+
+public import PaperPrice
+
+@[expose] public section
 
 /-! Integral bounds for a single shot between the prescribed nodes of
 the nonuniform mesh in Section 5. -/

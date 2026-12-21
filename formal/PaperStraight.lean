@@ -1,5 +1,10 @@
-import PaperSpacing
-import AttainPCProfile
+module
+public import MCSSStatementBase
+
+public import PaperSpacing
+public import AttainPCProfile
+
+@[expose] public section
 
 /-! One positive constant-amplitude leg matching two prescribed
 values of the scalar comparison. Its projected word carries no third

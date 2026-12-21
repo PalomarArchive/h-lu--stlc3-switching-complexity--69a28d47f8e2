@@ -1,4 +1,9 @@
-import SharpJoin
+module
+public import MCSSStatementBase
+
+public import SharpJoin
+
+@[expose] public section
 
 /-! Directly specified flows of the physical fields. A segment has
 strictly positive duration and solves the equation on the closed interval
@@ -13,9 +18,9 @@ variable {ι : Type} {V : ι → State → State} {f : State → State}
 variable {F : Pair} {C : Alphabet} {a b c : State} {u v h d T : ℝ} {N : ℕ}
 variable {j j' : ι} {w w' : List (ι × ℝ)}
 
-def Segment (f : State → State) (h : ℝ) (a b : State) : Prop :=
-  0 < h ∧ ∃ g : ℝ → State, g 0 = a ∧ g h = b ∧
-    ∀ t ∈ Icc 0 h, HasDerivWithinAt g (f (g t)) (Icc 0 h) t
+
+
+
 
 theorem closed_interval {g : ℝ → State} (hf : Continuous f) (hh : 0 < h)
     (hc : ContinuousOn g (Icc 0 h)) (hd : ∀ t ∈ Ioo 0 h, HasDerivAt g (f (g t)) t) :

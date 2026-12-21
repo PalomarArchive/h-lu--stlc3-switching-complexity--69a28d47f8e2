@@ -1,4 +1,9 @@
-import DyadicUnit
+module
+public import MCSSStatementBase
+
+public import DyadicUnit
+
+@[expose] public section
 
 /-! Inclusion proofs for the arithmetic operations. No rounding mode or
 machine precision is assumed. All divisions below are natural quotients. -/

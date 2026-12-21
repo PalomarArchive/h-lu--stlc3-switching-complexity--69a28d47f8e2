@@ -1,7 +1,12 @@
-import SharpJet
-import TwoAffine
-import TwoQuadratic
-import TwoFamily
+module
+public import MCSSStatementBase
+
+public import SharpJet
+public import TwoAffine
+public import TwoQuadratic
+public import TwoFamily
+
+@[expose] public section
 
 /-! The graph estimates keep constants uniform down to zero active weight. -/
 set_option autoImplicit false

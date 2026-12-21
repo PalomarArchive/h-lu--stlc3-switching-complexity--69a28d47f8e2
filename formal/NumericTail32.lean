@@ -1,5 +1,10 @@
-import Numeric32
-import DyadicRecovery
+module
+public import MCSSStatementBase
+
+public import Numeric32
+public import DyadicRecovery
+
+@[expose] public section
 
 /-! Exact certificate of a physical return after prefix 32. -/
 set_option autoImplicit false

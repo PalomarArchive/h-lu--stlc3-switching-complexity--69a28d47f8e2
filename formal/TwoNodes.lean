@@ -1,4 +1,9 @@
-import TwoLegBound
+module
+public import MCSSStatementBase
+
+public import TwoLegBound
+
+@[expose] public section
 
 /-! Telescoping an inequality at the break points of a finite word. -/
 set_option autoImplicit false

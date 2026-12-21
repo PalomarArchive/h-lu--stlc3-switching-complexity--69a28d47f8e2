@@ -1,4 +1,9 @@
-import PaperRoutes
+module
+public import MCSSStatementBase
+
+public import PaperRoutes
+
+@[expose] public section
 
 /-! The literal construction with constant amplitudes in the interval:
 one leg per cell, plus the central fall. -/

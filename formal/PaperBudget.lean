@@ -1,4 +1,9 @@
-import PaperTune
+module
+public import MCSSStatementBase
+
+public import PaperTune
+
+@[expose] public section
 
 /-! Integer active blocks and explicit charge for all extra pieces. -/
 set_option autoImplicit false

@@ -1,4 +1,9 @@
-import ClockModels
+module
+public import MCSSStatementBase
+
+public import ClockModels
+
+@[expose] public section
 
 /-! Transfer a small horizontal return to the original coordinates.
 The error in height is bounded by the final transverse error. -/

@@ -1,4 +1,9 @@
-import PhysicalRadius
+module
+public import MCSSStatementBase
+
+public import PhysicalRadius
+
+@[expose] public section
 
 /-! Sharp asymptotics written directly in terms of paths of the
 actual control type and their number of changes. -/
@@ -14,27 +19,27 @@ variable {j j' : ι} {w w' : List (ι × ℝ)}
 variable {γ R₀ C₀ x r : ℝ} {k P p : ℕ} [DecidableEq ι]
 
 
-structure Law (V : ι → State → State) [DecidableEq ι] (γ : ℝ) (P p : ℕ) (R₀ C₀ : ℝ) :
-    Prop where
-  system : Genuine V
-  constants : 0 < R₀ ∧ 0 < C₀
-  exact : ∀ T, 0 < T → ∀ N, (0:State) ∈ interior (reach V T N) ↔ minimum V T ≤ N
-  switches : Tendsto (fun T : ℝ => (minimum V T:ℝ)*T^γ) (𝓝[>] 0) (𝓝 C₀)
-  ratio : Tendsto (fun T : ℝ => (minimum V T:ℝ)/(C₀*T^(-γ))) (𝓝[>] 0) (𝓝 1)
-  miss : ∀ x : ℝ, x < C₀ → ∀ n : ℝ → ℕ,
-    Tendsto (fun T : ℝ => (n T:ℝ)*T^γ) (𝓝[>] 0) (𝓝 x) →
-      ∀ᶠ T in 𝓝[>] 0, ∀ z : ℝ, z < 0 → (0,0,z) ∉ reach V T (n T)
-  balls : ∀ᶠ T in 𝓝[>] 0, euclidean (fullRadius V T) ⊆ all V T ∧
-    ∀ N, euclidean (radius V T N) ⊆ segments V T N ∧ (0 < radius V T N ↔ minimum V T ≤ N)
-  recovery : ∀ x y r : ℝ, C₀ < x → x < y → 0 < r → r < radiusProfile R₀ C₀ p x →
-    ∀ᶠ T in 𝓝[>] 0, ∀ N : ℕ, y ≤ (N:ℝ)*T^γ → euclidean (r*T^P) ⊆ segments V T N
-  finite : ∀ x : ℝ, ∀ n : ℝ → ℕ, Tendsto (fun T : ℝ => (n T:ℝ)*T^γ) (𝓝[>] 0) (𝓝 x) →
-    Tendsto (fun T => radius V T (n T)/T^P) (𝓝[>] 0) (𝓝 (radiusProfile R₀ C₀ p x))
-  infinite : ∀ n : ℝ → ℕ, Tendsto (fun T : ℝ => (n T:ℝ)*T^γ) (𝓝[>] 0) atTop →
-    Tendsto (fun T => radius V T (n T)/T^P) (𝓝[>] 0) (𝓝 R₀)
-  unrestricted : Tendsto (fun T => fullRadius V T/T^P) (𝓝[>] 0) (𝓝 R₀)
-  uniform : ∀ ε : ℝ, 0 < ε → ∀ᶠ T in 𝓝[>] 0, ∀ N : ℕ,
-    |radius V T N/T^P-radiusProfile R₀ C₀ p ((N:ℝ)*T^γ)| < ε
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 theorem Coding.law (B : Coding V F C) (hg : Genuine V) (h : SharpLaw F C γ P p R₀ C₀) :
     Law V γ P p R₀ C₀ := by

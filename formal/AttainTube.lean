@@ -1,4 +1,9 @@
-import AttainGrid
+module
+public import MCSSStatementBase
+
+public import AttainGrid
+
+@[expose] public section
 
 /-! Uniform estimates for trial words on one cell. No trial is assumed
 to hit its target. The vertical increment is paid per unit horizontal

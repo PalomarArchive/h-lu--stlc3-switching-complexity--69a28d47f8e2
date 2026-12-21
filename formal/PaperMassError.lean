@@ -1,4 +1,9 @@
-import PaperMass
+module
+public import MCSSStatementBase
+
+public import PaperMass
+
+@[expose] public section
 
 /-! Explicit uniform O(1/q) relative error for rounded equal-mass
 grids. The constants are independent of the joining time in [1/4,3/4]. -/

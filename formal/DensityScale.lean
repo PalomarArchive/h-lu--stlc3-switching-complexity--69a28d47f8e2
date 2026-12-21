@@ -1,4 +1,9 @@
-import AttainNormalize
+module
+public import MCSSStatementBase
+
+public import AttainNormalize
+
+@[expose] public section
 
 /-! Parameters in units of active time. Here L is the reference half
 duration and μ is the scaled active budget. -/

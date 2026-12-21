@@ -1,4 +1,9 @@
-import PaperCoordinates
+module
+public import MCSSStatementBase
+
+public import PaperCoordinates
+
+@[expose] public section
 
 /-! Extend a germ tangent to the identity to a homeomorphism fixing
 the vertical axis. The extension only provides total continuous maps

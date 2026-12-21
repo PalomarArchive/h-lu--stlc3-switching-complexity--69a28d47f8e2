@@ -1,5 +1,10 @@
-import PaperDrift
-import SharpClose
+module
+public import MCSSStatementBase
+
+public import PaperDrift
+public import SharpClose
+
+@[expose] public section
 
 /-! Three strictly positive pieces in physical time with the exact
 label sequence +, −, +. Their starting point is specified in the

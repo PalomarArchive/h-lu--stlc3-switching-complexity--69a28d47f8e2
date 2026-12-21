@@ -1,4 +1,9 @@
-import SharpLeg
+module
+public import MCSSStatementBase
+
+public import SharpLeg
+
+@[expose] public section
 
 /-! The endpoint case, and the low-speed part of the interval case. -/
 set_option autoImplicit false

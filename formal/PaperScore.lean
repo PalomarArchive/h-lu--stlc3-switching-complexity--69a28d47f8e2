@@ -1,4 +1,9 @@
-import PaperPCCost
+module
+public import MCSSStatementBase
+
+public import PaperPCCost
+
+@[expose] public section
 
 /-! Summable error estimates. Each arc is charged once at its first
 and last cell. When the arc has one cell it receives both charges. -/

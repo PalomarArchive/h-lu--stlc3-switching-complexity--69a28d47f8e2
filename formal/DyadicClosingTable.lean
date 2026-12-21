@@ -1,5 +1,10 @@
-import DyadicElapsed
-import CertificateSup
+module
+public import MCSSStatementBase
+
+public import DyadicElapsed
+public import CertificateSup
+
+@[expose] public section
 
 /-! Finite return readouts. The contraction column is a rounded upper
 bound from an enclosure algorithm, not the value of an observable.

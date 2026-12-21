@@ -1,5 +1,10 @@
-import PaperDrift
-import ClockLimit
+module
+public import MCSSStatementBase
+
+public import PaperDrift
+public import ClockLimit
+
+@[expose] public section
 
 /-! Time changes and the physical endpoint correction on the return
 section of the signed chart. -/

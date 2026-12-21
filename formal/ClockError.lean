@@ -1,4 +1,9 @@
-import ClockIntegral
+module
+public import MCSSStatementBase
+
+public import ClockIntegral
+
+@[expose] public section
 
 /-! Uniform relative clock error at every cut. The time estimate is
 quadratic in the source duration and independent of the number of cuts. -/
@@ -21,10 +26,10 @@ variable {v : ℝ} {a' b' c' : State}
 
 variable {φ : State → State} {ω : State → ℝ}
 
-def Accurate (F G : Pair) (φ : State → State) : Prop :=
-  ∃ K δ : ℝ, 0 < K ∧ 0 < δ ∧ ∀ {C : Alphabet}, (∀ {u}, C u → PC u) →
-    ∀ {b : State} (w : Trip F C 0 b), w.time ≤ δ →
-    ∃ v : Trip G C (φ 0) (φ b), v.labels = w.labels ∧ |v.time-w.time| ≤ K*w.time^2
+
+
+
+
 
 theorem Trip.time_error (w : Trip F C a b) (hω : Continuous ω)
     (h : w.On (fun q => |ω q-1| ≤ ε)) :

@@ -1,4 +1,9 @@
-import DyadicMargin
+module
+public import MCSSStatementBase
+
+public import DyadicMargin
+
+@[expose] public section
 
 /-! Combining the prefix and the closing certificate. The constants
 below are explicit reciprocal bounds on the error and the target radius.

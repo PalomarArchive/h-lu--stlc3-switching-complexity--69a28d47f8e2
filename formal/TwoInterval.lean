@@ -1,4 +1,9 @@
-import TwoTrack
+module
+public import MCSSStatementBase
+
+public import TwoTrack
+
+@[expose] public section
 
 /-! One exact constant-amplitude cell. The Cauchy mean-value theorem balances
 the leading signed error, while |v(x)-u| is O(cell width) throughout. -/

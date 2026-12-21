@@ -1,4 +1,9 @@
-import SharpDrive
+module
+public import MCSSStatementBase
+
+public import SharpDrive
+
+@[expose] public section
 
 /-! A fast interval leg away from the root of the horizontal forcing
 costs at least as much as the target quadratic profile. -/

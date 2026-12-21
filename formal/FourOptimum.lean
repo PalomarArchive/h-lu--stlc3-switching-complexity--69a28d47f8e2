@@ -1,4 +1,9 @@
-import FourRatioWitness
+module
+public import MCSSStatementBase
+
+public import FourRatioWitness
+
+@[expose] public section
 
 /-! Maximum in the normalized return problem. The feasible region
 uses the actual changes of label. The case N=1 also optimizes the

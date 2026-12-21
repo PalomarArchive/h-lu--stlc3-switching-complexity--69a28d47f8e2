@@ -1,4 +1,9 @@
-import CoarseLeg
+module
+public import MCSSStatementBase
+
+public import CoarseLeg
+
+@[expose] public section
 
 /-! A cost bound for every horizontal return, with arbitrary terminal
 transverse and vertical coordinates. The proof uses support inequalities

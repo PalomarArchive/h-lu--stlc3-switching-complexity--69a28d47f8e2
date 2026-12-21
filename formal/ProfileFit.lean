@@ -1,4 +1,9 @@
-import SharpProfiles
+module
+public import MCSSStatementBase
+
+public import SharpProfiles
+
+@[expose] public section
 
 /-! Stability and equality for the scalar integral inequalities (2.7)
 and (4.3). We allow derivatives only on the open interval, extending

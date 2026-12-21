@@ -1,11 +1,16 @@
-import DyadicRadius
-import NumericTable
-import NumericTail32
-import NumericTail314
-import NumericTail580
-import NumericTail2316
-import NumericTail3136
-import NumericTail9268
+module
+public import MCSSStatementBase
+
+public import DyadicRadius
+public import NumericTable
+public import NumericTail32
+public import NumericTail314
+public import NumericTail580
+public import NumericTail2316
+public import NumericTail3136
+public import NumericTail9268
+
+@[expose] public section
 
 /-! Six finite, unconditional physical lower bounds for (1.1).
 The times are strict upper bounds and the radii are lower bounds.

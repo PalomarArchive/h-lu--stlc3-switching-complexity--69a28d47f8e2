@@ -1,4 +1,9 @@
-import MatrixMotion
+module
+public import MCSSStatementBase
+
+public import MatrixMotion
+
+@[expose] public section
 
 /-! Push the two *given* affine fields through the chart by solving
 the column system. The solution is valid off the surface as well. -/

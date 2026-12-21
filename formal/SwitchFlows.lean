@@ -1,12 +1,18 @@
-import Mathlib.Analysis.Analytic.Constructions
-import Mathlib.Analysis.Calculus.Deriv.MeanValue
-import Mathlib.Analysis.Calculus.Deriv.Prod
-import Mathlib.Analysis.Calculus.Deriv.Pow
-import Mathlib.Topology.Order.IntermediateValue
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.Positivity
-import Mathlib.Tactic.FieldSimp
+module
+public import MCSSStatementBase
+
+public import Mathlib.Analysis.Calculus.Deriv.Comp
+public import Mathlib.Analysis.Analytic.Constructions
+public import Mathlib.Analysis.Calculus.Deriv.MeanValue
+public import Mathlib.Analysis.Calculus.Deriv.Prod
+public import Mathlib.Analysis.Calculus.Deriv.Pow
+public import Mathlib.Topology.Order.IntermediateValue
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.Positivity
+public import Mathlib.Tactic.FieldSimp
+
+@[expose] public section
 
 /-!
 The four polynomial fields and their global flows. A trajectory segment is
@@ -18,12 +24,12 @@ set_option maxHeartbeats 800000
 namespace Switching
 open Set
 
-abbrev State := ℝ × ℝ × ℝ
+
 abbrev Mode := Bool × Bool
 abbrev Piece := Mode × ℝ
 abbrev Word := List Piece
 
-def sgn (b : Bool) : ℝ := if b then 1 else -1
+
 
 @[simp] theorem abs_sgn (b : Bool) : |sgn b| = 1 := by
   cases b <;> norm_num [sgn]

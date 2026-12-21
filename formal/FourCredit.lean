@@ -1,4 +1,9 @@
-import FourLedger
+module
+public import MCSSStatementBase
+
+public import FourLedger
+
+@[expose] public section
 
 /-! A piece needs one unit of the cubic supporting-line penalty for
 each end at which its outward signed coordinate is positive. A failed

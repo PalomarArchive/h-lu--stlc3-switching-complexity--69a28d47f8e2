@@ -1,4 +1,9 @@
-import MatrixAbscissa
+module
+public import MCSSStatementBase
+
+public import MatrixAbscissa
+
+@[expose] public section
 
 /-! Transport monomials through the near-identity parametrization.
 Powers retain one more order than needed at the eighth-order term. -/

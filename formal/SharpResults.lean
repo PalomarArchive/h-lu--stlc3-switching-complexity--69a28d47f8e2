@@ -1,4 +1,9 @@
-import SharpLaw
+module
+public import MCSSStatementBase
+
+public import SharpLaw
+
+@[expose] public section
 
 /-! Theorem 1.2 and Corollary 6.1 of the frozen manuscript. The visible
 exponents are the exponent of the minimum, that of the radius, and
@@ -77,10 +82,10 @@ theorem Cstar_factored (hν : 0 < ν) (hd : 0 < d) (hK : 0 < M) (k : ℕ) (i : K
   ring
 
 namespace Family
-def radiusConstant (k : ℕ) := (1/4:ℝ)^(2*k)/(2*(k:ℝ)+1)/2^(2*k+1)
-def switchConstant (k : ℕ) (i : Kind) (K : ℝ) :=
-  i.m*2^(gamma k i)*(K*((1/4:ℝ)^i.α/(1+i.α))^i.j/
-    ((1/4:ℝ)^(2*k)/(2*(k:ℝ)+1)))^((i.power:ℝ)⁻¹)
+
+
+
+
 
 theorem constant_eq (k : ℕ) (i : Kind) (hK : 0 < M) :
     Cstar (1/2) 1 M k i = switchConstant k i M := by

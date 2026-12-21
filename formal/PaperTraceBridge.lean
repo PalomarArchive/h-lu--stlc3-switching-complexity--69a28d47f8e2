@@ -1,4 +1,9 @@
-import PaperTraceBound
+module
+public import MCSSStatementBase
+
+public import PaperTraceBound
+
+@[expose] public section
 
 /-! Transfer the untruncated transverse limit to the true scalar
 comparison solution synchronized with each descending word. -/

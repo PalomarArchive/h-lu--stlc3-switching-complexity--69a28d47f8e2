@@ -1,4 +1,9 @@
-import TwoShape
+module
+public import MCSSStatementBase
+
+public import TwoShape
+
+@[expose] public section
 
 /-! Local bounds from the exact vertical polynomials. In the affine coordinates
 the minus derivative need not vanish identically. Its positive sixth power and

@@ -1,4 +1,9 @@
-import PaperEndProfile
+module
+public import MCSSStatementBase
+
+public import PaperEndProfile
+
+@[expose] public section
 
 /-! Trial shots for the endpoint alphabet. The same local flow is
 used for all preliminary falls, including the two boundary trials. -/

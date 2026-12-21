@@ -1,4 +1,9 @@
-import FourIntegral
+module
+public import MCSSStatementBase
+
+public import FourIntegral
+
+@[expose] public section
 
 /-! Merging an artificial subdivision leaves both moments unchanged.
 In particular a bound using actual changes is valid for a list with

@@ -1,4 +1,9 @@
-import AttainPCShoot
+module
+public import MCSSStatementBase
+
+public import AttainPCShoot
+
+@[expose] public section
 
 /-! Centering an approximately affine derivative by the two endpoints. -/
 set_option autoImplicit false

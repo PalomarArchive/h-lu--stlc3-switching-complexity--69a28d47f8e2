@@ -1,10 +1,15 @@
-import DyadicClosingTable
-import NumericTail580
-import NumericTail2316
-import NumericTail9268
-import NumericTail32
-import NumericTail314
-import NumericTail3136
+module
+public import MCSSStatementBase
+
+public import DyadicClosingTable
+public import NumericTail580
+public import NumericTail2316
+public import NumericTail9268
+public import NumericTail32
+public import NumericTail314
+public import NumericTail3136
+
+@[expose] public section
 
 /-! Six negative returns in verification/affine-samples.txt.
 Every return time is certified on both sides of the rounding interval.

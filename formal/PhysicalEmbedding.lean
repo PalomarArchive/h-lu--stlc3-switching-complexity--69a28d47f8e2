@@ -1,4 +1,9 @@
-import PhysicalModes
+module
+public import MCSSStatementBase
+
+public import PhysicalModes
+
+@[expose] public section
 
 /-! The two alphabets as distinct types of lists. Relabelling preserves
 all durations and trajectories on the nose. An actual change is preserved

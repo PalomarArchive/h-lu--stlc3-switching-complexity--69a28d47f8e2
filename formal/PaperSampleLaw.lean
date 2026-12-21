@@ -1,5 +1,10 @@
-import PaperTubeClosing
-import PaperRecovery
+module
+public import MCSSStatementBase
+
+public import PaperTubeClosing
+public import PaperRecovery
+
+@[expose] public section
 
 /-! Sharp recovery via the two nonuniform mesh constructions.
 The obstruction uses the analytic paper coordinates. -/

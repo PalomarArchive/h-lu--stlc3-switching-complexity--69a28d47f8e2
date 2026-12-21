@@ -1,4 +1,9 @@
-import FourDeficit
+module
+public import MCSSStatementBase
+
+public import FourDeficit
+
+@[expose] public section
 
 /-! At fixed odd s the unmixed groups have maximal effective count
 exactly when they differ by one. Equality in the combined bound also

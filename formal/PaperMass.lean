@@ -1,4 +1,9 @@
-import DensityHolder
+module
+public import MCSSStatementBase
+
+public import DensityHolder
+
+@[expose] public section
 
 /-! Equal-mass subdivisions on any subinterval of the scaled active
 time domain. Density is continuous and strictly positive on [0,1]. -/

@@ -1,7 +1,12 @@
-import MomentAxis
-import PaperLocalBound
-import PaperPhysicalRecovery
-import PhysicalLaw
+module
+public import MCSSStatementBase
+
+public import MomentAxis
+public import PaperLocalBound
+public import PaperPhysicalRecovery
+public import PhysicalLaw
+
+@[expose] public section
 
 /-! The direct route through the analytic coordinates, limiting-curve
 obstruction and nonuniform active-time grids of the manuscript. -/

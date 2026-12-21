@@ -1,5 +1,10 @@
-import LocalClock
-import MatrixTransport
+module
+public import MCSSStatementBase
+
+public import LocalClock
+public import MatrixTransport
+
+@[expose] public section
 
 /-! The exact chart of Appendix B transfers finite words in either
 direction. Durations are strictly positive and control labels unchanged. -/

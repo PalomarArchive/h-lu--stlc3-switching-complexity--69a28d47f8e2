@@ -1,5 +1,10 @@
-import SwitchLower
-import SwitchGeometry
+module
+public import MCSSStatementBase
+
+public import SwitchLower
+public import SwitchGeometry
+
+@[expose] public section
 
 /-! Exact accounting of the two independent horizontal motions. The
 word, its duration and the original ODE semantics are unchanged. -/

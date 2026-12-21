@@ -1,10 +1,15 @@
-import TwoAffine
-import Mathlib.Analysis.Normed.Algebra.MatrixExponential
-import Mathlib.Analysis.SpecialFunctions.Exponential
-import Mathlib.Analysis.Matrix.Normed
-import Mathlib.Analysis.Calculus.Taylor
-import Mathlib.LinearAlgebra.Matrix.Notation
-import Mathlib.Tactic.FinCases
+module
+public import MCSSStatementBase
+
+public import TwoAffine
+public import Mathlib.Analysis.Normed.Algebra.MatrixExponential
+public import Mathlib.Analysis.SpecialFunctions.Exponential
+public import Mathlib.Analysis.Matrix.Normed
+public import Mathlib.Analysis.Calculus.Taylor
+public import Mathlib.LinearAlgebra.Matrix.Notation
+public import Mathlib.Tactic.FinCases
+
+@[expose] public section
 
 /-! Appendix B. The two homogeneous matrices are applied to column
 vectors. Only the coordinate calculation uses signed time. -/
@@ -16,11 +21,11 @@ open Set Filter Metric Matrix NormedSpace
 open scoped Topology Matrix.Norms.Operator Asymptotics
 
 
-abbrev Mat := Matrix (Fin 4) (Fin 4) ℝ
+
 abbrev Col := Fin 4 → ℝ
 
-def minus : Mat := !![0,0,0,0; -1,0,0,87; 0,1,13/2,97/2; 0,-1,-1/2,53/2]
-def plus : Mat := !![0,0,0,0; 1,0,0,-87; 0,1,-5/2,-81/2; 0,1,1/2,-49/2]
+
+
 def homogeneous (d : ℝ) (q : State) : Col := ![d,q.1,q.2.1,q.2.2]
 
 theorem matrices (q : State) :
@@ -30,9 +35,9 @@ theorem matrices (q : State) :
   constructor <;> funext i <;> fin_cases i <;>
     norm_num [Matrix.mulVec,dotProduct,Fin.sum_univ_four,minus,plus,homogeneous,fields] <;> ring
 
-def forward (r : ℝ) : Mat := exp (r • minus)
-def inverse (r : ℝ) : Mat := exp (r • -minus)
-def pulled (r : ℝ) : Mat := forward r * plus * inverse r
+
+
+
 
 theorem inverse_eq (r : ℝ) : inverse r = forward (-r) := by
   simp [inverse,forward]

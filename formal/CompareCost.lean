@@ -1,4 +1,9 @@
-import CompareLast
+module
+public import MCSSStatementBase
+
+public import CompareLast
+
+@[expose] public section
 
 /-! Uniform local bound and height formula with the energy of the
 scalar comparison on the same controls and times. -/
@@ -19,8 +24,8 @@ variable {m₀ m₁ m₂ Z Z₀ Z₁ Z₂ x₀ x₁ x₂ : ℝ}
 variable {R₀ C₀ : ℝ} {p : ℕ}
 variable {v : ℝ} {a' b' c' : State}
 
-abbrev Synchronized (w : Trip F C 0 b) (w' : Trip (shadow F) C 0 b') :=
-  Trip.Paired (fun q q' => q.1 = q'.1) w w'
+
+
 
 variable (J) in
 include J in

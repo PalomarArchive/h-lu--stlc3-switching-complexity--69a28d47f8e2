@@ -1,4 +1,9 @@
-import FourProfile
+module
+public import MCSSStatementBase
+
+public import FourProfile
+
+@[expose] public section
 
 /-! The same asymptotic error bound works simultaneously for all integer
 budgets. Rounding the number of turns and reserving four extra pieces

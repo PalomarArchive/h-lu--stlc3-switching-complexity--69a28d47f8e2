@@ -1,4 +1,9 @@
-import PaperBlendArc
+module
+public import MCSSStatementBase
+
+public import PaperBlendArc
+
+@[expose] public section
 
 /-! Zero-weight pieces have positive physical duration. In the
 centred chart they preserve the uncentred transverse coordinate. -/

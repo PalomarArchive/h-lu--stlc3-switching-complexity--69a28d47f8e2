@@ -1,4 +1,9 @@
-import PaperTaylor
+module
+public import MCSSStatementBase
+
+public import PaperTaylor
+
+@[expose] public section
 
 /-! Weighted dilation (σ,σ²,σ⁵) for the closing lemma.
 Analyticity is joint in σ and all three scaled state variables. -/

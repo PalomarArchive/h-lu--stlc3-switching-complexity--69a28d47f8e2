@@ -1,16 +1,21 @@
-import DyadicTable
-import Numeric372
-import Numeric580
-import Numeric1484
-import Numeric2316
-import Numeric5932
-import Numeric9268
-import Numeric20
-import Numeric32
-import Numeric200
-import Numeric314
-import Numeric2006
-import Numeric3136
+module
+public import MCSSStatementBase
+
+public import DyadicTable
+public import Numeric372
+public import Numeric580
+public import Numeric1484
+public import Numeric2316
+public import Numeric5932
+public import Numeric9268
+public import Numeric20
+public import Numeric32
+public import Numeric200
+public import Numeric314
+public import Numeric2006
+public import Numeric3136
+
+@[expose] public section
 
 /-! Decimal readouts for every prefix in verification/affine-samples.txt.
 A positive sign means negative height. Six decimal places are used for

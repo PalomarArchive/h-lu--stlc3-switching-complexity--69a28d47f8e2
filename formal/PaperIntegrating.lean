@@ -1,4 +1,9 @@
-import PaperPatch
+module
+public import MCSSStatementBase
+
+public import PaperPatch
+
+@[expose] public section
 
 /-! The integrating factor identity and its differentiated version,
 as used in the coarse and sharp local estimates. -/

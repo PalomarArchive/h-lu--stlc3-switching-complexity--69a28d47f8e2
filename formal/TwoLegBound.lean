@@ -1,4 +1,9 @@
-import TwoBand
+module
+public import MCSSStatementBase
+
+public import TwoBand
+
+@[expose] public section
 
 /-! One estimate valid for both alphabets. The integer power p = 2 or 4
 is one less than the local cost exponent j in the article. -/
@@ -12,18 +17,18 @@ variable {F G : Pair} {C D : Alphabet} {a b c : State} {u : ℝ}
 
 variable {k : ℕ}
 
-inductive Kind where
-  | ends
-  | interval
+
+
+
 
 namespace Kind
-def allows : Kind → Alphabet
-  | ends => End
-  | interval => PC
 
-def power : Kind → ℕ
-  | ends => 2
-  | interval => 4
+
+
+
+
+
+
 
 theorem pc (i : Kind) {u : ℝ} (hu : i.allows u) : PC u := by
   cases i

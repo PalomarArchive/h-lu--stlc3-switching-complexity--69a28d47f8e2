@@ -1,7 +1,12 @@
-import TwoAffine
-import TwoQuadratic
-import TwoFamily
-import TwoObstruction
+module
+public import MCSSStatementBase
+
+public import TwoAffine
+public import TwoQuadratic
+public import TwoFamily
+public import TwoObstruction
+
+@[expose] public section
 
 /-! The two independent lower bounds, in the original coordinates and clock. -/
 set_option autoImplicit false

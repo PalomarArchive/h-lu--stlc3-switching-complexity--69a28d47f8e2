@@ -1,4 +1,9 @@
-import FourCompress
+module
+public import MCSSStatementBase
+
+public import FourCompress
+
+@[expose] public section
 
 /-! The two separate estimates of (A.1), for raw lists and for lists
 counted only by changes of mode. -/

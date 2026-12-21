@@ -1,4 +1,9 @@
-import SharpBernoulli
+module
+public import MCSSStatementBase
+
+public import SharpBernoulli
+
+@[expose] public section
 
 /-! Uniform moment bounds in the normalized clock. Their slack tends to
 zero without any a priori bound on the switch count. -/

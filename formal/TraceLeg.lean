@@ -1,4 +1,9 @@
-import ActiveTrace
+module
+public import MCSSStatementBase
+
+public import ActiveTrace
+
+@[expose] public section
 
 /-! The variation of a primitive on any subinterval of a real leg
 is bounded by a multiple of the elapsed active time plus a nonnegative

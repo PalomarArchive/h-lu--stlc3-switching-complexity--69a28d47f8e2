@@ -1,4 +1,9 @@
-import MomentNecessary
+module
+public import MCSSStatementBase
+
+public import MomentNecessary
+
+@[expose] public section
 
 /-! Select a subsequence attaining the original limsup of normalized
 depth, then extract its limiting curve and active count. -/

@@ -1,4 +1,9 @@
-import ProfileQuad
+module
+public import MCSSStatementBase
+
+public import ProfileQuad
+
+@[expose] public section
 
 /-! The two inequalities on an arbitrary compact interval [a,b].
 The real number σ selects either sign of the derivative. -/

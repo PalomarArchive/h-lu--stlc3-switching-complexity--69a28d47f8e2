@@ -1,5 +1,10 @@
-import PhysicalModes
-import TwoMain
+module
+public import MCSSStatementBase
+
+public import PhysicalModes
+public import TwoMain
+
+@[expose] public section
 
 /-! The original two fixed fields and the family indexed by a constant
 weight in [0,1]. Each result is stated using lists of the corresponding
@@ -14,15 +19,15 @@ variable {ι : Type} {V : ι → State → State} {f : State → State}
 variable {F : Pair} {C : Alphabet} {a b c : State} {u v h d T : ℝ} {N : ℕ}
 variable {j j' : ι} {w w' : List (ι × ℝ)}
 
-structure Genuine (V : ι → State → State) [DecidableEq ι] : Prop where
-  analytic : ∀ j a, AnalyticAt ℝ (V j) a
-  unique : ∀ {w a b c}, Path V w a b → Path V w a c → b = c
-  count : ∀ T N, reach V T N = segments V T N
-  ball : ∀ T : ℝ, 0 < T → ∃ N : ℕ, ∃ r : ℝ, 0 < r ∧ euclidean r ⊆ segments V T N
-  missed : ∀ N, ∃ δ : ℝ, 0 < δ ∧ ∀ T : ℝ, 0 < T → T ≤ δ →
-    ∀ z : ℝ, z < 0 → (0,0,z) ∉ reach V T N
-  stlc : controllable V
-  negative : ¬ uniform V
+
+
+
+
+
+
+
+
+
 
 theorem blend_analytic (hF : ∀ j a, AnalyticAt ℝ (F j) a) (p : Weight) (a : State) :
     AnalyticAt ℝ (blend F p) a :=

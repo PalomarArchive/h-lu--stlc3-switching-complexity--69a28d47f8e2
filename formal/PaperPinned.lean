@@ -1,5 +1,10 @@
-import PaperRolle
-import AttainQuadratic
+module
+public import MCSSStatementBase
+
+public import PaperRolle
+public import AttainQuadratic
+
+@[expose] public section
 
 /-! Quadratic error for the zero-displacement construction of Section 3.
 Its integral price is six times the centered price in Section 5. -/

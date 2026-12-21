@@ -1,4 +1,9 @@
-import PaperDilation
+module
+public import MCSSStatementBase
+
+public import PaperDilation
+
+@[expose] public section
 
 /-! The analytic vertical component after scaling, including all
 positive integer exponents k ≥ 4. -/

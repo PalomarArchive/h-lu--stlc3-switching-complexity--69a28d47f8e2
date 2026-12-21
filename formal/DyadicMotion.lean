@@ -1,4 +1,9 @@
-import DyadicRows
+module
+public import MCSSStatementBase
+
+public import DyadicRows
+
+@[expose] public section
 
 /-! Distinguish translations of points (homogeneous coordinate one)
 from the motion of the Jacobian columns (homogeneous coordinate zero). -/

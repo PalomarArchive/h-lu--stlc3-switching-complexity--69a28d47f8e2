@@ -1,4 +1,9 @@
-import TwoLift
+module
+public import MCSSStatementBase
+
+public import TwoLift
+
+@[expose] public section
 
 /-! The three final controls are +, −, +. The parameters h and d set the
 two turning coordinates. The third duration fixes the final x exactly. -/

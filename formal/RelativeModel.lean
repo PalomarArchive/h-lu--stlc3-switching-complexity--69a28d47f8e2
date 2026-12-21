@@ -1,6 +1,11 @@
-import ActiveClock
-import CompareCost
-import SharpModels
+module
+public import MCSSStatementBase
+
+public import ActiveClock
+public import CompareCost
+public import SharpModels
+
+@[expose] public section
 
 /-! First-order control of vertical remainders on the graph. The extra
 fourth power covers the degree-six minus field in the polynomial chart

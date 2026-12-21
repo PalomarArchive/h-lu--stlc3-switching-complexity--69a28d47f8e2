@@ -1,4 +1,9 @@
-import SharpWindow
+module
+public import MCSSStatementBase
+
+public import SharpWindow
+
+@[expose] public section
 
 /-! Uniform in all nonnegative integer budgets, including the transition
 at the threshold. Infinite scaled budgets and the union of finite words

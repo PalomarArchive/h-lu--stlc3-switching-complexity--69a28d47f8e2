@@ -1,4 +1,9 @@
-import PaperTour
+module
+public import MCSSStatementBase
+
+public import PaperTour
+
+@[expose] public section
 
 /-! A fixed selection from actual interpolants. Subsequent limiting
 arguments are uniform over all valid choices of the shooting roots. -/

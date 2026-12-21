@@ -1,4 +1,9 @@
-import PaperArc
+module
+public import MCSSStatementBase
+
+public import PaperArc
+
+@[expose] public section
 
 /-! Exact joining of the two reference arcs. Strict monotonicity
 gives uniqueness, and equality of the heights gives a quantitative

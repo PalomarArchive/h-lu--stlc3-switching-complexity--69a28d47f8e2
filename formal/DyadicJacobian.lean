@@ -1,4 +1,9 @@
-import DyadicMotion
+module
+public import MCSSStatementBase
+
+public import DyadicMotion
+
+@[expose] public section
 
 /-! Column enclosures throughout the duration cube, followed by row
 enclosures for the residual of the fixed approximate inverse. -/

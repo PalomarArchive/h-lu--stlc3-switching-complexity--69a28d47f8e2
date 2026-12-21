@@ -1,9 +1,14 @@
-import SwitchFlows
-import Mathlib.Analysis.ODE.ExistUnique
-import Mathlib.Analysis.Calculus.Deriv.Inverse
-import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
-import Mathlib.Tactic.GCongr
-import Mathlib.Tactic.NormNum
+module
+public import MCSSStatementBase
+
+public import SwitchFlows
+public import Mathlib.Analysis.ODE.ExistUnique
+public import Mathlib.Analysis.Calculus.Deriv.Inverse
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+public import Mathlib.Tactic.GCongr
+public import Mathlib.Tactic.NormNum
+
+@[expose] public section
 
 /-! Two vector fields, two alphabets, and exact concatenations of classical solutions.
 A trip has a concrete curve on every leg. The empty trip is an internal identity only. -/
@@ -15,52 +20,52 @@ namespace Switching.Two
 open Set Metric Filter
 open scoped Topology
 
-abbrev Pair := Bool → State → State
-abbrev Alphabet := ℝ → Prop
-def End : Alphabet := fun u => u = -1 ∨ u = 1
-def PC : Alphabet := fun u => -1 ≤ u ∧ u ≤ 1
-def wt (u : ℝ) := (1+u)/2
-def act (F : Pair) (u : ℝ) (a : State) :=
-  (1-wt u) • F false a + wt u • F true a
 
-@[simp] theorem act_left (F : Pair) (a : State) : act F (-1) a = F false a := by
-  norm_num [act,wt]
 
-@[simp] theorem act_right (F : Pair) (a : State) : act F 1 a = F true a := by
-  norm_num [act,wt]
 
-theorem convex_segment (F : Pair) {p : ℝ} (hp : p ∈ Icc (0:ℝ) 1) :
-    PC (2*p-1) ∧ ∀ a, act F (2*p-1) a = (1-p) • F false a + p • F true a := by
-  obtain ⟨h1,h2⟩ := hp
-  exact ⟨⟨by linarith, by linarith⟩, fun a => by
-    rw [act, show wt (2*p-1) = p by unfold wt; ring]⟩
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 theorem end_pc {u : ℝ} (h : End u) : PC u := by
   rcases h with rfl|rfl <;> norm_num [PC]
 
-theorem wt_mem {u : ℝ} (h : PC u) : wt u ∈ Icc (0:ℝ) 1 := by
-  rcases h with ⟨h1,h2⟩
-  unfold wt
-  constructor <;> linarith
 
-structure Leg (F : Pair) (u : ℝ) (a b : State) where
-  h : ℝ
-  pos : 0 < h
-  g : ℝ → State
-  start : g 0 = a
-  finish : g h = b
-  cont : ContinuousOn g (Icc 0 h)
-  ode : ∀ s ∈ Ioo 0 h, HasDerivAt g (act F u (g s)) s
 
-inductive Trip (F : Pair) (C : Alphabet) : State → State → Type
-  | nil (a : State) : Trip F C a a
-  | cons {a b c : State} {u : ℝ} (allowed : C u) (leg : Leg F u a b)
-     (tail : Trip F C b c) : Trip F C a c
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 variable {F G : Pair} {C D : Alphabet} {a b c : State} {u : ℝ}
 
-def Leg.On (s : Leg F u a b) (P : State → Prop) : Prop :=
-  ∀ t ∈ Icc 0 s.h, P (s.g t)
+
+
 
 theorem Leg.On.left {s : Leg F u a b} {P : State → Prop} (h : s.On P) : P a :=
   s.start ▸ h 0 ⟨le_rfl,s.pos.le⟩
@@ -69,26 +74,26 @@ theorem Leg.On.right {s : Leg F u a b} {P : State → Prop} (h : s.On P) : P b :
   s.finish ▸ h s.h ⟨s.pos.le,le_rfl⟩
 
 namespace Trip
-def time : {a b : State} → Trip F C a b → ℝ
-  | _, _, .nil _ => 0
-  | _, _, .cons _ s w => s.h + w.time
 
-def len : {a b : State} → Trip F C a b → ℕ
-  | _, _, .nil _ => 0
-  | _, _, .cons _ _ w => w.len + 1
 
-def labels : {a b : State} → Trip F C a b → List ℝ
-  | _, _, .nil _ => []
-  | _, _, .cons (u := u) _ _ w => u :: w.labels
+
+
+
+
+
+
+
+
+
 
 theorem labels_length (w : Trip F C a b) : w.labels.length = w.len := by
   induction w with
   | nil => rfl
   | cons _ _ _ ih => simp [labels,len,ih]
 
-def On : {a b : State} → Trip F C a b → (State → Prop) → Prop
-  | _, _, .nil a, P => P a
-  | _, _, .cons _ s w, P => s.On P ∧ w.On P
+
+
+
 
 theorem On.left {w : Trip F C a b} {P : State → Prop} (h : w.On P) : P a := by
   cases w with
@@ -156,17 +161,17 @@ def castAlphabet (h : ∀ {u}, C u → D u) : {a b : State} → Trip F C a b →
 
 end Trip
 
-def reach (F : Pair) (C : Alphabet) (T : ℝ) (N : ℕ) : Set State :=
-  {b | ∃ w : Trip F C 0 b, 0 < w.len ∧ w.len ≤ N+1 ∧ w.time < T}
 
-def STLC (F : Pair) (C : Alphabet) :=
-  ∀ T : ℝ, 0 < T → (0 : State) ∈ interior (⋃ N : ℕ, reach F C T N)
 
-def UniformBound (F : Pair) (C : Alphabet) :=
-  ∃ N : ℕ, ∀ T : ℝ, 0 < T → (0 : State) ∈ interior (reach F C T N)
 
-def Blocked (F : Pair) (C : Alphabet) :=
-  ∀ N : ℕ, ∃ δ : ℝ, 0 < δ ∧ ∀ z : ℝ, z < 0 → (0,0,z) ∉ reach F C δ N
+
+
+
+
+
+
+
+
 
 theorem reach_mono (h : ∀ {u}, C u → D u) {T : ℝ} {N : ℕ} :
     reach F C T N ⊆ reach F D T N := by

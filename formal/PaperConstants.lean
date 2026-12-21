@@ -1,6 +1,11 @@
-import PaperLaw
-import PaperFamily
-import PaperQuadData
+module
+public import MCSSStatementBase
+
+public import PaperLaw
+public import PaperFamily
+public import PaperQuadData
+
+@[expose] public section
 
 /-! Numerical simplifications shared by the different recovery proofs. -/
 set_option autoImplicit false

@@ -1,4 +1,9 @@
-import PaperPCModel
+module
+public import MCSSStatementBase
+
+public import PaperPCModel
+
+@[expose] public section
 
 /-! Two-sided integration errors for one leg. -/
 set_option autoImplicit false

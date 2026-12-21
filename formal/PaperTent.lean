@@ -1,5 +1,10 @@
-import PaperJoin
-import DensityTent
+module
+public import MCSSStatementBase
+
+public import PaperJoin
+public import DensityTent
+
+@[expose] public section
 
 /-! Uniform convergence to the triangular function, on the full
 two-valued graph at the joining time. -/

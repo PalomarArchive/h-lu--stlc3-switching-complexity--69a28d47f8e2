@@ -1,5 +1,10 @@
-import FourRank
-import FourSquare
+module
+public import MCSSStatementBase
+
+public import FourRank
+public import FourSquare
+
+@[expose] public section
 
 /-! The square comparison with the first duration and the first
 horizontal speed as independent variations. -/

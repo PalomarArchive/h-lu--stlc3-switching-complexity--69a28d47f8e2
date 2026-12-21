@@ -1,6 +1,11 @@
-import AnalyticDivision
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Ring
+module
+public import MCSSStatementBase
+
+public import AnalyticDivision
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /-! Convergence and evaluation of the divided series. -/
 set_option autoImplicit false

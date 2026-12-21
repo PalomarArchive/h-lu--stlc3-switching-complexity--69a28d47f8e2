@@ -1,4 +1,9 @@
-import PhysicalSegment
+module
+public import MCSSStatementBase
+
+public import PhysicalSegment
+
+@[expose] public section
 
 /-! Finite lists of physical controls and positive durations. The
 two budget conventions below count cuts and actual control changes.
@@ -13,24 +18,24 @@ variable {ι : Type} {V : ι → State → State} {f : State → State}
 variable {F : Pair} {C : Alphabet} {a b c : State} {u v h d T : ℝ} {N : ℕ}
 variable {j j' : ι} {w w' : List (ι × ℝ)}
 
-def duration : List (ι × ℝ) → ℝ
-  | [] => 0
-  | (_,d) :: w => d+duration w
 
-def Path (V : ι → State → State) : List (ι × ℝ) → State → State → Prop
-  | [], a, b => a = b
-  | (j,d) :: w, a, b => ∃ c, Segment (V j) d a c ∧ Path V w c b
 
-def segments (V : ι → State → State) (T : ℝ) (N : ℕ) : Set State :=
-  {b | ∃ w, w ≠ [] ∧ w.length ≤ N+1 ∧ duration w < T ∧ Path V w 0 b}
 
-def all (V : ι → State → State) (T : ℝ) := ⋃ N : ℕ, segments V T N
 
-def controllable (V : ι → State → State) :=
-  ∀ T, 0 < T → (0 : State) ∈ interior (all V T)
 
-def uniform (V : ι → State → State) :=
-  ∃ N, ∀ T, 0 < T → (0 : State) ∈ interior (segments V T N)
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 theorem Path.positive (hw : Path V w a b) : ∀ p ∈ w, 0 < p.2 := by
   induction w generalizing a with
@@ -71,13 +76,13 @@ theorem duration_append (w w' : List (ι × ℝ)) :
 
 variable [DecidableEq ι]
 
-def changes : List (ι × ℝ) → ℕ
-  | [] => 0
-  | [_] => 0
-  | (j,_) :: (j',d) :: w => (if j = j' then 0 else 1)+changes ((j',d)::w)
 
-def reach (V : ι → State → State) (T : ℝ) (N : ℕ) : Set State :=
-  {b | ∃ w, w ≠ [] ∧ changes w ≤ N ∧ duration w < T ∧ Path V w 0 b}
+
+
+
+
+
+
 
 theorem changes_le (w : List (ι × ℝ)) (hne : w ≠ []) :
     changes w+1 ≤ w.length := by

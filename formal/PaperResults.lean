@@ -1,4 +1,9 @@
-import PaperConstants
+module
+public import MCSSStatementBase
+
+public import PaperConstants
+
+@[expose] public section
 
 /-! A second derivation of the sharp table. All normal coordinates
 here are the actual analytic coordinates given in the paper. -/

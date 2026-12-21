@@ -1,4 +1,9 @@
-import DensityRealization
+module
+public import MCSSStatementBase
+
+public import DensityRealization
+
+@[expose] public section
 
 /-! Strictly positive approximating densities of the paper. -/
 set_option autoImplicit false

@@ -1,0 +1,47 @@
+version: "v0.4"
+project:
+  name: "Sharp Switching Counts for Small-Time Local Controllability in Dimension Three"
+  description: >-
+    For a fixed family of two affine vector fields in dimension three, small-time
+    local controllability need not admit a time-independent bound on the number
+    of switches. The formalization proves matching switching-count asymptotics
+    in the affine and quadratic examples, with exponent minus two for switching
+    only between the given fields and minus one-half for piecewise-constant
+    convex mixtures, including the leading constants. It proves the companion
+    bounds on reachable neighborhoods and the dimension-one and dimension-two
+    uniform switching bound used in the paper. The result covers both numbered
+    theorems, four numbered lemmas, Corollary 6.1 and Proposition C.1.
+  authors: ["Haibo Lu"]
+  responsible_maintainers: ["Haibo Lu"]
+  license: "Apache-2.0"
+classification:
+  arxiv: ["math.OC", "math.DS"]
+  msc2020: ["93B05", "93C10"]
+sources:
+  - title: "Sharp Switching Counts for Small-Time Local Controllability in Dimension Three"
+    type: paper
+    authors: ["Haibo Lu"]
+    id: "10.5281/zenodo.25480304"
+    location: "https://doi.org/10.5281/zenodo.25480304"
+    relationship: formalizes
+    note: "Theorems 1.1 and 1.2; Lemmas 2.1, 2.2, 4.1, and 4.2; Corollary 6.1; Proposition C.1."
+  - title: "Is it possible to recognize local controllability in a finite number of differentiations?"
+    type: book
+    authors: ["Andrei Agrachev"]
+    location: "https://doi.org/10.1007/978-1-4471-0807-8_4"
+    relationship: background
+automation:
+  methods:
+    - method: agent
+      framework: "OpenAI Codex"
+      models: ["GPT-6.3 Astra"]
+      tool_setup: "Lean 4.36.0, pinned Mathlib, independent statement comparison, clean build, Lean kernel and Nanoda replay."
+  notes: "AI tools assisted the mathematical argument, formalization, independent reconstruction, and revision. The 19-page paper and its statement alignment are identified in the crosswalk."
+status:
+  scope: "Eight numbered results split into 22 paper declarations; two separately checked helper facts."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+review:
+  status: "independently rebuilt and checked by Lean and Nanoda"
+  notes: "For the original source audit and correspondence see the repository README. The same paper-level statements were checked on the restructured candidate. No external peer review is claimed."

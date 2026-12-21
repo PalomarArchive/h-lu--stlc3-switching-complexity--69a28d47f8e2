@@ -1,4 +1,9 @@
-import ClockError
+module
+public import MCSSStatementBase
+
+public import ClockError
+
+@[expose] public section
 
 /-! The positive clock theorem for a *local* analytic change of
 coordinates. Continuous extensions agree exactly on a ball near zero.

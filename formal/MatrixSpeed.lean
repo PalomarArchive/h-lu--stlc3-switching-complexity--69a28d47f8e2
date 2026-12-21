@@ -1,4 +1,9 @@
-import MatrixScale
+module
+public import MCSSStatementBase
+
+public import MatrixScale
+
+@[expose] public section
 
 /-! Removal of the common zero in g(x,ψ(x))/ψ'(x). The numerator
 and denominator need not be polynomial. -/
@@ -13,7 +18,7 @@ variable {A B : Plane → ℝ} {r η l : ℝ} {p : Plane} {u v : ℝ → ℝ}
 
 variable {a b c d ν ν₁ : ℝ}
 
-def cancelRatio (u v : ℝ → ℝ) (x : ℝ) := dslope u 0 x / dslope v 0 x
+
 
 theorem drop_zero (h : Expansion 0 id 3 u (fun x => a*x+b*x^2)) :
     Expansion 0 id 2 (dslope u 0) (fun x => a+b*x) := by
@@ -28,13 +33,13 @@ theorem drop_zero (h : Expansion 0 id 3 u (fun x => a*x+b*x^2)) :
   rw [hd,hh,id_eq]
   ring
 
-structure Speed (u v : ℝ → ℝ) (ν ν₁ : ℝ) : Prop where
-  analytic : AnalyticAt ℝ (cancelRatio u v) 0
-  expansion : Expansion 0 id 2 (cancelRatio u v) (fun x => ν+ν₁*x)
-  at_zero : cancelRatio u v 0 = ν
-  derivative : HasDerivAt (cancelRatio u v) ν₁ 0
-  equation : ∀ᶠ x in 𝓝 (0:ℝ), u x = cancelRatio u v x * v x
-  removable : ∀ᶠ x in 𝓝[≠] (0:ℝ), v x ≠ 0 ∧ cancelRatio u v x = u x / v x
+
+
+
+
+
+
+
 
 theorem speed_of_jet (hu : Expansion 0 id 3 u (fun x => a*x+b*x^2))
     (hv : Expansion 0 id 3 v (fun x => c*x+d*x^2))

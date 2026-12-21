@@ -1,4 +1,9 @@
-import DensityRecord
+module
+public import MCSSStatementBase
+
+public import DensityRecord
+
+@[expose] public section
 
 /-! Project out the bookkeeping coordinate. The words below have the
 actual scalar initial and terminal value e=0 on the horizontal axis.

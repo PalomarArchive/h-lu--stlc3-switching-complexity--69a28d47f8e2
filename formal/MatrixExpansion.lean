@@ -1,8 +1,13 @@
-import MatrixLevel
-import MatrixGradeJ
-import MatrixGradeX
-import MatrixGradeY
-import MatrixGradeZ
+module
+public import MCSSStatementBase
+
+public import MatrixLevel
+public import MatrixGradeJ
+public import MatrixGradeX
+public import MatrixGradeY
+public import MatrixGradeZ
+
+@[expose] public section
 
 /-! A divisibility statement for analytic germs, with an arbitrary
 real parameter and other variables allowed. This is stronger than an
@@ -17,8 +22,8 @@ open scoped Topology Matrix.Norms.Operator Asymptotics
 variable {E : Type} [NormedAddCommGroup E] [NormedSpace ℝ E]
   {u v a b c p s g j : E → ℝ} {q : E} {m n : ℕ}
 
-def Expansion (q : E) (u : E → ℝ) (n : ℕ) (a b : E → ℝ) : Prop :=
-  ∃ t : E → ℝ, AnalyticAt ℝ t q ∧ ∀ᶠ x in 𝓝 q, a x = b x + (u x)^n*t x
+
+
 
 namespace Expansion
 

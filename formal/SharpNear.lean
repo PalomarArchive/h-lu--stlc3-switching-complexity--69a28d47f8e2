@@ -1,4 +1,9 @@
-import SharpFar
+module
+public import MCSSStatementBase
+
+public import SharpFar
+
+@[expose] public section
 
 /-! Correct active weight p⁵ on a fast interval leg. Durations below L^k
 are allowed a separately summable error. -/

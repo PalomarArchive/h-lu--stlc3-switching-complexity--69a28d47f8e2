@@ -1,4 +1,9 @@
-import RelativePoint
+module
+public import MCSSStatementBase
+
+public import RelativePoint
+
+@[expose] public section
 
 /-! Bounds in terms of the true maximum and the actual transverse
 energy. For short words the constants are uniform in the number of legs. -/

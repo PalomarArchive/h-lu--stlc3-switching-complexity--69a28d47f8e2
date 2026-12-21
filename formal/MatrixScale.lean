@@ -1,4 +1,9 @@
-import MatrixChange
+module
+public import MCSSStatementBase
+
+public import MatrixChange
+
+@[expose] public section
 
 /-! Surface rates after implicit inversion of the first coordinate
 and division by the physical clock. -/

@@ -1,4 +1,9 @@
-import FourGroupEquality
+module
+public import MCSSStatementBase
+
+public import FourGroupEquality
+
+@[expose] public section
 
 /-! One sign change forces a tent. This supplies the gain in the
 converse direction of the characterization of maximizing words. -/

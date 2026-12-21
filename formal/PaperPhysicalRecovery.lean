@@ -1,4 +1,9 @@
-import PaperFixedTail
+module
+public import MCSSStatementBase
+
+public import PaperFixedTail
+
+@[expose] public section
 
 /-! A common list of physical controls for all targets and all budgets
 above a strict threshold. The binary and interval types remain separate. -/

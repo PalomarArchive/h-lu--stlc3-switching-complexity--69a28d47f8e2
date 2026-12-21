@@ -1,4 +1,9 @@
-import FourCorrect
+module
+public import MCSSStatementBase
+
+public import FourCorrect
+
+@[expose] public section
 
 /-! The clipped profile is continuous even at zero budget. -/
 set_option autoImplicit false

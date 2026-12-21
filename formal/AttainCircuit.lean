@@ -1,4 +1,9 @@
-import AttainJoin
+module
+public import MCSSStatementBase
+
+public import AttainJoin
+
+@[expose] public section
 
 /-! Genuine words from the origin to the exact vertical axis. The number
 counts legs here, so the bound will also apply to switches. -/

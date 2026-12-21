@@ -1,4 +1,9 @@
-import PhysicalWords
+module
+public import MCSSStatementBase
+
+public import PhysicalWords
+
+@[expose] public section
 
 /-! Grouping all occurrences of each constant vector field. The
 construction preserves strict positivity of retained durations. -/

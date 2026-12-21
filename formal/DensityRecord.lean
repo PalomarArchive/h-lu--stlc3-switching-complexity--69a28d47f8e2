@@ -1,5 +1,10 @@
-import DensityLimit
-import CompareShape
+module
+public import MCSSStatementBase
+
+public import DensityLimit
+public import CompareShape
+
+@[expose] public section
 
 /-! The scalar equation evaluated at vertical coordinate zero. An extra
 coordinate integrates p(e² − D x^(2k)). It has no influence on x or e

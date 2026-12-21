@@ -1,4 +1,9 @@
-import AttainSpeed
+module
+public import MCSSStatementBase
+
+public import AttainSpeed
+
+@[expose] public section
 
 /-! Uniform horizontal error along all trials, before shooting. -/
 set_option autoImplicit false

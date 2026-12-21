@@ -1,4 +1,9 @@
-import SharpCompact
+module
+public import MCSSStatementBase
+
+public import SharpCompact
+
+@[expose] public section
 
 /-! An approximate square of the horizontal excursion, in the new clock.
 The estimates work across inactive arcs as well as active ones. -/

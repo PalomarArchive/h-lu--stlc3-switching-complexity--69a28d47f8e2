@@ -1,4 +1,9 @@
-import PaperSelection
+module
+public import MCSSStatementBase
+
+public import PaperSelection
+
+@[expose] public section
 
 /-! Apply the sharp signed profile inequalities to the exact
 integrating factor on a whole active piece or any internal interval. -/

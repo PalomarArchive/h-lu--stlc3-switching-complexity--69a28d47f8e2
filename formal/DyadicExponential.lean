@@ -1,4 +1,9 @@
-import DyadicAction
+module
+public import MCSSStatementBase
+
+public import DyadicAction
+
+@[expose] public section
 
 /-! Enclosure for the action of a matrix exponential. The second
 component of the recurrence contains the last retained Taylor term.

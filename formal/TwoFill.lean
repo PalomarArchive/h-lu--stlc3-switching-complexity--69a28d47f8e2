@@ -1,5 +1,10 @@
-import TwoBracket
-import TwoMiranda
+module
+public import MCSSStatementBase
+
+public import TwoBracket
+public import TwoMiranda
+
+@[expose] public section
 
 /-! Simultaneous correction of both transverse coordinates, with a single
 segment budget for every point of the target ball. -/

@@ -1,5 +1,10 @@
-import PaperPinnedMesh
-import PaperPhysicalRecovery
+module
+public import MCSSStatementBase
+
+public import PaperPinnedMesh
+public import PaperPhysicalRecovery
+
+@[expose] public section
 
 /-! Equal reference steps on each arc in Section 3. These two
 constructions put the auxiliary comparison exactly on ψ at each node. -/

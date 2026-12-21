@@ -1,5 +1,10 @@
-import FourRank
-import FourRatioWitness
+module
+public import MCSSStatementBase
+
+public import FourRank
+public import FourRatioWitness
+
+@[expose] public section
 
 /-! At every budget at least three we use an optimal normalized word.
 The unperturbed duration coordinate is total time, so its derivative

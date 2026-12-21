@@ -1,5 +1,10 @@
-import PaperTraceBridge
-import PaperLocalBound
+module
+public import MCSSStatementBase
+
+public import PaperTraceBridge
+public import PaperLocalBound
+
+@[expose] public section
 
 /-! A single subsequence for all the scalar limits, sharp moment
 inequalities, active count and scalar cost. -/

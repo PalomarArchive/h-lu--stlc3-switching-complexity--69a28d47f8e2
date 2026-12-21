@@ -1,4 +1,9 @@
-import DensityEstimate
+module
+public import MCSSStatementBase
+
+public import DensityEstimate
+
+@[expose] public section
 
 /-! The total time tends to the prescribed time and the normalized
 integrals attain their optimal values individually. -/

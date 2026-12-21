@@ -1,4 +1,9 @@
-import AttainTube
+module
+public import MCSSStatementBase
+
+public import AttainTube
+
+@[expose] public section
 
 /-! A common parameterization of a straight rising leg and the symmetric
 three-arc endpoint cell by their average velocity. -/

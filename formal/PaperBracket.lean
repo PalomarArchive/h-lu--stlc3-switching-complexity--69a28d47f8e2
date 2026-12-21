@@ -1,4 +1,9 @@
-import PaperDisparity
+module
+public import MCSSStatementBase
+
+public import PaperDisparity
+
+@[expose] public section
 
 /-! The endpoint residual changes sign strictly. Its first order term
 also centres the linear profile for any choice of an interior root. -/

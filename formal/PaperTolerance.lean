@@ -1,4 +1,9 @@
-import PaperScore
+module
+public import MCSSStatementBase
+
+public import PaperScore
+
+@[expose] public section
 
 /-! A common tolerance for the time, moment and energy errors in
 one cell. The same argument covers the two alphabets. -/

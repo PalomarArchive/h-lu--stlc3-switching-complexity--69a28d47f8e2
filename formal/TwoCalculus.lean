@@ -1,4 +1,9 @@
-import TwoFlows
+module
+public import MCSSStatementBase
+
+public import TwoFlows
+
+@[expose] public section
 
 /-! Scalar mean-value estimates, compactness along a trip, and a uniform first exit bound. -/
 set_option autoImplicit false

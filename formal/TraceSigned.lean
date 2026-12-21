@@ -1,4 +1,9 @@
-import TraceLimit
+module
+public import MCSSStatementBase
+
+public import TraceLimit
+
+@[expose] public section
 
 /-! The sign lost by taking the square root of the scaled transverse
 coordinate is negligible, uniformly on the whole active trace. -/

@@ -1,4 +1,9 @@
-import TwoClock
+module
+public import MCSSStatementBase
+
+public import TwoClock
+
+@[expose] public section
 
 /-! A local flow chosen for each *constant* amplitude, with one uniform small box.
 We only need joint continuity in duration and initial state for a fixed amplitude. -/

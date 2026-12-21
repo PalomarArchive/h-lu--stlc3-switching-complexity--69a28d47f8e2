@@ -1,11 +1,16 @@
-import GraphSolution
+module
+public import MCSSStatementBase
+
+public import GraphSolution
+
+@[expose] public section
 
 /-! Weighted agreement in the graph coordinates of the appendix. -/
 set_option autoImplicit false
 set_option maxHeartbeats 2000000
 noncomputable section
 namespace Switching.Two.Affine.Graph
-open Set Metric Filter Flow
+open Set Metric Filter _root_.Switching.Two.Affine.Flow
 open scoped Topology Asymptotics
 variable {p : Plane} {q : State} {r s t η x e w z K M A R : ℝ}
 

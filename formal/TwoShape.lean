@@ -1,4 +1,9 @@
-import TwoLocal
+module
+public import MCSSStatementBase
+
+public import TwoLocal
+
+@[expose] public section
 
 /-! Quantitative local hypotheses for a two-field system in coordinates (x,e,w).
 Here u=2p-1 is the velocity in the new clock, and v is the velocity (in that
@@ -14,27 +19,27 @@ variable {F G : Pair} {C D : Alphabet} {a b c : State} {u : ℝ}
 
 variable {k : ℕ} {r M : ℝ}
 
-structure Shape (F : Pair) (k : ℕ) where
-  order : 4 ≤ k
-  smooth : ∀ i, ContDiffAt ℝ 1 (F i) 0
-  r : ℝ
-  pos : 0 < r
-  M : ℝ
-  big : 100 ≤ M
-  B : ℝ → ℝ
-  v : ℝ → ℝ
-  localB : ∀ x, |x| ≤ r → ContinuousAt B x ∧ B x ∈ Icc (1:ℝ) 3
-  localv : ∀ x, |x| ≤ r → ContinuousAt v x ∧ v x ∈ Icc (1/4:ℝ) (3/4)
-  slope : ∀ x y, |x| ≤ r → |y| ≤ r →
-    |x-y|/100 ≤ |v x-v y| ∧ |v x-v y| ≤ 10*|x-y|
-  dx : ∀ u, PC u → ∀ q, ‖q‖ ≤ r → (act F u q).1 = u
-  horiz : ∀ u, PC u → ∀ q, ‖q‖ ≤ r →
-    |(act F u q).2.1 - q.1*B q.1*(v q.1-u)| ≤ M*(|q.2.1| + |q.2.2|)
-  low : ∀ u, PC u → ∀ q, ‖q‖ ≤ r →
-    wt u*q.2.1^2/8 - M*(|q.1|^(2*k) + |q.2.2|) ≤ (act F u q).2.2
-  high : ∀ u, PC u → ∀ q, ‖q‖ ≤ r →
-    (act F u q).2.2 ≤ wt u*(M*q.2.1^2 - |q.1|^(2*k)/8) +
-      M*(|q.1|^(2*k+1) + |q.2.1|^(k+1) + |q.2.2|)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 def Slice (F : Pair) (k : ℕ) (M x e : ℝ) : Prop :=
   -M*|x|^(2*k) ≤ (F false (x,e,0)).2.2 ∧

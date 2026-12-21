@@ -1,5 +1,10 @@
-import TwoShear
-import TwoRoom
+module
+public import MCSSStatementBase
+
+public import TwoShear
+public import TwoRoom
+
+@[expose] public section
 
 /-! For every factor ρ > 1 both clock transfers work on a sufficiently
 short word. The shear has first derivative the identity at the origin. -/

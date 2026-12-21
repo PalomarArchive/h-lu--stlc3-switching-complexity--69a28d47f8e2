@@ -1,5 +1,10 @@
-import MomentLocal
-import PeakCompare
+module
+public import MCSSStatementBase
+
+public import MomentLocal
+public import PeakCompare
+
+@[expose] public section
 
 /-! Balance along sequences of returns, with the actual active count
 and the scalar comparison on each word. -/
@@ -16,8 +21,8 @@ variable {F G : Pair} {k n : ℕ} {i : Kind} {J : Shape F k} {A : Jet J}
 
 namespace NegativeWords
 
-def countScale (S : NegativeWords F i) (k : ℕ) (n : ℕ) :=
-  ((S.trip n).liveCount:ℝ)*(S.L n)^(gamma k i)
+
+
 def depthScale (S : NegativeWords F i) (k : ℕ) (n : ℕ) := -S.z n/(S.L n)^(2*k+1)
 def energyScale (S : NegativeWords F i) (k : ℕ) (E : ℕ → ℝ) (n : ℕ) :=
   E n/(S.L n)^(2*k+1)

@@ -1,4 +1,9 @@
-import PaperDiscardArc
+module
+public import MCSSStatementBase
+
+public import PaperDiscardArc
+
+@[expose] public section
 
 /-! Hölder on a list of whole pieces. Zero-weight pieces contribute
 neither to the sum nor to the count. -/

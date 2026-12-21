@@ -1,4 +1,9 @@
-import PaperCanonicalScale
+module
+public import MCSSStatementBase
+
+public import PaperCanonicalScale
+
+@[expose] public section
 
 /-! Scale the three states and the durations back to the uncentered
 normal form, preserving both cuts and strict positivity. -/

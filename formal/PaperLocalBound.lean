@@ -1,4 +1,9 @@
-import PaperRetainedMass
+module
+public import MCSSStatementBase
+
+public import PaperRetainedMass
+
+@[expose] public section
 
 /-! The finite scalar inequality just before taking the lower limit.
 All counts here are before selecting whole pieces. -/

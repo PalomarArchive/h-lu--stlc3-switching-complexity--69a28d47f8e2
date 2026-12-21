@@ -1,5 +1,10 @@
-import PaperSimpleLaw
-import TwoMain
+module
+public import MCSSStatementBase
+
+public import PaperSimpleLaw
+public import TwoMain
+
+@[expose] public section
 
 /-! Coarse obstruction from the active-piece inequality alone.
 No sharp limiting curve or sharp grid recovery is required. -/

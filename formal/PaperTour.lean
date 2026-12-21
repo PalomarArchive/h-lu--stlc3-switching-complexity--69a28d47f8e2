@@ -1,4 +1,9 @@
-import PaperFall
+module
+public import MCSSStatementBase
+
+public import PaperFall
+
+@[expose] public section
 
 /-! Assemble both reference arcs and the intervening downward leg.
 The expected duration after returning to the axis is twice the active

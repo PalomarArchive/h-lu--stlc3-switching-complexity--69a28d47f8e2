@@ -1,4 +1,9 @@
-import SharpTest
+module
+public import MCSSStatementBase
+
+public import SharpTest
+
+@[expose] public section
 
 /-! Active-time trace of a finite word. A zero-weight leg occupies one
 active time, with both end values and every intermediate state retained. -/

@@ -1,4 +1,9 @@
-import AttainFill
+module
+public import MCSSStatementBase
+
+public import AttainFill
+
+@[expose] public section
 
 /-! Two-sided sharp bounds. The minimum is over integer switch budgets
 with a genuine neighborhood in the reachable set. -/

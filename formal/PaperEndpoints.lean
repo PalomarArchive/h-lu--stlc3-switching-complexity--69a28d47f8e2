@@ -1,4 +1,9 @@
-import PaperEndArc
+module
+public import MCSSStatementBase
+
+public import PaperEndArc
+
+@[expose] public section
 
 /-! The literal two-arc construction for endpoint controls before
 merging adjacent falls. -/

@@ -1,4 +1,9 @@
-import CertificateCube
+module
+public import MCSSStatementBase
+
+public import CertificateCube
+
+@[expose] public section
 
 /-! The literal maximum of the three row sums in the reproduction
 page. Each entry has its own supremum on the closed cube. -/

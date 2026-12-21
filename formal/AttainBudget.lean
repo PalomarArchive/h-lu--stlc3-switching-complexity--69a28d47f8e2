@@ -1,4 +1,9 @@
-import AttainVertical
+module
+public import MCSSStatementBase
+
+public import AttainVertical
+
+@[expose] public section
 
 /-! Additive accounting for a constant-density mesh. The potential
 difference is included in the increment. An interior node incurs no

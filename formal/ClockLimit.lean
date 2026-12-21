@@ -1,4 +1,9 @@
-import ClockReturn
+module
+public import MCSSStatementBase
+
+public import ClockReturn
+
+@[expose] public section
 
 /-! Original-coordinate endpoints for every prescribed integral price.
 No compactification of the alphabet or of the set of words is used. -/

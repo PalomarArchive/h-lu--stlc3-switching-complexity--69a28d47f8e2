@@ -1,4 +1,9 @@
-import SharpPrimitive
+module
+public import MCSSStatementBase
+
+public import SharpPrimitive
+
+@[expose] public section
 
 /-! Quantitative occupation estimate at the actual maximum. The test is
 evaluated on |x|/L, not on an assumed limit of a family of curves. -/

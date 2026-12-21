@@ -1,5 +1,10 @@
-import PaperLimitEndpoint
-import PhysicalSchedule
+module
+public import MCSSStatementBase
+
+public import PaperLimitEndpoint
+public import PhysicalSchedule
+
+@[expose] public section
 
 /-! Joint endpoint with scale and initial perturbation. The three
 duration coordinates are recorded on the actual word. -/

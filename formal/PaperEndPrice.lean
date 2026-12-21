@@ -1,4 +1,9 @@
-import PaperEndCell
+module
+public import MCSSStatementBase
+
+public import PaperEndCell
+
+@[expose] public section
 
 /-! The clock and both integrals of an endpoint triple are those of
 its middle leg. The linear profile has the exact coefficient 1/12. -/

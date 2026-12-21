@@ -1,4 +1,9 @@
-import PaperSampleResults
+module
+public import MCSSStatementBase
+
+public import PaperSampleResults
+
+@[expose] public section
 
 /-! Recover the starting coordinates of the final three pieces,
 keeping the first-order asymptotic of the available depth. -/

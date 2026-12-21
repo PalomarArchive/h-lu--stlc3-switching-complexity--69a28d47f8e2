@@ -1,4 +1,9 @@
-import FourRatioUpper
+module
+public import MCSSStatementBase
+
+public import FourRatioUpper
+
+@[expose] public section
 
 /-! Attainment at duration one. The two sides of the tent may have
 different mesh sizes. They are balanced in the even case. -/

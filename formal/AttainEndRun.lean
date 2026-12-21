@@ -1,4 +1,9 @@
-import AttainResidual
+module
+public import MCSSStatementBase
+
+public import AttainResidual
+
+@[expose] public section
 
 /-! A symmetric cell consists of three genuine positive-duration legs.
 Its middle leg is the only one seen by the active integral. -/

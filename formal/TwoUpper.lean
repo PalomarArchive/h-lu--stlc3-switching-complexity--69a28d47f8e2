@@ -1,5 +1,10 @@
-import TwoFill
-import SwitchGeometry
+module
+public import MCSSStatementBase
+
+public import TwoFill
+public import SwitchGeometry
+
+@[expose] public section
 
 /-! Transfer to the original clock and the Euclidean metric. The budget
 is selected before the target point. Every witness uses a nonempty word. -/
@@ -66,7 +71,7 @@ theorem Chart.sufficient (H : Chart F G) (J : Shape G k) (i : Kind) :
     obtain ⟨v,hv,hvt⟩ := hreal i.pc w (by linarith)
     exact ⟨v,by omega,by omega,by linarith⟩
 
-def allReach (F : Pair) (C : Alphabet) (T : ℝ) := ⋃ N : ℕ, reach F C T N
+
 
 theorem reach_time {S T : ℝ} (h : S ≤ T) (N : ℕ) :
     reach F C S N ⊆ reach F C T N := by

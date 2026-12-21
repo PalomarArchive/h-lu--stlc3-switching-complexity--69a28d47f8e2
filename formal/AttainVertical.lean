@@ -1,4 +1,9 @@
-import AttainMoment
+module
+public import MCSSStatementBase
+
+public import AttainMoment
+
+@[expose] public section
 
 /-! Each cell stays in the regime of the vertical expansion and in the
 region where adjacent equal arcs may be joined. -/

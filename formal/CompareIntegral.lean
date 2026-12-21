@@ -1,4 +1,9 @@
-import CompareTube
+module
+public import MCSSStatementBase
+
+public import CompareTube
+
+@[expose] public section
 
 /-! Active integrals are stable on synchronized words. The horizontal
 moments agree exactly and the energies use different arguments. -/

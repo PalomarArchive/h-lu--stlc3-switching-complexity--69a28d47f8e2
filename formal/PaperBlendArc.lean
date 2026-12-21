@@ -1,4 +1,9 @@
-import PaperChain
+module
+public import MCSSStatementBase
+
+public import PaperChain
+
+@[expose] public section
 
 /-! Constant-amplitude interpolation on a single signed arc. -/
 set_option autoImplicit false

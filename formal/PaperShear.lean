@@ -1,5 +1,10 @@
-import PaperCoordinates
-import ClockModels
+module
+public import MCSSStatementBase
+
+public import PaperCoordinates
+public import ClockModels
+
+@[expose] public section
 
 /-! Coordinate changes without a time rescaling. -/
 set_option autoImplicit false

@@ -1,4 +1,9 @@
-import PaperPinned
+module
+public import MCSSStatementBase
+
+public import PaperPinned
+
+@[expose] public section
 
 /-! One active piece between each pair of reference nodes, with
 zero scalar error at every node on each one-sided arc. -/

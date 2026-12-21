@@ -1,7 +1,12 @@
-import PaperTraceJoint
-import PaperLaw
-import PaperFamily
-import PaperQuadData
+module
+public import MCSSStatementBase
+
+public import PaperTraceJoint
+public import PaperLaw
+public import PaperFamily
+public import PaperQuadData
+
+@[expose] public section
 
 /-! The joint scalar and active-clock conclusions for each displayed pair. -/
 set_option autoImplicit false

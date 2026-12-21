@@ -1,4 +1,9 @@
-import MomentUniform
+module
+public import MCSSStatementBase
+
+public import MomentUniform
+
+@[expose] public section
 
 /-! Sequence estimates in the original physical clock. -/
 set_option autoImplicit false

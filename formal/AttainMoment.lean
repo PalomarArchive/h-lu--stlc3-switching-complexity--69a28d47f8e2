@@ -1,4 +1,9 @@
-import AttainEnergy
+module
+public import MCSSStatementBase
+
+public import AttainEnergy
+
+@[expose] public section
 
 /-! Compare the weighted high moment to a difference of potentials.
 The estimate telescopes over all mesh cells, including the exceptional ones. -/

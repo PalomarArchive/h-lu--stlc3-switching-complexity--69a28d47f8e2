@@ -1,4 +1,9 @@
-import AttainTune
+module
+public import MCSSStatementBase
+
+public import AttainTune
+
+@[expose] public section
 
 /-! Convert a negative-axis circuit into a ball in physical coordinates,
 within strict elapsed time. The three final legs are charged explicitly. -/

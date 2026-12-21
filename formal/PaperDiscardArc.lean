@@ -1,4 +1,9 @@
-import PaperWindowCost
+module
+public import MCSSStatementBase
+
+public import PaperWindowCost
+
+@[expose] public section
 
 /-! Cost of a discarded piece. A fixed fraction adjoining one endpoint
 stays away from zero. This also works for constant x and for arbitrarily

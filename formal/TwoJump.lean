@@ -1,4 +1,9 @@
-import TwoShort
+module
+public import MCSSStatementBase
+
+public import TwoShort
+
+@[expose] public section
 
 /-! A single actual minus arc joins the two arms. Its time is selected at
 a zero of e, not at an approximate node of a relaxed trajectory. -/

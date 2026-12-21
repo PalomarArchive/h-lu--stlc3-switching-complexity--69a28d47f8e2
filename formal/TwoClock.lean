@@ -1,4 +1,9 @@
-import TwoCalculus
+module
+public import MCSSStatementBase
+
+public import TwoCalculus
+
+@[expose] public section
 
 /-! Positive time changes on individual closed arcs. The same control value is kept.
 The comparison constant 2 is only used for the order bounds. -/

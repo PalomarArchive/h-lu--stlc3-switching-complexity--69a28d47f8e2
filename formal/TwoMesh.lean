@@ -1,5 +1,10 @@
-import TwoEndpoint
-import TwoInterval
+module
+public import MCSSStatementBase
+
+public import TwoEndpoint
+public import TwoInterval
+
+@[expose] public section
 
 /-! Equal-width rising cells in either half-line. Control amplitudes are
 selected separately on each interval, and the number of actual legs is bounded. -/

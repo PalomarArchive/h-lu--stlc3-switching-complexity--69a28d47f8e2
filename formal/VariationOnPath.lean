@@ -1,6 +1,11 @@
-import Mathlib.Analysis.Calculus.ImplicitFunction.ProdDomain
-import Mathlib.Analysis.Calculus.FDeriv.Analytic
-import Mathlib.Topology.ContinuousMap.Compact
+module
+public import MCSSStatementBase
+
+public import Mathlib.Analysis.Calculus.ImplicitFunction.ProdDomain
+public import Mathlib.Analysis.Calculus.FDeriv.Analytic
+public import Mathlib.Topology.ContinuousMap.Compact
+
+@[expose] public section
 
 /-! Local superposition on a compact time interval. The field need only
 be analytic along the given reference curve. We obtain strict Fréchet

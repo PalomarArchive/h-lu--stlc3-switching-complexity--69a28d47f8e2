@@ -1,6 +1,11 @@
-import PaperRaw
-import PaperPatch
-import AttainRound
+module
+public import MCSSStatementBase
+
+public import PaperRaw
+public import PaperPatch
+public import AttainRound
+
+@[expose] public section
 
 /-! One interval of either reference arc. Time is measured in the
 active clock. The origin of the right arc is shifted by L. -/

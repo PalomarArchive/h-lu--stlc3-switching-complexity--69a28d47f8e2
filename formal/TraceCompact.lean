@@ -1,5 +1,10 @@
-import TraceEnvelope
-import Mathlib.Topology.ContinuousMap.Bounded.ArzelaAscoli
+module
+public import MCSSStatementBase
+
+public import TraceEnvelope
+public import Mathlib.Topology.ContinuousMap.Bounded.ArzelaAscoli
+
+@[expose] public section
 
 /-! Extract one uniformly convergent subsequence of Lipschitz
 envelopes on the unit interval. The scalar extension is constant

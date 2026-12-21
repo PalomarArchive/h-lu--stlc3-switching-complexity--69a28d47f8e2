@@ -1,6 +1,11 @@
-import TraceSigned
-import TraceRead
-import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
+module
+public import MCSSStatementBase
+
+public import TraceSigned
+public import TraceRead
+public import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
+
+@[expose] public section
 
 /-! Strong convergence on the fixed active interval. This uses the
 actual right-hand reading of the clock rather than a distributional proxy. -/
@@ -57,8 +62,8 @@ theorem integral_bound {f g : ℝ → ℝ} (hf : AEStronglyMeasurable f (volume.
 
 namespace NegativeWords
 
-def X (S : NegativeWords F i) (n : ℕ) (t : ℝ) :=
-  ((S.trip n).read (S.L n*t)).1/S.L n
+
+
 
 def absX (S : NegativeWords F i) (n : ℕ) (t : ℝ) := |S.X n t|
 

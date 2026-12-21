@@ -1,9 +1,14 @@
-import FourGroupUpper
-import FourCollapse
-import FourSlices
-import FourTriangles
-import FourRankSmall
-import FourOptimum
+module
+public import MCSSStatementBase
+
+public import FourGroupUpper
+public import FourCollapse
+public import FourSlices
+public import FourTriangles
+public import FourRankSmall
+public import FourOptimum
+
+@[expose] public section
 
 /-! Appendix A on the true changes-of-mode budget. This route uses
 the three turn groups, followed by the rank arguments for the two

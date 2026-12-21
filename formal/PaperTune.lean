@@ -1,4 +1,9 @@
-import PaperPrefix
+module
+public import MCSSStatementBase
+
+public import PaperPrefix
+
+@[expose] public section
 
 /-! At time 2L the scaled active count is x 2^(-γ)/m.
 Fix the density regularization before sending L to zero. -/

@@ -1,4 +1,9 @@
-import DensitySelect
+module
+public import MCSSStatementBase
+
+public import DensitySelect
+
+@[expose] public section
 
 /-! Equality in the limiting height estimate forces equality for
 the time fraction, the high moment and the energy separately. -/

@@ -1,4 +1,9 @@
-import TraceWord
+module
+public import MCSSStatementBase
+
+public import TraceWord
+
+@[expose] public section
 
 /-! A regularized square root. Taking the positive part handles
 negative values of the signed transverse coordinate. -/

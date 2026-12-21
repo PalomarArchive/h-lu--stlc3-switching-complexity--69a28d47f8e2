@@ -1,4 +1,9 @@
-import RelativeModel
+module
+public import MCSSStatementBase
+
+public import RelativeModel
+
+@[expose] public section
 
 /-! The relative hypotheses are consequences of the actual polynomial
 identities and the smooth reciprocal in the affine clock. -/

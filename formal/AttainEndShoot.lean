@@ -1,4 +1,9 @@
-import AttainEndRun
+module
+public import MCSSStatementBase
+
+public import AttainEndRun
+
+@[expose] public section
 
 /-! Shooting on the endpoint alphabet. The symmetry makes the frozen
 linear forcing integrate to the exact midpoint expression, including

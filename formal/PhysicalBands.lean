@@ -1,5 +1,10 @@
-import PhysicalLaw
-import PhysicalEmbedding
+module
+public import MCSSStatementBase
+
+public import PhysicalLaw
+public import PhysicalEmbedding
+
+@[expose] public section
 
 /-! A common integer budget for which a whole ball is available to
 piecewise constant mixtures and the pure modes miss the negative axis. -/
@@ -15,7 +20,7 @@ variable {ι κ : Type} {V : ι → State → State} {W : κ → State → State
 
 namespace Bands
 
-def budget (γ C T : ℝ) : ℕ := ⌈C/T^γ⌉₊
+
 
 theorem bounds (hC : 0 < C) (hT : 0 < T) (γ : ℝ) :
     C ≤ (budget γ C T:ℝ)*T^γ ∧ (budget γ C T:ℝ)*T^γ < C+T^γ := by

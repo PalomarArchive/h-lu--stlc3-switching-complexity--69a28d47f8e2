@@ -1,7 +1,12 @@
-import TraceStrong
-import PaperActive
-import PaperRateBounds
-import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
+module
+public import MCSSStatementBase
+
+public import TraceStrong
+public import PaperActive
+public import PaperRateBounds
+public import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
+
+@[expose] public section
 
 /-! A local scalar solution on the active clock. The cutoff only permits
 applying global chain-rule lemmas to germs near the origin. -/

@@ -1,4 +1,9 @@
-import TraceSequence
+module
+public import MCSSStatementBase
+
+public import TraceSequence
+
+@[expose] public section
 
 /-! Compare an active integral with a primitive in active time.
 The bounds apply even to a zero-weight leg, where the primitive is

@@ -1,6 +1,11 @@
-import CompareIntegral
-import SharpLive
-import SharpCap
+module
+public import MCSSStatementBase
+
+public import CompareIntegral
+public import SharpLive
+public import SharpCap
+
+@[expose] public section
 
 /-! Consequences for negative-axis words. The synchronized scalar
 comparison has the same active count, peak and horizontal moments.

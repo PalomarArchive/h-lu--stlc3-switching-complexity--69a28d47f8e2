@@ -1,4 +1,9 @@
-import SharpJoin
+module
+public import MCSSStatementBase
+
+public import SharpJoin
+
+@[expose] public section
 
 /-! Eliminate redundant cuts before counting positive arcs. An endpoint
 word with q positive arcs needs at most 2q+1 legs after compression.

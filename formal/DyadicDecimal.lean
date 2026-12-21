@@ -1,4 +1,9 @@
-import DyadicRows
+module
+public import MCSSStatementBase
+
+public import DyadicRows
+
+@[expose] public section
 
 /-! Rational enclosures certify the decimal columns of the sample
 table. A rounding test is strict on both sides of the half unit. -/

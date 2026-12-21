@@ -1,4 +1,9 @@
-import PaperLeading
+module
+public import MCSSStatementBase
+
+public import PaperLeading
+
+@[expose] public section
 
 /-! Transfer a single meeting of the optimal slope to the whole
 short piece, then split the exact derivative into its principal term

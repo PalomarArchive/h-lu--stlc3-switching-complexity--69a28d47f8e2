@@ -1,4 +1,9 @@
-import TraceLeg
+module
+public import MCSSStatementBase
+
+public import TraceLeg
+
+@[expose] public section
 
 /-! Variation between any two points of a word's active-time trace. -/
 set_option autoImplicit false

@@ -1,5 +1,10 @@
-import SampleFlow
-import TwoTrack
+module
+public import MCSSStatementBase
+
+public import SampleFlow
+public import TwoTrack
+
+@[expose] public section
 
 /-! A pair (a,b) represents one interval of length a+b, with constant
 weight b/(a+b). The additional binary test is exactly a*b=0. -/

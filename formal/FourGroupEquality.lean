@@ -1,4 +1,9 @@
-import FourGroupJensen
+module
+public import MCSSStatementBase
+
+public import FourGroupJensen
+
+@[expose] public section
 
 /-! The necessary amplitudes at every even-budget maximizer.
 The order of the two same-sign populations need not be prescribed. -/

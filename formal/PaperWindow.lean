@@ -1,4 +1,9 @@
-import PaperRateBounds
+module
+public import MCSSStatementBase
+
+public import PaperRateBounds
+
+@[expose] public section
 
 /-! Local coordinates on a signed reference arc, and the family of
 trial lines obtained by varying the duration of the preliminary fall. -/

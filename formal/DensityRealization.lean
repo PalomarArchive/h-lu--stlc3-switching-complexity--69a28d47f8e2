@@ -1,4 +1,9 @@
-import DensityHolder
+module
+public import MCSSStatementBase
+
+public import DensityHolder
+
+@[expose] public section
 
 /-! Realisation of both limiting integral values. Extra cost can be
 paid by reducing the active mesh budget from μ to a smaller μ₀. This

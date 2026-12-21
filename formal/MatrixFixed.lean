@@ -1,4 +1,9 @@
-import MatrixSpeed
+module
+public import MCSSStatementBase
+
+public import MatrixSpeed
+
+@[expose] public section
 
 /-! At fixed x, the partial derivative in eta includes the derivative
 of the inverse parameter, and the derivative of the clock. -/

@@ -1,4 +1,9 @@
-import PaperRate
+module
+public import MCSSStatementBase
+
+public import PaperRate
+
+@[expose] public section
 
 /-! The interior endpoint data approximate the two boundary values of
 the optimum quadratic in the actual active length. -/

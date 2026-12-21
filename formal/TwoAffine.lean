@@ -1,5 +1,10 @@
-import TwoGraph
-import TwoVertical
+module
+public import MCSSStatementBase
+
+public import TwoGraph
+public import TwoVertical
+
+@[expose] public section
 
 /-! Formula (1.1). Both fields are fixed throughout. In particular neither the
 clock nor the graph below changes the physical controls on an arc. -/
@@ -13,9 +18,9 @@ variable {F G : Pair} {C D : Alphabet} {a b c : State} {u : ℝ}
 
 namespace Affine
 
-def fields : Pair
-  | false, (x,y,z) => (-1+87*z,x+(13*y+97*z)/2,-x-y/2+53*z/2)
-  | true,  (x,y,z) => (1-87*z,x-(5*y+81*z)/2,x+y/2-49*z/2)
+
+
+
 
 theorem analytic (i : Bool) (q : State) : AnalyticAt ℝ (fields i) q := by
   have x := px.analyticAt q

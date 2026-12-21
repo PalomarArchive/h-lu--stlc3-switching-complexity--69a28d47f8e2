@@ -1,4 +1,9 @@
-import LiveCount
+module
+public import MCSSStatementBase
+
+public import LiveCount
+
+@[expose] public section
 
 /-! Summing a supporting line at a common slope avoids an artificial
 partition of the kept arcs. The number on the right may be any real

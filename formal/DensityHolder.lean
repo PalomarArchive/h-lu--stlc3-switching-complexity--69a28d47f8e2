@@ -1,4 +1,9 @@
-import DensityTent
+module
+public import MCSSStatementBase
+
+public import DensityTent
+
+@[expose] public section
 
 /-! The density inequality by integrating the same supporting line
 as for the actual count of live pieces. Continuity suffices here. -/

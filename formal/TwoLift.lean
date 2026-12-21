@@ -1,4 +1,9 @@
-import TwoNegative
+module
+public import MCSSStatementBase
+
+public import TwoNegative
+
+@[expose] public section
 
 /-! Closing arcs. The first positive arc sweeps an interval of size h,
 so the multiplier test gives a positive contribution of order h^5.

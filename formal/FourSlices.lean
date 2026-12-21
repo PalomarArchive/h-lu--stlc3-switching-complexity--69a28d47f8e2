@@ -1,4 +1,9 @@
-import FourLedger
+module
+public import MCSSStatementBase
+
+public import FourLedger
+
+@[expose] public section
 
 /-! Off the two horizontal diagonals the ordered pair of modes fixes
 both durations, so a two-piece budget has empty interior everywhere. -/

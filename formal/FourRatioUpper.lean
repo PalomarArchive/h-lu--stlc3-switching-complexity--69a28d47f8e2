@@ -1,4 +1,9 @@
-import FourInequality
+module
+public import MCSSStatementBase
+
+public import FourInequality
+
+@[expose] public section
 
 /-! Upper bound for the normalized objective of Appendix A. Dilation
 shows that exceeding the bound would give a negative endpoint strictly

@@ -1,5 +1,10 @@
-import TwoShear
-import TwoShape
+module
+public import MCSSStatementBase
+
+public import TwoShear
+public import TwoShape
+
+@[expose] public section
 
 /-! The degree parameter in (6.1) is fixed independently of both budgets. -/
 set_option autoImplicit false
@@ -13,9 +18,9 @@ variable {F G : Pair} {C D : Alphabet} {a b c : State} {u : ℝ}
 namespace Family
 variable (k : ℕ)
 
-def fields : Pair
-  | false, _ => (-1,0,0)
-  | true, (x,y,_) => (1,x+x^2,(y-x^2)^2-x^(2*k))
+
+
+
 
 theorem analytic (i : Bool) (q : State) : AnalyticAt ℝ (fields k i) q := by
   have x := px.analyticAt q

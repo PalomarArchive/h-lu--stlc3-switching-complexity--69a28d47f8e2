@@ -1,6 +1,11 @@
-import PaperClose
-import PeakCompare
-import MomentLocal
+module
+public import MCSSStatementBase
+
+public import PaperClose
+public import PeakCompare
+public import MomentLocal
+
+@[expose] public section
 
 /-! From the analytic coordinates to the sharp estimates. The common
 clock is used in all comparison statements. The final ball and switch
@@ -16,8 +21,8 @@ variable {F M G : Pair} {φ ξ : State → State} {ω : State → ℝ}
 
 open NegativeWords
 
-def price (c ν ν₁ β : ℝ) (i : Kind) :=
-  unitPrice i (β*(2*c*(1-ν))^2/12) (β*(2*c*ν*ν₁)^2/720)
+
+
 
 def LimitingCost (G : Pair) (k : ℕ) (ν β K : ℝ) (i : Kind) : Prop :=
   ∀ S : NegativeWords G i, ∃ σ : ℕ → ℕ, ∃ hσ : StrictMono σ, ∃ Q : ℝ → ℝ,

@@ -1,4 +1,9 @@
-import PaperSimpleOrder
+module
+public import MCSSStatementBase
+
+public import PaperSimpleOrder
+
+@[expose] public section
 
 /-! Theorem 1.1 directly via the constructions of Sections 2–3. -/
 set_option autoImplicit false

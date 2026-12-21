@@ -1,5 +1,10 @@
-import FourDual
-import Mathlib.Analysis.Real.Sqrt
+module
+public import MCSSStatementBase
+
+public import FourDual
+public import Mathlib.Analysis.Real.Sqrt
+
+@[expose] public section
 
 /-! The two dual slopes are also the amplitudes of the optimal sawtooth.
 With an odd number of mixed turns, the two other populations differ by

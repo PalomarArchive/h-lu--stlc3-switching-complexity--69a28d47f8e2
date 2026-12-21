@@ -1,4 +1,9 @@
-import MatrixFixed
+module
+public import MCSSStatementBase
+
+public import MatrixFixed
+
+@[expose] public section
 
 /-! At x=0 the signed parameter is zero throughout the slice.
 This gives the curvature in the *physical abscissa* chart. -/

@@ -1,4 +1,9 @@
-import PaperLimitTriple
+module
+public import MCSSStatementBase
+
+public import PaperLimitTriple
+
+@[expose] public section
 
 /-! Openness in both perturbation parameters and all target coordinates.
 The allowed durations can be restricted to any open neighborhood of

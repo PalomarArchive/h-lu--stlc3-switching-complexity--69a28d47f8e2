@@ -1,5 +1,10 @@
-import PaperMerge
-import PaperDensity
+module
+public import MCSSStatementBase
+
+public import PaperMerge
+public import PaperDensity
+
+@[expose] public section
 
 /-! The mesh, the interpolating legs and the limiting integrals are
 witnesses of the same theorem. Counts hold before conversion of time. -/

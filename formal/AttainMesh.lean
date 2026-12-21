@@ -1,4 +1,9 @@
-import AttainBudget
+module
+public import MCSSStatementBase
+
+public import AttainBudget
+
+@[expose] public section
 
 /-! Construction of an arbitrary finite constant-density block. Each step
 uses only the unused vertical budget. No induction hypothesis assumes

@@ -1,4 +1,9 @@
-import PaperWindow
+module
+public import MCSSStatementBase
+
+public import PaperWindow
+
+@[expose] public section
 
 /-! A bound of order h² for the discrepancy in the auxiliary y. -/
 set_option autoImplicit false

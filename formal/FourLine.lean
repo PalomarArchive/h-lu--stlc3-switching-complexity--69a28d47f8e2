@@ -1,4 +1,9 @@
-import FourLedger
+module
+public import MCSSStatementBase
+
+public import FourLedger
+
+@[expose] public section
 
 /-! A scalar y-path can be split at a zero inside a piece. The local
 cap estimates below reuse the private polynomial estimates of SwitchLower,

@@ -1,4 +1,9 @@
-import PaperPinnedArc
+module
+public import MCSSStatementBase
+
+public import PaperPinnedArc
+
+@[expose] public section
 
 /-! Join the two zero-error arcs with one positive fall and take the
 two integral limits on the same family of words. -/

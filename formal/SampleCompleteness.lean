@@ -1,4 +1,9 @@
-import SampleBound
+module
+public import MCSSStatementBase
+
+public import SampleBound
+
+@[expose] public section
 
 /-! Matrix evaluations and classical solutions describe exactly the
 same finite controls, even away from the small-time regime. For one

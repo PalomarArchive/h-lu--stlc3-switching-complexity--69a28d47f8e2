@@ -1,4 +1,9 @@
-import PaperBlends
+module
+public import MCSSStatementBase
+
+public import PaperBlends
+
+@[expose] public section
 
 /-! Uniform local estimates for the endpoint trials. The scale of the
 reference arc and the cell duration are kept independent. -/

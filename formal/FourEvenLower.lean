@@ -1,5 +1,10 @@
-import FourLine
-import FourRates
+module
+public import MCSSStatementBase
+
+public import FourLine
+public import FourRates
+
+@[expose] public section
 
 /-! Necessity of the even threshold, for arbitrary positive lengths.
 The supporting-line parameter τ times the retained length gives a direct

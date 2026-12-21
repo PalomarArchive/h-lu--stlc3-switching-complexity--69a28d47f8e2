@@ -1,4 +1,9 @@
-import SwitchFlows
+module
+public import MCSSStatementBase
+
+public import SwitchFlows
+
+@[expose] public section
 
 /-! A lower bound for every word returning to the vertical axis. -/
 set_option autoImplicit false

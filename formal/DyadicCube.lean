@@ -1,4 +1,9 @@
-import DyadicJacobian
+module
+public import MCSSStatementBase
+
+public import DyadicJacobian
+
+@[expose] public section
 
 /-! Positive duration intervals in the original clock. Tick values in
 a closing certificate now use the full working denominator 2^1152. -/

@@ -1,4 +1,9 @@
-import TwoRoom
+module
+public import MCSSStatementBase
+
+public import TwoRoom
+
+@[expose] public section
 
 /-! Cell estimates that can be added across arbitrary many adjacent cells.
 Only the last (possibly partial) cell pays an excursion term. -/

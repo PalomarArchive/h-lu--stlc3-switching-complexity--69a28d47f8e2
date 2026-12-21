@@ -1,5 +1,10 @@
-import PaperReturn
-import PaperResults
+module
+public import MCSSStatementBase
+
+public import PaperReturn
+public import PaperResults
+
+@[expose] public section
 
 /-! The density limits in analytic coordinates, including the affine
 height correction f(η) on the original return section. -/

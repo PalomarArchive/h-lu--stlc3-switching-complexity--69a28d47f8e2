@@ -1,4 +1,9 @@
-import PaperMesh
+module
+public import MCSSStatementBase
+
+public import PaperMesh
+
+@[expose] public section
 
 /-! Uniform Riemann estimates for the rounded equal-mass grids. -/
 set_option autoImplicit false

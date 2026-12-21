@@ -1,4 +1,9 @@
-import SharpBounds
+module
+public import MCSSStatementBase
+
+public import SharpBounds
+
+@[expose] public section
 
 /-! Uniform control of the scaled inradius for budgets in a compact interval.
 For each reference value choose a fixed slightly larger budget to apply

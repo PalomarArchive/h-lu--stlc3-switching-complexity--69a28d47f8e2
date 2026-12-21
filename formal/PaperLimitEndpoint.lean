@@ -1,5 +1,10 @@
-import PaperLimitVariation
-import PhysicalSegment
+module
+public import MCSSStatementBase
+
+public import PaperLimitVariation
+public import PhysicalSegment
+
+@[expose] public section
 
 /-! A differentiable solution operator near each reference leg. At
 zero scale it agrees locally with the polynomial limiting flow. -/

@@ -1,4 +1,9 @@
-import CompareLeg
+module
+public import MCSSStatementBase
+
+public import CompareLeg
+
+@[expose] public section
 
 /-! Uniform comparison through an arbitrary number of consecutive
 positive-duration legs. The bound depends on the total duration. -/

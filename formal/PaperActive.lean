@@ -1,6 +1,11 @@
-import PaperCoefficient
-import ActiveClock
-import DensityProject
+module
+public import MCSSStatementBase
+
+public import PaperCoefficient
+public import ActiveClock
+public import DensityProject
+
+@[expose] public section
 
 /-! The scalar comparison equation on a genuine active leg, including
 arbitrarily small positive weights and all slopes b ≤ 1. -/

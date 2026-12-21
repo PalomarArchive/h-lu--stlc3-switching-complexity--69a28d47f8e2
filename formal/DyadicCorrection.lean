@@ -1,5 +1,10 @@
-import DyadicCube
-import SampleTest
+module
+public import MCSSStatementBase
+
+public import DyadicCube
+public import SampleTest
+
+@[expose] public section
 
 /-! Turn the three integer row checks into inequalities on the
 uncertainty in the Jacobian, at all durations in the cube. -/

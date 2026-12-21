@@ -1,4 +1,9 @@
-import DyadicBlocks
+module
+public import MCSSStatementBase
+
+public import DyadicBlocks
+
+@[expose] public section
 
 /-! Evaluating the constant matrix and bounding its operator norm in
 the same sup norm as the real-valued contraction test. -/

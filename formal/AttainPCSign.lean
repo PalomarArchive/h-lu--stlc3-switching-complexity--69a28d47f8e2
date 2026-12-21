@@ -1,4 +1,9 @@
-import AttainPCRun
+module
+public import MCSSStatementBase
+
+public import AttainPCRun
+
+@[expose] public section
 
 /-! Opposite sides of the amplitude band drive the transverse endpoint
 past either admissible target. The midpoint bound works on both half axes. -/

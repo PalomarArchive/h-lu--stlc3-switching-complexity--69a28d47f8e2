@@ -1,4 +1,9 @@
-import MatrixWeighted
+module
+public import MCSSStatementBase
+
+public import MatrixWeighted
+
+@[expose] public section
 
 /-! Appendix B, formula for the eighth coefficient. The remainder is
 analytic in all parameters, including the coefficient being optimized. -/
@@ -57,8 +62,8 @@ theorem minimizing : IsLeast (Set.range optimal) (-gain) := by
   unfold optimal
   nlinarith [sq_nonneg (l+2549/16)]
 
-def curve (r : ℝ) := theta r 19 best
-def X (r : ℝ) := (surface r (curve r)).1
+
+
 def Z (r : ℝ) := (surface r (curve r)).2.2
 def Hcurve (r : ℝ) := H₀ r (curve r)
 def Gcurve (r : ℝ) := G r (curve r) 0

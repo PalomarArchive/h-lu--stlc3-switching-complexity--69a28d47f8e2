@@ -1,4 +1,9 @@
-import TwoLocal
+module
+public import MCSSStatementBase
+
+public import TwoLocal
+
+@[expose] public section
 
 /-! A triangular polynomial change of coordinates, used in all three examples.
 The ordinary (physical) speed is kept apart from the normalized dynamics. -/
@@ -10,30 +15,30 @@ open Set Filter Metric
 open scoped Topology
 variable {F G : Pair} {C D : Alphabet} {a b c : State} {u : ℝ}
 
-structure Shear where
-  S : ℝ → ℝ
-  H : ℝ → ℝ
-  P : ℝ → ℝ → ℝ
-  A : ℝ → ℝ → ℝ
-  B : ℝ → ℝ → ℝ
-  S0 : S 0 = 0
-  P0 : P 0 0 = 0
-  cs : ContDiff ℝ 1 S
-  ch : ContDiff ℝ 1 H
-  cp : ContDiff ℝ 1 (Function.uncurry P)
-  ca : ContDiff ℝ 1 (Function.uncurry A)
-  cb : ContDiff ℝ 1 (Function.uncurry B)
-  ds : ∀ {f : ℝ → ℝ} {t r : ℝ}, HasDerivAt f r t →
-    HasDerivAt (fun z => S (f z)) (H (f t) * r) t
-  dp : ∀ {f g : ℝ → ℝ} {t r s : ℝ}, HasDerivAt f r t → HasDerivAt g s t →
-    HasDerivAt (fun z => P (f z) (g z)) (A (f t) (g t)*r+B (f t) (g t)*s) t
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 namespace Shear
 variable (J : Shear)
 def out (q : State) : State :=
   (q.1,q.2.1-J.S q.1,q.2.2-J.P q.1 (q.2.1-J.S q.1))
-def back (q : State) : State :=
-  (q.1,q.2.1+J.S q.1,q.2.2+J.P q.1 q.2.1)
+
+
 @[simp] theorem out_back (q : State) : J.out (J.back q) = q := by simp [out,back]
 @[simp] theorem back_out (q : State) : J.back (J.out q) = q := by simp [out,back]
 @[simp] theorem out_axis (z : ℝ) : J.out (0,0,z) = (0,0,z) := by simp [out,J.S0,J.P0]
@@ -51,8 +56,8 @@ theorem back_smooth : ContDiff ℝ 1 J.back :=
   contDiff_fst.prodMk ((contDiff_snd.fst.add (J.cs.comp contDiff_fst)).prodMk
     (contDiff_snd.snd.add (J.cp.comp (contDiff_fst.prodMk contDiff_snd.fst))))
 
-def push (q v : State) : State :=
-  (v.1,v.2.1-J.H q.1*v.1,v.2.2-J.A q.1 q.2.1*v.1-J.B q.1 q.2.1*(v.2.1-J.H q.1*v.1))
+
+
 
 theorem push_deriv {f : ℝ → State} {t : ℝ} {v : State} (hf : HasDerivAt f v t) :
     HasDerivAt (J.out ∘ f) (J.push (J.out (f t)) v) t := by
@@ -76,8 +81,8 @@ theorem back_deriv {f : ℝ → State} {t : ℝ} {v : State} {r : ℝ}
   · rfl
   ext <;> simp [b,push] <;> ring
 
-def normal (F : Pair) (ω : State → ℝ) : Pair :=
-  fun i q => (ω q)⁻¹ • J.push q (F i (J.back q))
+
+
 
 theorem normal_act (F : Pair) (ω : State → ℝ) (u : ℝ) (q : State) :
     act (J.normal F ω) u q = (ω q)⁻¹ • J.push q (act F u (J.back q)) := by

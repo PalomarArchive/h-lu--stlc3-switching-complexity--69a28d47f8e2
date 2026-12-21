@@ -1,5 +1,10 @@
-import PhysicalCounter
-import FourExact
+module
+public import MCSSStatementBase
+
+public import PhysicalCounter
+public import FourExact
+
+@[expose] public section
 
 /-! The same closed-interval segment and actual-switch semantics for
 the original four polynomial fields, by reuse of the baseline library. -/

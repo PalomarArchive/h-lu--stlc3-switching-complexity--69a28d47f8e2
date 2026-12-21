@@ -1,6 +1,11 @@
-import PhysicalSchedule
-import PaperFamily
-import ActiveClock
+module
+public import MCSSStatementBase
+
+public import PhysicalSchedule
+public import PaperFamily
+public import ActiveClock
+
+@[expose] public section
 
 /-! The exact two integrals for the polynomial family, evaluated
 in the original coordinates and on the original physical schedules. -/

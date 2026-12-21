@@ -1,4 +1,9 @@
-import RelativeIntegral
+module
+public import MCSSStatementBase
+
+public import RelativeIntegral
+
+@[expose] public section
 
 /-! Uniform pointwise error and size estimates inside a short horizontal
 return, with a height bound W which will later be the true maximum. -/

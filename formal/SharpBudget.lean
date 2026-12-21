@@ -1,4 +1,9 @@
-import SharpNormalize
+module
+public import MCSSStatementBase
+
+public import SharpNormalize
+
+@[expose] public section
 
 /-! From physical switch budgets to active budgets. The slack x < y
 absorbs both redundant end pieces and the near-identity change of clock. -/

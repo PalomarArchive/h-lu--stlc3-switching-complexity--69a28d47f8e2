@@ -1,4 +1,9 @@
-import SharpProfiles
+module
+public import MCSSStatementBase
+
+public import SharpProfiles
+
+@[expose] public section
 
 /-! Sharp lower bounds on one real leg. A derivative with fixed sign gives
 the exact linear bound. A controlled perturbation of a linear derivative

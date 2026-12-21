@@ -1,4 +1,9 @@
-import PaperExtend
+module
+public import MCSSStatementBase
+
+public import PaperExtend
+
+@[expose] public section
 
 /-! Subtract the actual analytic reference curve ψ, without changing
 the abscissa, the vertical coordinate, or the time assigned to a leg. -/
@@ -28,11 +33,11 @@ theorem Data.origin (D : Data g H ψ k c ν ν₁ β d) :
   rw [hs.value rfl (by decide)]
   simp
 
-def slide (ψ : ℝ → ℝ) (p : State) : State := (p.1,p.2.1+ψ p.1,p.2.2)
 
-def centered (M : Pair) (ψ : ℝ → ℝ) : Pair := fun j p =>
-  let v := M j (slide ψ p)
-  (v.1,v.2.1-deriv ψ p.1*v.1,v.2.2)
+
+
+
+
 
 @[simp] theorem slide_left (ψ : ℝ → ℝ) (p : State) : slide ψ (slide (-ψ) p) = p := by
   simp [slide]

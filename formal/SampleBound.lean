@@ -1,6 +1,11 @@
-import DyadicSeries
-import SamplePath
-import SwitchGeometry
+module
+public import MCSSStatementBase
+
+public import DyadicSeries
+public import SamplePath
+public import SwitchGeometry
+
+@[expose] public section
 
 /-! A global bound in the physical clock for the affine example.
 It ensures actual finite suprema at the specific sample times as well

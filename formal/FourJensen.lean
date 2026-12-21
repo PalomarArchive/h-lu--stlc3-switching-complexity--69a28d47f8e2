@@ -1,4 +1,9 @@
-import FourCapacity
+module
+public import MCSSStatementBase
+
+public import FourCapacity
+
+@[expose] public section
 
 /-! Two applications of the cubic Jensen inequality with their
 equality conditions. The first is for the amplitudes in each list. -/

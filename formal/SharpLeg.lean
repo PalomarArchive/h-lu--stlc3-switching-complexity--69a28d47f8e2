@@ -1,4 +1,9 @@
-import SharpDual
+module
+public import MCSSStatementBase
+
+public import SharpDual
+
+@[expose] public section
 
 /-! Long positive-speed legs are excluded by the coarse crossing estimate.
 Every statement concerns the full (untrimmed) original leg. -/

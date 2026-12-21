@@ -1,4 +1,9 @@
-import DyadicBlocks
+module
+public import MCSSStatementBase
+
+public import DyadicBlocks
+
+@[expose] public section
 
 /-! Generated integer data for the prefix with switch budget 32.
 Run audit/generate.py to reproduce these values. -/

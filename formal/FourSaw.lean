@@ -1,5 +1,10 @@
-import FourRegular
-import FourRates
+module
+public import MCSSStatementBase
+
+public import FourRegular
+public import FourRates
+
+@[expose] public section
 
 /-! One half of the optimal even word. There are n internal turns of
 common amplitude r. The initial and final amplitudes may differ from r.

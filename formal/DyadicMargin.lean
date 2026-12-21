@@ -1,4 +1,9 @@
-import DyadicCorrection
+module
+public import MCSSStatementBase
+
+public import DyadicCorrection
+
+@[expose] public section
 
 /-! Quantitative margins for each sample. K bounds the reciprocal
 contraction test, L specifies the guaranteed target radius 1/L. -/

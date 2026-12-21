@@ -1,4 +1,9 @@
-import PaperLimitReturn
+module
+public import MCSSStatementBase
+
+public import PaperLimitReturn
+
+@[expose] public section
 
 /-! The horizontal minor in (D,C) and the remaining derivative along (1,2,1). -/
 set_option autoImplicit false

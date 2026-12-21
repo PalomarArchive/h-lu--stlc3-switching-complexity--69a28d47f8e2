@@ -1,5 +1,10 @@
-import Numeric2316
-import DyadicRecovery
+module
+public import MCSSStatementBase
+
+public import Numeric2316
+public import DyadicRecovery
+
+@[expose] public section
 
 /-! Exact certificate of a physical return after prefix 2316. -/
 set_option autoImplicit false

@@ -1,4 +1,9 @@
-import SharpDescent
+module
+public import MCSSStatementBase
+
+public import SharpDescent
+
+@[expose] public section
 
 /-! The high moment cannot vanish after normalization at bounded budgets.
 The estimate uses only an oriented crossing and the previously proved cubic

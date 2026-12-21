@@ -1,5 +1,10 @@
-import TwoHeight
-import TwoScale
+module
+public import MCSSStatementBase
+
+public import TwoHeight
+public import TwoScale
+
+@[expose] public section
 
 /-! Closing the small-error estimates on one rising arm. Constants are kept
 explicit when choosing the mesh, and independent of its number of cells. -/

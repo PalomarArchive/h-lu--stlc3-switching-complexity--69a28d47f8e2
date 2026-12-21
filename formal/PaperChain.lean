@@ -1,4 +1,9 @@
-import PaperTolerance
+module
+public import MCSSStatementBase
+
+public import PaperTolerance
+
+@[expose] public section
 
 /-! Finite concatenation along prescribed states. The construction
 uses the same legs for every subsequent error estimate. -/

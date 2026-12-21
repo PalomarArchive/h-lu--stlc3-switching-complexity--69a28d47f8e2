@@ -1,4 +1,9 @@
-import AttainBlock
+module
+public import MCSSStatementBase
+
+public import AttainBlock
+
+@[expose] public section
 
 /-! Discrete near-optimal density. On each half axis use constant
 density c*y^α on a block with outer endpoint y. Its budget and its

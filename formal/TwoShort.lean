@@ -1,4 +1,9 @@
-import TwoArm
+module
+public import MCSSStatementBase
+
+public import TwoArm
+
+@[expose] public section
 
 /-! Estimates on short trips of length at most 4R. The quadratic leading
 horizontal term is independent of the very small vertical displacement. -/

@@ -1,5 +1,10 @@
-import SwitchFlows
-import Mathlib.Tactic.NormNum
+module
+public import MCSSStatementBase
+
+public import SwitchFlows
+public import Mathlib.Tactic.NormNum
+
+@[expose] public section
 
 /-! Euclidean balls in the paper's original coordinates. The product norm
 is used for intermediate estimates only. The value zero is included before
@@ -11,11 +16,11 @@ namespace Switching
 open Set Filter Metric
 open scoped Topology
 
-def euclidean (r : ℝ) : Set State :=
-  {q | q.1^2+q.2.1^2+q.2.2^2 < r^2}
 
-def radii (S : Set State) : Set ℝ := {r | r = 0 ∨ (0 < r ∧ euclidean r ⊆ S)}
-def inradius (S : Set State) := sSup (radii S)
+
+
+
+
 
 variable {S W : Set State} {r z D : ℝ} {q : State}
 

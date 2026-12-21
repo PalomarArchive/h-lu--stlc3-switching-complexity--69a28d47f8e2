@@ -1,4 +1,9 @@
-import PaperCurveBounds
+module
+public import MCSSStatementBase
+
+public import PaperCurveBounds
+
+@[expose] public section
 
 /-! Taylor control in the horizontal argument, Lipschitz control in
 both arguments, with constants independent of each shooting parameter. -/

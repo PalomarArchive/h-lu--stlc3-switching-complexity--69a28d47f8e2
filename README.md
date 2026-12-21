@@ -4,7 +4,7 @@
 
 [![Lean CI](https://github.com/h-lu/stlc3-switching-complexity/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/h-lu/stlc3-switching-complexity/actions/workflows/lean.yml)
 
-[Read the 19-page preprint](paper/paper.pdf) · [Download the LaTeX source](paper/source.zip) · [Open the Lean formalization](formal/mcss19/MCSS19.lean)
+[Read the 19-page preprint](paper/paper.pdf) · [Download the LaTeX source](paper/source.zip) · [Open the Lean formalization](formal/AllSolution.lean)
 
 ## The question
 
@@ -35,15 +35,20 @@ locally controllable, but **how much switching is needed**.
 
 ## What Lean checks
 
-The complete formalization of the eight numbered results in the 19-page
-manuscript includes both main theorems, the four supporting lemmas, the
-corollary, and the one- and two-dimensional bound in Appendix C (Proposition
-C.1). It uses 612 Lean modules. The original offline verification independently
-replayed 65,687 declarations in both Lean and Nanoda.
+The eight numbered results in the 19-page manuscript are represented by
+22 checked declarations: the two main theorems, four lemmas, one corollary,
+and Appendix C Proposition C.1. Two additional support facts are compared
+as part of the same verification. The standalone challenge and its solution
+use the same statement definitions. Both Lean and Nanoda accepted the solution in the local Comparator verification.
 
-- [Read the paper-to-Lean map](formal/mcss19/audit/PAPER.md)
-- [See the verification report and reproduction commands](formal/mcss19/audit/VERIFY.md)
-- [See the GitHub CI runs](https://github.com/h-lu/stlc3-switching-complexity/actions/workflows/lean.yml)
+- [The eight paper results and their Lean declarations](verification/palomar/coverage.md)
+- [Exact declaration crosswalk](verification/palomar/crosswalk.tsv)
+- [Original pinned paper-alignment audit and reproduction commands](https://github.com/h-lu/stlc3-switching-complexity/blob/9771a3c9c974dfcc548f23e8edcaeb8bad60ea47/formal/mcss19/audit/VERIFY.md)
+- [GitHub CI](https://github.com/h-lu/stlc3-switching-complexity/actions/workflows/lean.yml) checks the original pinned audit and builds the current Challenge and Solution.
+
+The Lean development retains its Apache-2.0 licence. The published
+manuscript and LaTeX source are available from [Zenodo](https://doi.org/10.5281/zenodo.25480304)
+under their existing terms.
 
 The files in [paper/](paper/) use the final title. The audit preserves the
 [same manuscript under its earlier title and the reproduction supplement](input-mcss-19p/);

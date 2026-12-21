@@ -1,4 +1,9 @@
-import PaperTraceRate
+module
+public import MCSSStatementBase
+
+public import PaperTraceRate
+
+@[expose] public section
 
 /-! The comparison equation as a differential equation in active time.
 The statement also covers jumps at the endpoints of the interval. -/

@@ -1,4 +1,9 @@
-import MatrixClock
+module
+public import MCSSStatementBase
+
+public import MatrixClock
+
+@[expose] public section
 
 /-! Parametrize the stationary curve by the original x coordinate.
 The inverse parameter and the clock have analytic, two-sided errors. -/
@@ -61,18 +66,18 @@ theorem G_expansion : Expansion 0 id 3 Gcurve (fun t => 2*t+21*t^2) := by
   simp only [ray,parameter,id_eq]
   ring
 
-theorem X_tangent : Tangent X := by
-  have hd := Expansion.differentiate (n := 2) X_expansion analyticAt_id
-  refine ⟨X_expansion.value rfl (by decide),X_expansion.analytic analyticAt_id,?_⟩
-  have h : deriv X 0 = 1 := by simpa using hd.value rfl (by decide)
-  have hx := (X_expansion.analytic analyticAt_id).differentiableAt.hasDerivAt
-  rw [h] at hx
-  convert hx.hasFDerivAt using 1
-  ext
-  simp
 
-def χ := X_tangent.inv
-def ψ (x : ℝ) := curve (χ x)
+
+
+
+
+
+
+
+
+
+
+
 
 @[simp] theorem χ_zero : χ 0 = 0 := X_tangent.inv_zero
 @[simp] theorem ψ_zero : ψ 0 = 0 := by simp [ψ]

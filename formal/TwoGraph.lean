@@ -1,4 +1,9 @@
-import TwoShear
+module
+public import MCSSStatementBase
+
+public import TwoShear
+
+@[expose] public section
 /-! Appendix B. A generated rational polynomial certificate with exact remainders.
 Run generate_affine.py to regenerate this source. Only Lean expressions are used. -/
 set_option autoImplicit false

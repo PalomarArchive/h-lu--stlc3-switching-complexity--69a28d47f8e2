@@ -1,5 +1,10 @@
-import SampleCompleteness
-import PaperTheorems
+module
+public import MCSSStatementBase
+
+public import SampleCompleteness
+public import PaperTheorems
+
+@[expose] public section
 
 /-! The matrix formulation of the two principal counterexamples.
 The equivalence of the supremum with coverage of the open ball here

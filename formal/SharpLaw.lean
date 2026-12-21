@@ -1,4 +1,9 @@
-import SharpUniform
+module
+public import MCSSStatementBase
+
+public import SharpUniform
+
+@[expose] public section
 
 /-! Statement in the original coordinates with explicit alphabets and
 exponents. The last clause strengthens the individual limits to an

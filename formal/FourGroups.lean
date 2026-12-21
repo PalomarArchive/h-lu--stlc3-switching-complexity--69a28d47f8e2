@@ -1,4 +1,9 @@
-import FourJensen
+module
+public import MCSSStatementBase
+
+public import FourJensen
+
+@[expose] public section
 
 /-! The turn amplitudes are partitioned by adjacent signs of dy/dt.
 All three sums and the parity are computed on the actual word. -/

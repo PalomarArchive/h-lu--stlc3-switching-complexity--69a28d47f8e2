@@ -1,4 +1,9 @@
-import PaperLimitFlow
+module
+public import MCSSStatementBase
+
+public import PaperLimitFlow
+
+@[expose] public section
 
 /-! Limit return from (0,0,−1), with the same three duration coordinates
 (A,D,C) as in the closing lemma. -/

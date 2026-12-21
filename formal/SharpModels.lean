@@ -1,4 +1,9 @@
-import SharpSlice
+module
+public import MCSSStatementBase
+
+public import SharpSlice
+
+@[expose] public section
 
 /-! Verified jets and exact constants in the three physical examples. -/
 set_option autoImplicit false

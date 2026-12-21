@@ -1,4 +1,9 @@
-import DensityPositive
+module
+public import MCSSStatementBase
+
+public import DensityPositive
+
+@[expose] public section
 
 /-! Attainment of the infimum as a limit of normalized positive
 Lipschitz densities. The estimates are pointwise before integration. -/

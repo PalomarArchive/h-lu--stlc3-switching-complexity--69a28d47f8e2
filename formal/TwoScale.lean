@@ -1,5 +1,10 @@
-import TwoMesh
-import TwoObstruction
+module
+public import MCSSStatementBase
+
+public import TwoMesh
+public import TwoObstruction
+
+@[expose] public section
 
 /-! Scale comparisons and integer rounding for the constructive upper bounds. -/
 set_option autoImplicit false

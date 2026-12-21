@@ -1,4 +1,9 @@
-import PaperDrift
+module
+public import MCSSStatementBase
+
+public import PaperDrift
+
+@[expose] public section
 
 /-! The literal transverse average used in the integrating factor of
 (2.6). The analytic extension also covers zero error. -/

@@ -1,4 +1,9 @@
-import SharpUpper
+module
+public import MCSSStatementBase
+
+public import SharpUpper
+
+@[expose] public section
 
 /-! The previously chosen Picard solutions depend continuously on a varying
 constant amplitude, by a uniform comparison on a common time interval. -/

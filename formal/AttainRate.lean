@@ -1,4 +1,9 @@
-import AttainRound
+module
+public import MCSSStatementBase
+
+public import AttainRound
+
+@[expose] public section
 
 /-! Approximate attainability with a count and a potential-adjusted cost.
 The starting vertical allowance is arbitrary, so adjacent blocks compose

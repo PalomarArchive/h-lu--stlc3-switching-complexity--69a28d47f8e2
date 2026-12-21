@@ -1,4 +1,9 @@
-import SharpTest
+module
+public import MCSSStatementBase
+
+public import SharpTest
+
+@[expose] public section
 
 /-! The two crossings of each intermediate level give the factor two. -/
 set_option autoImplicit false

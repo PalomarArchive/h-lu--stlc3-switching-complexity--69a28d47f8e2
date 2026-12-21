@@ -1,4 +1,9 @@
-import DyadicDecimal
+module
+public import MCSSStatementBase
+
+public import DyadicDecimal
+
+@[expose] public section
 
 /-! The displayed asymptotic prediction is evaluated as a real number
 at the actual prefix time. This calculation does not assume that the

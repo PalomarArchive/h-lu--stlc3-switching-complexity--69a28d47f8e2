@@ -1,4 +1,9 @@
-import PaperEndpoints
+module
+public import MCSSStatementBase
+
+public import PaperEndpoints
+
+@[expose] public section
 
 /-! Merge adjacent zero-weight legs. The duration, number of positive
 legs and every active integral are preserved exactly. -/

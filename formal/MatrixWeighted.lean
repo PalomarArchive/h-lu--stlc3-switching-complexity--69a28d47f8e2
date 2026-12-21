@@ -1,4 +1,9 @@
-import MatrixExpansion
+module
+public import MCSSStatementBase
+
+public import MatrixExpansion
+
+@[expose] public section
 
 /-! The weighted expansions of the actual matrix functions, with
 eta = u² v for arbitrary analytic u,v and u vanishing at q. -/

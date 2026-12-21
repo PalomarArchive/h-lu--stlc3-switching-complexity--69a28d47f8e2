@@ -1,5 +1,10 @@
-import PhysicalLaw
-import Switching
+module
+public import MCSSStatementBase
+
+public import PhysicalLaw
+public import Switching
+
+@[expose] public section
 
 /-! Every budget in Appendix A, in path and actual-switch notation. -/
 set_option autoImplicit false

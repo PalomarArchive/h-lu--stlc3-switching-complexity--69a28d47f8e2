@@ -1,4 +1,9 @@
-import FourSmall
+module
+public import MCSSStatementBase
+
+public import FourSmall
+
+@[expose] public section
 
 /-! A horizontal return in at most three positive pieces follows just
 one diagonal. Its two moments are sums over either one or two tents. -/
