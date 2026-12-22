@@ -1,8 +1,18 @@
 # Eight paper statements and 22 proof entries
 
-[The crosswalk](crosswalk.tsv) gives the released TeX spans and pages, each wrapper in [AllChallenge](candidate/AllChallenge.lean) and [AllSolution](candidate/AllSolution.lean), and the original proof location and digest. The two support rows use [MCSSStatementBase](candidate/MCSSStatementBase.lean) for the solution line. Their original proofs live in the indicated AuxSeed files. They do not add paper results.
+[The crosswalk](crosswalk.tsv) gives the released TeX spans and pages, each wrapper in [AllChallenge](../../formal/AllChallenge.lean) and [AllSolution](../../formal/AllSolution.lean), and the original proof location and digest. The two support rows use [MCSSStatementBase](../../formal/MCSSStatementBase.lean) for the solution line. Their original proofs live in the indicated AuxSeed files. They do not add paper results.
 
-The reference is the 19-page PDF in the pinned checkout, including its Table 1. [verify.log](logs/verify.log) records hashes for all eight TeX environments. The independent [baseline](scripts/Baseline.lean) and [revision](scripts/Statements.lean) checks were run unchanged against the candidate. The following is a reading of the quantifiers. The formal checks establish the specified Lean statements and their correspondence to the proof entries. They do not certify a translation of natural language.
+The reference is the [19-page PDF](../../input-mcss-19p/manuscript.pdf) and
+[TeX source](../../input-mcss-19p/manuscript-source.zip) from the pinned
+[reviewed source snapshot](https://github.com/h-lu/stlc3-switching-complexity/tree/97da0662031191e475cf7cc3417cc58b1e8b31a6).
+The [public crosswalk](https://github.com/h-lu/stlc3-switching-complexity/blob/97da0662031191e475cf7cc3417cc58b1e8b31a6/verification/palomar/crosswalk.tsv)
+records statement-level hashes and Lean declarations. Labels such as
+“Baseline” and “Statements” in the table below identify internal audit
+references, not replay scripts distributed in this repository. Their files
+and the original audit log are not part of this checkout. The [official
+mechanical preflight of the pinned snapshot](https://github.com/h-lu/stlc3-switching-complexity/actions/runs/50866657408)
+is separate evidence of verification. The following is a reading of the
+quantifiers, not a certification of the prose translation by Lean.
 
 A physical word is nonempty, uses positive durations with total strictly below the time budget, and counts changes of label. Equal adjacent labels can be merged. The endpoint and interval alphabets correspond to weights in $\{0,1\}$ and $[0,1]$, respectively, encoded by $u=2p-1$. In that order $(m,j)=(2,3),(1,5)$ and $\alpha=2/j$. The effective count $q$ counts active pieces after merging, omitting pieces with $p=0$.
 

@@ -11,6 +11,12 @@ project:
     bounds on reachable neighborhoods and the dimension-one and dimension-two
     uniform switching bound used in the paper. The result covers both numbered
     theorems, four numbered lemmas, Corollary 6.1 and Proposition C.1.
+    Corollary 6.1 proves sharp minimum-switching asymptotics and the
+    corresponding reachable-ball budget law for a polynomial family indexed
+    by integers k at least four. The powers in the inverse-time growth
+    T^(-gamma) are gamma = k-2 for endpoints and gamma = (k-3)/2 for convex
+    mixtures. Both switching growth exponents can therefore be made
+    arbitrarily large as the polynomial degree 2k increases.
   authors: ["Haibo Lu"]
   responsible_maintainers: ["Haibo Lu"]
   license: "Apache-2.0"

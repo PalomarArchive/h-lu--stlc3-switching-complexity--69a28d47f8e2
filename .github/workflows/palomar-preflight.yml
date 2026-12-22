@@ -1,15 +1,18 @@
 name: Palomar mechanical preflight
 on:
+  push:
+    branches: [palomar-review-metadata-20261222]
   workflow_dispatch:
+
 permissions:
   contents: read
 jobs:
   palomar-preflight:
-    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@3b141ab0924673aa660985e7c1b3ac51442e5663
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@d066dabad07f4926a9cc6e51c0a69424d3305af0
     with:
       repository: ${{ github.repository }}
       commit: ${{ github.sha }}
-      pipeline_commit: 3b141ab0924673aa660985e7c1b3ac51442e5663
+      pipeline_commit: d066dabad07f4926a9cc6e51c0a69424d3305af0
       request_id: mcsspre00001
       mode: full
       execution_profile: palomar-standard-v1
